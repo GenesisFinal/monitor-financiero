@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "marca": "La Segunda Seguros",
-  "ultima_actualizacion": "2026-12-05 00:01:19",
+  "ultima_actualizacion": "2026-12-05 01:23:13",
   "fecha_cierre": "2026-12-05",
   "secciones": {
     "dolar": {
@@ -88,15 +88,15 @@
           "nombre": "Dólar Cripto",
           "categoria": "Dólar",
           "tipo": "single_price",
-          "precio": 1742.95,
+          "precio": 1744.69,
           "compra": 1735.79,
           "venta": 1744.69,
           "moneda": "ARS",
           "fecha_actualizacion": "2026-12-04T21:00:00.000Z",
-          "var_1d": 0.0,
-          "var_1m": 4.6,
-          "var_12m": 18.41,
-          "var_ytd": 13.13
+          "var_1d": 0.1,
+          "var_1m": 4.44,
+          "var_12m": 18.38,
+          "var_ytd": 13.24
         },
         {
           "id": "USD_TARJETA",
@@ -185,7 +185,7 @@
           "categoria": "Índices Mundiales",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 50760.79,
+          "precio": 50760.8,
           "open": 51143.4297,
           "high": 51372.5391,
           "low": 50641.4492,
@@ -332,7 +332,7 @@
           "categoria": "Índices Mundiales",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 25917.05,
+          "precio": 25917.1,
           "open": 25721.3906,
           "high": 25996.25,
           "low": 25683.2891,
@@ -437,7 +437,7 @@
           "categoria": "Índices Mundiales",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 22272.52,
+          "precio": 22272.5,
           "open": 22461.0898,
           "high": 22590.3594,
           "low": 22223.0801,
@@ -569,19 +569,19 @@
           "categoria": "Divisas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 6.6548,
+          "precio": 6.6693,
           "open": 6.6548,
-          "high": 6.6548,
+          "high": 6.6693,
           "low": 6.6548,
           "moneda": "FX_4",
           "cap_bursatil": null,
           "ma50": 6.68,
           "ma200": 6.76,
-          "var_1d": 0.05,
-          "var_1m": -0.5,
-          "var_12m": -5.57,
+          "var_1d": 0.27,
+          "var_1m": -0.28,
+          "var_12m": -5.36,
           "subtitulo": "China (CNY por 1 USD)",
-          "var_ytd": -4.88
+          "var_ytd": -4.67
         },
         {
           "id": "FX_USDCLP",
@@ -659,19 +659,19 @@
           "categoria": "Commodities",
           "subtipo": "Granos y Oleaginosas",
           "tipo": "market_asset",
-          "precio": 350.1,
+          "precio": 349.8,
           "open": 352.9,
           "high": 354.0,
           "low": 348.6,
           "moneda": "US$/st",
           "cap_bursatil": null,
-          "ma50": 346.46,
+          "ma50": 346.45,
           "ma200": 328.6,
-          "var_1d": -0.79,
-          "var_1m": 9.89,
-          "var_12m": 13.52,
+          "var_1d": -0.88,
+          "var_1m": 9.79,
+          "var_12m": 13.42,
           "subtitulo": "CBOT - Dólares por Tonelada Corta",
-          "var_ytd": 18.88
+          "var_ytd": 18.78
         },
         {
           "id": "COMM_ACEITE_SOJA",
@@ -680,7 +680,7 @@
           "categoria": "Commodities",
           "subtipo": "Granos y Oleaginosas",
           "tipo": "market_asset",
-          "precio": 59.38,
+          "precio": 59.27,
           "open": 59.95,
           "high": 60.05,
           "low": 58.44,
@@ -688,11 +688,11 @@
           "cap_bursatil": null,
           "ma50": 64.35,
           "ma200": 68.72,
-          "var_1d": -0.95,
-          "var_1m": -6.53,
-          "var_12m": 15.64,
+          "var_1d": -1.13,
+          "var_1m": -6.71,
+          "var_12m": 15.42,
           "subtitulo": "CBOT - Centavos de US$ por Libra",
-          "var_ytd": 23.53
+          "var_ytd": 23.3
         },
         {
           "id": "COMM_MAIZ",
@@ -701,7 +701,7 @@
           "categoria": "Commodities",
           "subtipo": "Granos y Oleaginosas",
           "tipo": "market_asset",
-          "precio": 460.25,
+          "precio": 460.0,
           "open": 465.0,
           "high": 465.75,
           "low": 459.25,
@@ -709,11 +709,11 @@
           "cap_bursatil": null,
           "ma50": 463.38,
           "ma200": 458.59,
-          "var_1d": -1.02,
-          "var_1m": 3.6,
-          "var_12m": 6.66,
+          "var_1d": -1.07,
+          "var_1m": 3.55,
+          "var_12m": 6.6,
           "subtitulo": "CBOT Chicago - Centavos de US$ por Bushel",
-          "var_ytd": 4.54
+          "var_ytd": 4.49
         },
         {
           "id": "COMM_TRIGO",
@@ -722,19 +722,19 @@
           "categoria": "Commodities",
           "subtipo": "Granos y Oleaginosas",
           "tipo": "market_asset",
-          "precio": 584.5,
+          "precio": 583.0,
           "open": 590.75,
           "high": 594.5,
           "low": 582.75,
           "moneda": "¢/bu",
           "cap_bursatil": null,
-          "ma50": 621.79,
+          "ma50": 621.76,
           "ma200": 630.47,
-          "var_1d": -0.85,
-          "var_1m": -2.34,
-          "var_12m": 8.69,
+          "var_1d": -1.1,
+          "var_1m": -2.59,
+          "var_12m": 8.41,
           "subtitulo": "CBOT Chicago - Centavos de US$ por Bushel",
-          "var_ytd": 15.29
+          "var_ytd": 14.99
         },
         {
           "id": "COMM_TRIGO_KANSAS",
@@ -743,19 +743,19 @@
           "categoria": "Commodities",
           "subtipo": "Granos y Oleaginosas",
           "tipo": "market_asset",
-          "precio": 627.0,
+          "precio": 625.25,
           "open": 635.25,
           "high": 638.0,
           "low": 624.75,
           "moneda": "¢/bu",
           "cap_bursatil": null,
-          "ma50": 666.11,
-          "ma200": 673.44,
-          "var_1d": -0.99,
-          "var_1m": -0.91,
-          "var_12m": 20.35,
+          "ma50": 666.07,
+          "ma200": 673.43,
+          "var_1d": -1.26,
+          "var_1m": -1.19,
+          "var_12m": 20.01,
           "subtitulo": "KCBT - Centavos de US$ por Bushel",
-          "var_ytd": 21.81
+          "var_ytd": 21.47
         },
         {
           "id": "COMM_WTI",
@@ -764,7 +764,7 @@
           "categoria": "Commodities",
           "subtipo": "Energía",
           "tipo": "market_asset",
-          "precio": 83.15,
+          "precio": 83.07,
           "open": 84.39,
           "high": 84.58,
           "low": 81.65,
@@ -772,11 +772,11 @@
           "cap_bursatil": null,
           "ma50": 91.41,
           "ma200": 89.17,
-          "var_1d": -1.43,
-          "var_1m": -5.64,
-          "var_12m": 41.05,
+          "var_1d": -1.53,
+          "var_1m": -5.73,
+          "var_12m": 40.92,
           "subtitulo": "NYMEX - Dólares por Barril",
-          "var_ytd": 44.81
+          "var_ytd": 44.67
         },
         {
           "id": "COMM_BRENT",
@@ -814,7 +814,7 @@
           "cap_bursatil": null,
           "ma50": 3.13,
           "ma200": 2.98,
-          "var_1d": -2.9,
+          "var_1d": -2.87,
           "var_1m": 20.07,
           "var_12m": -28.87,
           "subtitulo": "NYMEX - Dólares por Millón de BTU",
@@ -827,7 +827,7 @@
           "categoria": "Commodities",
           "subtipo": "Energía",
           "tipo": "market_asset",
-          "precio": 2.4588,
+          "precio": 2.4644,
           "open": 2.5189,
           "high": 2.5215,
           "low": 2.4337,
@@ -835,11 +835,11 @@
           "cap_bursatil": null,
           "ma50": 2.93,
           "ma200": 3.1,
-          "var_1d": -2.15,
-          "var_1m": -9.89,
-          "var_12m": 34.57,
+          "var_1d": -1.93,
+          "var_1m": -9.68,
+          "var_12m": 34.87,
           "subtitulo": "NYMEX - Dólares por Galón",
-          "var_ytd": 44.18
+          "var_ytd": 44.51
         },
         {
           "id": "COMM_DIESEL",
@@ -848,7 +848,7 @@
           "categoria": "Commodities",
           "subtipo": "Energía",
           "tipo": "market_asset",
-          "precio": 3.456,
+          "precio": 3.46,
           "open": 3.5876,
           "high": 3.5927,
           "low": 3.4407,
@@ -856,11 +856,11 @@
           "cap_bursatil": null,
           "ma50": 4.41,
           "ma200": 4.06,
-          "var_1d": -3.74,
-          "var_1m": -17.82,
-          "var_12m": 50.21,
+          "var_1d": -3.62,
+          "var_1m": -17.73,
+          "var_12m": 50.38,
           "subtitulo": "NYMEX - Dólares por Galón",
-          "var_ytd": 62.97
+          "var_ytd": 63.16
         },
         {
           "id": "COMM_ORO",
@@ -877,7 +877,7 @@
           "cap_bursatil": null,
           "ma50": 3984.45,
           "ma200": 4383.96,
-          "var_1d": 1.3,
+          "var_1d": 1.32,
           "var_1m": -6.21,
           "var_12m": -9.74,
           "subtitulo": "COMEX - Dólares por Onza Troy",
@@ -919,7 +919,7 @@
           "cap_bursatil": null,
           "ma50": 1522.12,
           "ma200": 1784.14,
-          "var_1d": 0.68,
+          "var_1d": 0.69,
           "var_1m": -9.23,
           "var_12m": -17.75,
           "subtitulo": "NYMEX - Dólares por Onza Troy",
@@ -935,7 +935,7 @@
           "precio": 5.6765,
           "open": 5.686,
           "high": 5.7005,
-          "low": 5.4945,
+          "low": 5.4935,
           "moneda": "US$/lb",
           "cap_bursatil": null,
           "ma50": 6.24,
@@ -956,7 +956,7 @@
           "precio": 267.95,
           "open": 283.85,
           "high": 272.35,
-          "low": 267.0,
+          "low": 267.1,
           "moneda": "¢/lb",
           "cap_bursatil": null,
           "ma50": 286.66,
@@ -976,7 +976,7 @@
           "tipo": "market_asset",
           "precio": 5470.0,
           "open": 5164.0,
-          "high": 5497.0,
+          "high": 5495.0,
           "low": 5329.0,
           "moneda": "US$/tn",
           "cap_bursatil": null,
@@ -1018,8 +1018,8 @@
           "tipo": "market_asset",
           "precio": 88.78,
           "open": 0.0,
-          "high": 89.76,
-          "low": 87.94,
+          "high": 88.75,
+          "low": 87.8,
           "moneda": "¢/lb",
           "cap_bursatil": null,
           "ma50": 79.08,
@@ -1037,19 +1037,19 @@
           "categoria": "Commodities",
           "subtipo": "Agroindustriales & Ganadería",
           "tipo": "market_asset",
-          "precio": 221.45,
-          "open": 220.8,
-          "high": 220.8,
-          "low": 217.65,
+          "precio": 221.175,
+          "open": 223.925,
+          "high": 223.95,
+          "low": 220.225,
           "moneda": "¢/lb",
           "cap_bursatil": null,
-          "ma50": 222.43,
+          "ma50": 222.42,
           "ma200": 234.29,
-          "var_1d": -1.11,
-          "var_1m": 1.58,
-          "var_12m": 1.14,
+          "var_1d": -1.23,
+          "var_1m": 1.46,
+          "var_12m": 1.02,
           "subtitulo": "CME - Centavos de US$ por Libra",
-          "var_ytd": -4.55
+          "var_ytd": -4.67
         }
       ]
     },
@@ -3614,7 +3614,7 @@
             }
           ],
           "subtitulo": "Bono USD Ley Arg. - 1.00% - vto. 07/2029",
-          "var_1d": 0.02,
+          "var_1d": 1.72,
           "var_1m": -2.54,
           "var_12m": 4.93,
           "var_ytd": 2.61
@@ -3683,7 +3683,7 @@
             }
           ],
           "subtitulo": "Bono USD Ley NY - 1.00% - vto. 07/2029",
-          "var_1d": 0.04,
+          "var_1d": 4.19,
           "var_1m": -1.32,
           "var_12m": 5.94,
           "var_ytd": 3.33
@@ -3764,7 +3764,7 @@
             }
           ],
           "subtitulo": "Bono USD Ley Arg. - vto. 07/2030",
-          "var_1d": 0.01,
+          "var_1d": 1.37,
           "var_1m": -4.74,
           "var_12m": 2.66,
           "var_ytd": -1.22
@@ -3845,7 +3845,7 @@
             }
           ],
           "subtitulo": "Bono USD Ley NY - vto. 07/2030",
-          "var_1d": 0.02,
+          "var_1d": 2.2,
           "var_1m": -3.43,
           "var_12m": 1.11,
           "var_ytd": -1.38
@@ -3944,7 +3944,7 @@
             }
           ],
           "subtitulo": "Bono USD Ley Arg. - vto. 07/2035",
-          "var_1d": 0.02,
+          "var_1d": 2.32,
           "var_1m": -3.92,
           "var_12m": -8.26,
           "var_ytd": -12.58
@@ -4043,7 +4043,7 @@
             }
           ],
           "subtitulo": "Bono USD Ley NY - vto. 07/2035",
-          "var_1d": 0.03,
+          "var_1d": 3.41,
           "var_1m": -4.06,
           "var_12m": -3.33,
           "var_ytd": -8.38
@@ -4142,7 +4142,7 @@
             }
           ],
           "subtitulo": "Bono USD Ley Arg. - vto. 01/2038",
-          "var_1d": 0.02,
+          "var_1d": 2.45,
           "var_1m": -4.16,
           "var_12m": -6.42,
           "var_ytd": -10.58
@@ -4241,7 +4241,7 @@
             }
           ],
           "subtitulo": "Bono USD Ley NY - vto. 01/2038",
-          "var_1d": 0.02,
+          "var_1d": 2.17,
           "var_1m": -4.11,
           "var_12m": -1.4,
           "var_ytd": -7.04
@@ -4340,7 +4340,7 @@
             }
           ],
           "subtitulo": "Bono USD Ley Arg. - vto. 07/2041",
-          "var_1d": 0.04,
+          "var_1d": 3.76,
           "var_1m": -1.55,
           "var_12m": -7.72,
           "var_ytd": -12.69
@@ -4439,7 +4439,7 @@
             }
           ],
           "subtitulo": "Bono USD Ley NY - vto. 07/2041",
-          "var_1d": 0.03,
+          "var_1d": 2.84,
           "var_1m": -4.08,
           "var_12m": -3.95,
           "var_ytd": -7.47
@@ -4538,7 +4538,7 @@
             }
           ],
           "subtitulo": "Bono USD Ley NY - vto. 07/2046",
-          "var_1d": 0.04,
+          "var_1d": 4.45,
           "var_1m": 1.69,
           "var_12m": 0.39,
           "var_ytd": -3.5
@@ -4619,7 +4619,7 @@
             }
           ],
           "subtitulo": "Bono USD Ley Arg. - vto. 07/2030",
-          "var_1d": 0.02,
+          "var_1d": 1.59,
           "var_1m": 1.06,
           "var_12m": 16.77,
           "var_ytd": 10.81
@@ -4700,7 +4700,7 @@
             }
           ],
           "subtitulo": "Bono USD Ley NY - vto. 07/2030",
-          "var_1d": 0.02,
+          "var_1d": 1.69,
           "var_1m": 0.57,
           "var_12m": 13.88,
           "var_ytd": 8.63
@@ -4799,7 +4799,7 @@
             }
           ],
           "subtitulo": "Bono USD Ley Arg. - vto. 07/2035",
-          "var_1d": 0.03,
+          "var_1d": 2.58,
           "var_1m": 0.71,
           "var_12m": 3.71,
           "var_ytd": -2.71
@@ -4898,7 +4898,7 @@
             }
           ],
           "subtitulo": "Bono USD Ley NY - vto. 07/2035",
-          "var_1d": 0.03,
+          "var_1d": 3.46,
           "var_1m": 1.24,
           "var_12m": 9.39,
           "var_ytd": 2.01
@@ -4997,7 +4997,7 @@
             }
           ],
           "subtitulo": "Bono USD Ley Arg. - vto. 01/2038",
-          "var_1d": 0.03,
+          "var_1d": 2.81,
           "var_1m": 1.24,
           "var_12m": 5.7,
           "var_ytd": -0.36
@@ -5096,7 +5096,7 @@
             }
           ],
           "subtitulo": "Bono USD Ley NY - vto. 01/2038",
-          "var_1d": 0.02,
+          "var_1d": 2.15,
           "var_1m": 1.17,
           "var_12m": 11.9,
           "var_ytd": 4.45
@@ -5180,8 +5180,8 @@
           "open": 323.02,
           "high": 323.02,
           "low": 321.85,
-          "paridad_pct": 100.1,
-          "valor_tecnico": 322.4,
+          "paridad_pct": 99.81,
+          "valor_tecnico": 323.34,
           "valor_residual_pct": 100.0,
           "intereses_corridos": 0.0,
           "cupon_anual_pct": 0.0,
@@ -5225,15 +5225,15 @@
           "open": 239.7,
           "high": 241.0,
           "low": 238.85,
-          "paridad_pct": 99.23,
-          "valor_tecnico": 241.85,
+          "paridad_pct": 98.95,
+          "valor_tecnico": 242.56,
           "valor_residual_pct": 100.0,
           "intereses_corridos": 0.0,
           "cupon_anual_pct": 0.0,
           "tipo_cupon": "Cero Cupón + CER",
           "frecuencia_pago": "Al Vto",
           "amortizacion": "Al Vencimiento (03/2027)",
-          "tir": 2.53,
+          "tir": 3.52,
           "duration": 0.3,
           "dias_vto": 112,
           "fecha_emision": "2024-05-20",
@@ -5270,15 +5270,15 @@
           "open": 132.4,
           "high": 137.25,
           "low": 131.9,
-          "paridad_pct": 99.18,
-          "valor_tecnico": 134.05,
+          "paridad_pct": 98.89,
+          "valor_tecnico": 134.44,
           "valor_residual_pct": 100.0,
           "intereses_corridos": 0.0,
           "cupon_anual_pct": 0.0,
           "tipo_cupon": "Cero Cupón + CER",
           "frecuencia_pago": "Al Vto",
           "amortizacion": "Al Vencimiento (04/2027)",
-          "tir": 2.14,
+          "tir": 2.91,
           "duration": 0.38,
           "dias_vto": 142,
           "fecha_emision": "2025-11-28",
@@ -5294,7 +5294,7 @@
             }
           ],
           "subtitulo": "Bono CER - vto. 04/2027",
-          "var_1d": 0.01,
+          "var_1d": 1.03,
           "var_1m": 2.7,
           "var_12m": 47.31,
           "var_ytd": 36.5
@@ -5315,16 +5315,16 @@
           "open": 130.4,
           "high": 130.4,
           "low": 129.75,
-          "paridad_pct": 98.1,
-          "valor_tecnico": 132.47,
+          "paridad_pct": 97.82,
+          "valor_tecnico": 132.85,
           "valor_residual_pct": 100.0,
           "intereses_corridos": 0.0,
           "cupon_anual_pct": 0.0,
           "tipo_cupon": "Cero Cupón + CER",
           "frecuencia_pago": "Al Vto",
           "amortizacion": "Al Vencimiento (05/2027)",
-          "tir": 4.14,
-          "duration": 0.46,
+          "tir": 4.77,
+          "duration": 0.45,
           "dias_vto": 173,
           "fecha_emision": "2025-12-15",
           "fecha_vto": "2027-05-31",
@@ -5360,15 +5360,15 @@
           "open": 425.05,
           "high": 433.8,
           "low": 425.05,
-          "paridad_pct": 97.8,
-          "valor_tecnico": 436.08,
+          "paridad_pct": 97.52,
+          "valor_tecnico": 437.35,
           "valor_residual_pct": 100.0,
           "intereses_corridos": 0.0,
           "cupon_anual_pct": 0.0,
           "tipo_cupon": "Cero Cupón + CER",
           "frecuencia_pago": "Al Vto",
           "amortizacion": "Al Vencimiento (06/2027)",
-          "tir": 4.07,
+          "tir": 4.62,
           "duration": 0.53,
           "dias_vto": 203,
           "fecha_emision": "2024-02-01",
@@ -5405,15 +5405,15 @@
           "open": 114.95,
           "high": 115.9,
           "low": 114.55,
-          "paridad_pct": 95.49,
-          "valor_tecnico": 120.86,
+          "paridad_pct": 95.21,
+          "valor_tecnico": 121.21,
           "valor_residual_pct": 100.0,
           "intereses_corridos": 0.0,
           "cupon_anual_pct": 0.0,
           "tipo_cupon": "Cero Cupón + CER",
           "frecuencia_pago": "Al Vto",
           "amortizacion": "Al Vencimiento (09/2027)",
-          "tir": 5.89,
+          "tir": 6.27,
           "duration": 0.76,
           "dias_vto": 295,
           "fecha_emision": "2026-03-31",
@@ -5450,15 +5450,15 @@
           "open": 104.75,
           "high": 104.75,
           "low": 102.9,
-          "paridad_pct": 94.65,
-          "valor_tecnico": 110.41,
+          "paridad_pct": 94.38,
+          "valor_tecnico": 110.73,
           "valor_residual_pct": 100.0,
           "intereses_corridos": 0.0,
           "cupon_anual_pct": 0.0,
           "tipo_cupon": "Cero Cupón + CER",
           "frecuencia_pago": "Al Vto",
           "amortizacion": "Al Vencimiento (10/2027)",
-          "tir": 6.39,
+          "tir": 6.74,
           "duration": 0.83,
           "dias_vto": 324,
           "fecha_emision": "2026-06-30",
@@ -5474,7 +5474,7 @@
             }
           ],
           "subtitulo": "Bono CER - vto. 10/2027",
-          "var_1d": 0.01,
+          "var_1d": 0.67,
           "var_1m": 2.25,
           "var_12m": 13.34,
           "var_ytd": 13.34
@@ -5495,15 +5495,15 @@
           "open": 294.9,
           "high": 295.1,
           "low": 292.25,
-          "paridad_pct": 91.33,
-          "valor_tecnico": 322.4,
+          "paridad_pct": 91.07,
+          "valor_tecnico": 323.34,
           "valor_residual_pct": 100.0,
           "intereses_corridos": 0.0,
           "cupon_anual_pct": 0.0,
           "tipo_cupon": "Cero Cupón + CER",
           "frecuencia_pago": "Al Vto",
           "amortizacion": "Al Vencimiento (12/2027)",
-          "tir": 9.33,
+          "tir": 9.65,
           "duration": 0.93,
           "dias_vto": 371,
           "fecha_emision": "2024-03-15",
@@ -5525,7 +5525,7 @@
             }
           ],
           "subtitulo": "Bono CER - vto. 12/2027",
-          "var_1d": 0.01,
+          "var_1d": 0.58,
           "var_1m": 1.12,
           "var_12m": 43.95,
           "var_ytd": 37.46
@@ -5546,15 +5546,15 @@
           "open": 104.95,
           "high": 105.95,
           "low": 104.2,
-          "paridad_pct": 87.13,
-          "valor_tecnico": 120.86,
+          "paridad_pct": 86.88,
+          "valor_tecnico": 121.21,
           "valor_residual_pct": 100.0,
           "intereses_corridos": 0.0,
           "cupon_anual_pct": 0.0,
           "tipo_cupon": "Cero Cupón + CER",
           "frecuencia_pago": "Al Vto",
           "amortizacion": "Al Vencimiento (03/2028)",
-          "tir": 11.1,
+          "tir": 11.35,
           "duration": 1.18,
           "dias_vto": 478,
           "fecha_emision": "2026-03-31",
@@ -5576,7 +5576,7 @@
             }
           ],
           "subtitulo": "Bono CER - vto. 03/2028",
-          "var_1d": 0.01,
+          "var_1d": 0.62,
           "var_1m": 0.33,
           "var_12m": 31.62,
           "var_ytd": 31.62
@@ -5597,15 +5597,15 @@
           "open": 367.75,
           "high": 367.95,
           "low": 364.85,
-          "paridad_pct": 84.08,
-          "valor_tecnico": 436.08,
+          "paridad_pct": 83.83,
+          "valor_tecnico": 437.35,
           "valor_residual_pct": 100.0,
           "intereses_corridos": 0.0,
           "cupon_anual_pct": 0.0,
           "tipo_cupon": "Cero Cupón + CER",
           "frecuencia_pago": "Al Vto",
           "amortizacion": "Al Vencimiento (06/2028)",
-          "tir": 11.78,
+          "tir": 11.99,
           "duration": 1.39,
           "dias_vto": 569,
           "fecha_emision": "2024-02-01",
@@ -5633,7 +5633,7 @@
             }
           ],
           "subtitulo": "Bono CER - vto. 06/2028",
-          "var_1d": 0.01,
+          "var_1d": 0.59,
           "var_1m": 0.95,
           "var_12m": 39.62,
           "var_ytd": 33.42
@@ -5654,15 +5654,15 @@
           "open": 99.48,
           "high": 99.8,
           "low": 98.51,
-          "paridad_pct": 82.12,
-          "valor_tecnico": 120.86,
+          "paridad_pct": 81.89,
+          "valor_tecnico": 121.21,
           "valor_residual_pct": 100.0,
           "intereses_corridos": 0.0,
           "cupon_anual_pct": 0.0,
           "tipo_cupon": "Cero Cupón + CER",
           "frecuencia_pago": "Al Vto",
           "amortizacion": "Al Vencimiento (09/2028)",
-          "tir": 11.52,
+          "tir": 11.7,
           "duration": 1.62,
           "dias_vto": 660,
           "fecha_emision": "2026-03-31",
@@ -5690,7 +5690,7 @@
             }
           ],
           "subtitulo": "Bono CER - vto. 09/2028",
-          "var_1d": 0.01,
+          "var_1d": 0.66,
           "var_1m": 1.43,
           "var_12m": 18.51,
           "var_ytd": 18.51
@@ -5711,39 +5711,39 @@
           "open": 1453.0,
           "high": 1453.0,
           "low": 1415.5,
-          "paridad_pct": 92.12,
-          "valor_tecnico": 1553.4,
+          "paridad_pct": 91.85,
+          "valor_tecnico": 1557.91,
           "valor_residual_pct": 100.0,
-          "intereses_corridos": 4.36,
-          "cupon_anual_pct": 17.44,
+          "intereses_corridos": 4.37,
+          "cupon_anual_pct": 17.49,
           "tipo_cupon": "Tasa Fija + CER",
           "frecuencia_pago": "Semestral",
           "amortizacion": "Al Vencimiento (11/2028)",
-          "tir": 9.88,
+          "tir": 10.16,
           "duration": 1.08,
           "dias_vto": 701,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2028-11-09",
           "proximo_pago_fecha": "2027-07-26",
-          "proximo_pago_monto": "$ 8.72 por 100 VN",
+          "proximo_pago_monto": "$ 8.74 por 100 VN",
           "cashflow": [
             {
               "fecha": "2027-07-26",
-              "renta": 8.72,
+              "renta": 8.745,
               "amort": 0.0,
-              "total": 8.72
+              "total": 8.745
             },
             {
               "fecha": "2028-03-16",
-              "renta": 8.72,
+              "renta": 8.745,
               "amort": 0.0,
-              "total": 8.72
+              "total": 8.745
             },
             {
               "fecha": "2028-11-05",
-              "renta": 8.72,
+              "renta": 8.745,
               "amort": 100.0,
-              "total": 108.72
+              "total": 108.745
             }
           ],
           "subtitulo": "Bono CER - vto. 11/2028",
@@ -5768,15 +5768,15 @@
           "open": 89.68,
           "high": 89.68,
           "low": 88.31,
-          "paridad_pct": 80.44,
-          "valor_tecnico": 110.41,
+          "paridad_pct": 80.21,
+          "valor_tecnico": 110.73,
           "valor_residual_pct": 100.0,
           "intereses_corridos": 0.0,
           "cupon_anual_pct": 0.0,
           "tipo_cupon": "Cero Cupón + CER",
           "frecuencia_pago": "Al Vto",
           "amortizacion": "Al Vencimiento (12/2028)",
-          "tir": 11.4,
+          "tir": 11.56,
           "duration": 1.81,
           "dias_vto": 737,
           "fecha_emision": "2026-06-30",
@@ -5831,15 +5831,15 @@
           "open": 95.7,
           "high": 96.43,
           "low": 94.0,
-          "paridad_pct": 79.6,
-          "valor_tecnico": 120.86,
+          "paridad_pct": 79.37,
+          "valor_tecnico": 121.21,
           "valor_residual_pct": 100.0,
           "intereses_corridos": 0.0,
           "cupon_anual_pct": 0.0,
           "tipo_cupon": "Cero Cupón + CER",
           "frecuencia_pago": "Al Vto",
           "amortizacion": "Al Vencimiento (03/2029)",
-          "tir": 10.44,
+          "tir": 10.58,
           "duration": 2.08,
           "dias_vto": 840,
           "fecha_emision": "2026-03-31",
@@ -5873,7 +5873,7 @@
             }
           ],
           "subtitulo": "Bono CER - vto. 03/2029",
-          "var_1d": 0.01,
+          "var_1d": 0.73,
           "var_1m": 3.16,
           "var_12m": 20.25,
           "var_ytd": 20.25
@@ -5894,85 +5894,85 @@
           "open": 1440.0,
           "high": 1451.0,
           "low": 1437.5,
-          "paridad_pct": 77.63,
-          "valor_tecnico": 1863.88,
+          "paridad_pct": 77.41,
+          "valor_tecnico": 1869.3,
           "valor_residual_pct": 100.0,
-          "intereses_corridos": 5.82,
-          "cupon_anual_pct": 23.28,
+          "intereses_corridos": 5.84,
+          "cupon_anual_pct": 23.35,
           "tipo_cupon": "Tasa Fija + CER",
           "frecuencia_pago": "Semestral",
           "amortizacion": "Al Vencimiento (11/2031)",
-          "tir": 13.34,
+          "tir": 13.47,
           "duration": 2.27,
           "dias_vto": 1818,
           "fecha_emision": "2022-05-31",
           "fecha_vto": "2031-11-30",
           "proximo_pago_fecha": "2027-06-04",
-          "proximo_pago_monto": "$ 11.64 por 100 VN",
+          "proximo_pago_monto": "$ 11.68 por 100 VN",
           "cashflow": [
             {
               "fecha": "2027-06-04",
-              "renta": 11.64,
+              "renta": 11.675,
               "amort": 0.0,
-              "total": 11.64
+              "total": 11.675
             },
             {
               "fecha": "2027-12-03",
-              "renta": 11.64,
+              "renta": 11.675,
               "amort": 0.0,
-              "total": 11.64
+              "total": 11.675
             },
             {
               "fecha": "2028-06-02",
-              "renta": 11.64,
+              "renta": 11.675,
               "amort": 0.0,
-              "total": 11.64
+              "total": 11.675
             },
             {
               "fecha": "2028-12-01",
-              "renta": 11.64,
+              "renta": 11.675,
               "amort": 0.0,
-              "total": 11.64
+              "total": 11.675
             },
             {
               "fecha": "2029-06-01",
-              "renta": 11.64,
+              "renta": 11.675,
               "amort": 0.0,
-              "total": 11.64
+              "total": 11.675
             },
             {
               "fecha": "2029-11-29",
-              "renta": 11.64,
+              "renta": 11.675,
               "amort": 0.0,
-              "total": 11.64
+              "total": 11.675
             },
             {
               "fecha": "2030-05-30",
-              "renta": 11.64,
+              "renta": 11.675,
               "amort": 0.0,
-              "total": 11.64
+              "total": 11.675
             },
             {
               "fecha": "2030-11-28",
-              "renta": 11.64,
+              "renta": 11.675,
               "amort": 0.0,
-              "total": 11.64
+              "total": 11.675
             },
             {
               "fecha": "2031-05-29",
-              "renta": 11.64,
+              "renta": 11.675,
               "amort": 0.0,
-              "total": 11.64
+              "total": 11.675
             },
             {
               "fecha": "2031-11-27",
-              "renta": 11.64,
+              "renta": 11.675,
               "amort": 100.0,
-              "total": 111.64
+              "total": 111.675
             }
           ],
           "subtitulo": "Bono CER - vto. 11/2031",
-          "var_1d": 0.01,
+          "var_1d": 0.63,
           "var_1m": -0.29,
           "var_12m": 28.64,
           "var_ytd": 28.31
@@ -5993,85 +5993,85 @@
           "open": 48385.0,
           "high": 49850.0,
           "low": 47980.0,
-          "paridad_pct": 84.55,
-          "valor_tecnico": 58672.11,
+          "paridad_pct": 84.31,
+          "valor_tecnico": 58842.59,
           "valor_residual_pct": 100.0,
-          "intereses_corridos": 416.84,
-          "cupon_anual_pct": 1667.36,
+          "intereses_corridos": 418.05,
+          "cupon_anual_pct": 1672.2,
           "tipo_cupon": "Tasa Fija + CER",
           "frecuencia_pago": "Semestral",
           "amortizacion": "Semestral (2024-2033)",
-          "tir": 12.09,
-          "duration": 2.67,
+          "tir": 12.21,
+          "duration": 2.66,
           "dias_vto": 2581,
           "fecha_emision": "2003-12-31",
           "fecha_vto": "2033-12-31",
           "proximo_pago_fecha": "2027-08-20",
-          "proximo_pago_monto": "$ 833.68 por 100 VN",
+          "proximo_pago_monto": "$ 836.10 por 100 VN",
           "cashflow": [
             {
               "fecha": "2027-08-20",
-              "renta": 833.68,
+              "renta": 836.1,
               "amort": 0.0,
-              "total": 833.68
+              "total": 836.1
             },
             {
               "fecha": "2028-05-04",
-              "renta": 833.68,
+              "renta": 836.1,
               "amort": 0.0,
-              "total": 833.68
+              "total": 836.1
             },
             {
               "fecha": "2029-01-17",
-              "renta": 833.68,
+              "renta": 836.1,
               "amort": 0.0,
-              "total": 833.68
+              "total": 836.1
             },
             {
               "fecha": "2029-10-02",
-              "renta": 833.68,
+              "renta": 836.1,
               "amort": 0.0,
-              "total": 833.68
+              "total": 836.1
             },
             {
               "fecha": "2030-06-17",
-              "renta": 833.68,
+              "renta": 836.1,
               "amort": 0.0,
-              "total": 833.68
+              "total": 836.1
             },
             {
               "fecha": "2031-03-02",
-              "renta": 833.68,
+              "renta": 836.1,
               "amort": 0.0,
-              "total": 833.68
+              "total": 836.1
             },
             {
               "fecha": "2031-11-15",
-              "renta": 833.68,
+              "renta": 836.1,
               "amort": 0.0,
-              "total": 833.68
+              "total": 836.1
             },
             {
               "fecha": "2032-07-30",
-              "renta": 833.68,
+              "renta": 836.1,
               "amort": 0.0,
-              "total": 833.68
+              "total": 836.1
             },
             {
               "fecha": "2033-04-14",
-              "renta": 833.68,
+              "renta": 836.1,
               "amort": 0.0,
-              "total": 833.68
+              "total": 836.1
             },
             {
               "fecha": "2033-12-29",
-              "renta": 833.68,
+              "renta": 836.1,
               "amort": 100.0,
-              "total": 933.68
+              "total": 936.1
             }
           ],
           "subtitulo": "Bono CER - vto. 12/2033",
-          "var_1d": 0.02,
+          "var_1d": 2.37,
           "var_1m": 0.96,
           "var_12m": 32.82,
           "var_ytd": 27.42
@@ -6092,85 +6092,85 @@
           "open": 32800.0,
           "high": 32845.0,
           "low": 32490.0,
-          "paridad_pct": 54.5,
-          "valor_tecnico": 60258.51,
+          "paridad_pct": 54.34,
+          "valor_tecnico": 60433.6,
           "valor_residual_pct": 100.0,
-          "intereses_corridos": 132.87,
-          "cupon_anual_pct": 531.48,
+          "intereses_corridos": 133.26,
+          "cupon_anual_pct": 533.03,
           "tipo_cupon": "Tasa Fija + CER",
           "frecuencia_pago": "Semestral",
           "amortizacion": "Al Vencimiento (12/2038)",
-          "tir": 12.26,
+          "tir": 12.32,
           "duration": 5.73,
           "dias_vto": 4405,
           "fecha_emision": "2003-12-31",
           "fecha_vto": "2038-12-31",
           "proximo_pago_fecha": "2028-02-18",
-          "proximo_pago_monto": "$ 265.74 por 100 VN",
+          "proximo_pago_monto": "$ 266.51 por 100 VN",
           "cashflow": [
             {
               "fecha": "2028-02-18",
-              "renta": 265.74,
+              "renta": 266.515,
               "amort": 0.0,
-              "total": 265.74
+              "total": 266.515
             },
             {
               "fecha": "2029-05-04",
-              "renta": 265.74,
+              "renta": 266.515,
               "amort": 0.0,
-              "total": 265.74
+              "total": 266.515
             },
             {
               "fecha": "2030-07-18",
-              "renta": 265.74,
+              "renta": 266.515,
               "amort": 0.0,
-              "total": 265.74
+              "total": 266.515
             },
             {
               "fecha": "2031-10-02",
-              "renta": 265.74,
+              "renta": 266.515,
               "amort": 0.0,
-              "total": 265.74
+              "total": 266.515
             },
             {
               "fecha": "2032-12-15",
-              "renta": 265.74,
+              "renta": 266.515,
               "amort": 0.0,
-              "total": 265.74
+              "total": 266.515
             },
             {
               "fecha": "2034-03-01",
-              "renta": 265.74,
+              "renta": 266.515,
               "amort": 0.0,
-              "total": 265.74
+              "total": 266.515
             },
             {
               "fecha": "2035-05-15",
-              "renta": 265.74,
+              "renta": 266.515,
               "amort": 0.0,
-              "total": 265.74
+              "total": 266.515
             },
             {
               "fecha": "2036-07-29",
-              "renta": 265.74,
+              "renta": 266.515,
               "amort": 0.0,
-              "total": 265.74
+              "total": 266.515
             },
             {
               "fecha": "2037-10-12",
-              "renta": 265.74,
+              "renta": 266.515,
               "amort": 0.0,
-              "total": 265.74
+              "total": 266.515
             },
             {
               "fecha": "2038-12-27",
-              "renta": 265.74,
+              "renta": 266.515,
               "amort": 100.0,
-              "total": 365.74
+              "total": 366.515
             }
           ],
           "subtitulo": "Bono CER - vto. 12/2038",
-          "var_1d": 0.01,
+          "var_1d": 1.08,
           "var_1m": -3.13,
           "var_12m": 22.87,
           "var_ytd": 13.77
@@ -6191,85 +6191,85 @@
           "open": 38000.0,
           "high": 39295.0,
           "low": 38000.0,
-          "paridad_pct": 45.74,
-          "valor_tecnico": 84610.67,
+          "paridad_pct": 45.61,
+          "valor_tecnico": 84856.52,
           "valor_residual_pct": 100.0,
-          "intereses_corridos": 345.03,
-          "cupon_anual_pct": 1380.13,
+          "intereses_corridos": 346.04,
+          "cupon_anual_pct": 1384.14,
           "tipo_cupon": "Tasa Fija + CER",
           "frecuencia_pago": "Semestral",
           "amortizacion": "Al Vencimiento (12/2045)",
-          "tir": 11.55,
-          "duration": 8.64,
+          "tir": 11.58,
+          "duration": 8.63,
           "dias_vto": 6964,
           "fecha_emision": "2003-12-31",
           "fecha_vto": "2045-12-31",
           "proximo_pago_fecha": "2028-10-31",
-          "proximo_pago_monto": "$ 690.07 por 100 VN",
+          "proximo_pago_monto": "$ 692.07 por 100 VN",
           "cashflow": [
             {
               "fecha": "2028-10-31",
-              "renta": 690.065,
+              "renta": 692.07,
               "amort": 0.0,
-              "total": 690.065
+              "total": 692.07
             },
             {
               "fecha": "2030-09-27",
-              "renta": 690.065,
+              "renta": 692.07,
               "amort": 0.0,
-              "total": 690.065
+              "total": 692.07
             },
             {
               "fecha": "2032-08-24",
-              "renta": 690.065,
+              "renta": 692.07,
               "amort": 0.0,
-              "total": 690.065
+              "total": 692.07
             },
             {
               "fecha": "2034-07-21",
-              "renta": 690.065,
+              "renta": 692.07,
               "amort": 0.0,
-              "total": 690.065
+              "total": 692.07
             },
             {
               "fecha": "2036-06-17",
-              "renta": 690.065,
+              "renta": 692.07,
               "amort": 0.0,
-              "total": 690.065
+              "total": 692.07
             },
             {
               "fecha": "2038-05-14",
-              "renta": 690.065,
+              "renta": 692.07,
               "amort": 0.0,
-              "total": 690.065
+              "total": 692.07
             },
             {
               "fecha": "2040-04-09",
-              "renta": 690.065,
+              "renta": 692.07,
               "amort": 0.0,
-              "total": 690.065
+              "total": 692.07
             },
             {
               "fecha": "2042-03-07",
-              "renta": 690.065,
+              "renta": 692.07,
               "amort": 0.0,
-              "total": 690.065
+              "total": 692.07
             },
             {
               "fecha": "2044-02-01",
-              "renta": 690.065,
+              "renta": 692.07,
               "amort": 0.0,
-              "total": 690.065
+              "total": 692.07
             },
             {
               "fecha": "2045-12-29",
-              "renta": 690.065,
+              "renta": 692.07,
               "amort": 100.0,
-              "total": 790.065
+              "total": 792.07
             }
           ],
           "subtitulo": "Bono CER - vto. 12/2045",
-          "var_1d": 0.01,
+          "var_1d": 1.35,
           "var_1m": -2.32,
           "var_12m": 18.94,
           "var_ytd": 6.73
@@ -6467,7 +6467,7 @@
             }
           ],
           "subtitulo": "Bono Tasa Fija ARS - 32.92% - vto. 05/2027",
-          "var_1d": 0.01,
+          "var_1d": 0.64,
           "var_1m": 1.58,
           "var_12m": 32.71,
           "var_ytd": 31.59
@@ -6512,7 +6512,7 @@
             }
           ],
           "subtitulo": "Bono Tasa Fija ARS - 35.75% - vto. 06/2027",
-          "var_1d": 0.01,
+          "var_1d": 0.5,
           "var_1m": 0.83,
           "var_12m": 32.2,
           "var_ytd": 32.2
@@ -6593,7 +6593,7 @@
             }
           ],
           "subtitulo": "Bono Tasa Fija ARS - 29.50% - vto. 05/2030",
-          "var_1d": 0.01,
+          "var_1d": 0.65,
           "var_1m": 1.53,
           "var_12m": 10.69,
           "var_ytd": 19.42
@@ -6824,7 +6824,7 @@
             }
           ],
           "subtitulo": "Bono TAMAR - vto. 02/2028",
-          "var_1d": 0.01,
+          "var_1d": 1.1,
           "var_1m": 1.72,
           "var_12m": 10.29,
           "var_ytd": 10.29
@@ -6853,7 +6853,7 @@
           "tipo_cupon": "Badlar Privada + Spread",
           "frecuencia_pago": "Trimestral",
           "amortizacion": "Bullet",
-          "tir": 30.99,
+          "tir": 31.0,
           "duration": 0.98,
           "dias_vto": 440,
           "fecha_emision": "2018-02-22",
@@ -6875,7 +6875,7 @@
             }
           ],
           "subtitulo": "Bono BADLAR - vto. 02/2028",
-          "var_1d": 0.02,
+          "var_1d": 1.74,
           "var_1m": 1.91,
           "var_12m": 20.05,
           "var_ytd": 16.7
@@ -6932,7 +6932,7 @@
             }
           ],
           "subtitulo": "Bono TAMAR - vto. 08/2028",
-          "var_1d": 0.01,
+          "var_1d": 1.24,
           "var_1m": 0.96,
           "var_12m": 9.39,
           "var_ytd": 9.39
@@ -6989,7 +6989,7 @@
             }
           ],
           "subtitulo": "Bono ARS - vto. 06/2028",
-          "var_1d": 0.01,
+          "var_1d": 1.25,
           "var_1m": 1.55,
           "var_12m": 13.81,
           "var_ytd": 13.81
@@ -7052,7 +7052,7 @@
             }
           ],
           "subtitulo": "Bono ARS - vto. 12/2028",
-          "var_1d": 0.01,
+          "var_1d": 1.15,
           "var_1m": 1.83,
           "var_12m": 8.53,
           "var_ytd": 8.53
@@ -7121,7 +7121,7 @@
             }
           ],
           "subtitulo": "Bono Dual - vto. 06/2029",
-          "var_1d": 0.02,
+          "var_1d": 2.0,
           "var_1m": 2.87,
           "var_12m": 15.91,
           "var_ytd": 15.91
@@ -7196,7 +7196,7 @@
             }
           ],
           "subtitulo": "Bono ARS - vto. 12/2029",
-          "var_1d": 0.02,
+          "var_1d": 2.13,
           "var_1m": 5.13,
           "var_12m": 9.61,
           "var_ytd": 9.61
@@ -7277,7 +7277,7 @@
             }
           ],
           "subtitulo": "Bono ARS - vto. 06/2030",
-          "var_1d": 0.03,
+          "var_1d": 2.55,
           "var_1m": 5.61,
           "var_12m": 11.18,
           "var_ytd": 11.18
@@ -7577,7 +7577,7 @@
             }
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2027",
-          "var_1d": 0.01,
+          "var_1d": 0.97,
           "var_1m": 1.8,
           "var_12m": 9.78,
           "var_ytd": 9.57
@@ -7769,7 +7769,7 @@
             }
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2028",
-          "var_1d": 0.04,
+          "var_1d": 4.14,
           "var_1m": -2.79,
           "var_12m": 7.45,
           "var_ytd": 2.61
@@ -7826,7 +7826,7 @@
             }
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2028",
-          "var_1d": 0.03,
+          "var_1d": 3.12,
           "var_1m": -8.72,
           "var_12m": 4.97,
           "var_ytd": -2.54
@@ -7961,7 +7961,7 @@
             }
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2027",
-          "var_1d": 0.01,
+          "var_1d": 0.51,
           "var_1m": 7.81,
           "var_12m": 29.38,
           "var_ytd": 25.38
@@ -8063,7 +8063,7 @@
             }
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2028",
-          "var_1d": 0.05,
+          "var_1d": 5.12,
           "var_1m": 2.48,
           "var_12m": 20.55,
           "var_ytd": 14.93
@@ -14836,19 +14836,19 @@
           "categoria": "Acciones Argentinas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 848.0,
+          "precio": 842.0,
           "open": 874.5,
           "high": 874.5,
           "low": 834.0,
           "moneda": "ARS",
-          "cap_bursatil": 2374399950848,
+          "cap_bursatil": 2357599928320,
           "ma50": 825.78,
           "ma200": 899.66,
-          "var_1d": -0.47,
+          "var_1d": -1.17,
           "var_1m": 4.67,
           "var_12m": -16.87,
           "subtitulo": "Materiales Básicos / Aluminio",
-          "var_ytd": -14.39
+          "var_ytd": -15.0
         },
         {
           "id": "ARG_CRES",
@@ -14904,7 +14904,7 @@
           "high": 1158.0,
           "low": 1100.0,
           "moneda": "ARS",
-          "cap_bursatil": 995650764800,
+          "cap_bursatil": null,
           "ma50": 1407.9,
           "ma200": 1827.11,
           "var_1d": 1.88,
@@ -14989,19 +14989,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 43796.8,
+          "precio": 44551.56,
           "open": 45419.4102,
           "high": 45419.4102,
           "low": 43277.9883,
           "moneda": "USD",
-          "cap_bursatil": 888768364544,
-          "ma50": 70565.29,
-          "ma200": 71018.23,
-          "var_1d": -15.68,
-          "var_1m": -35.85,
-          "var_12m": -34.01,
+          "cap_bursatil": 893170810880,
+          "ma50": 70580.73,
+          "ma200": 71022.09,
+          "var_1d": -13.59,
+          "var_1m": -34.72,
+          "var_12m": -32.84,
           "subtitulo": "Criptomoneda Líder / Reserva Digital",
-          "var_ytd": -49.95
+          "var_ytd": -49.09
         },
         {
           "id": "CRYPTO_ETH",
@@ -15010,19 +15010,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 1383.5,
+          "precio": 1401.55,
           "open": 1413.0953,
           "high": 1422.0745,
           "low": 1360.8191,
           "moneda": "USD",
-          "cap_bursatil": 170347003904,
-          "ma50": 2029.78,
-          "ma200": 2085.2,
-          "var_1d": -12.8,
-          "var_1m": -28.23,
-          "var_12m": -30.52,
+          "cap_bursatil": 170788487168,
+          "ma50": 2030.13,
+          "ma200": 2085.29,
+          "var_1d": -10.82,
+          "var_1m": -27.3,
+          "var_12m": -29.63,
           "subtitulo": "Contratos Inteligentes / Web3",
-          "var_ytd": -53.37
+          "var_ytd": -52.76
         },
         {
           "id": "CRYPTO_SOL",
@@ -15031,19 +15031,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 55.95,
+          "precio": 56.93,
           "open": 57.5825,
           "high": 57.5825,
           "low": 54.9514,
           "moneda": "USD",
-          "cap_bursatil": 33309980672,
-          "ma50": 85.12,
+          "cap_bursatil": 33680492544,
+          "ma50": 85.13,
           "ma200": 87.05,
-          "var_1d": -17.67,
-          "var_1m": -28.36,
-          "var_12m": -32.61,
+          "var_1d": -15.41,
+          "var_1m": -27.1,
+          "var_12m": -31.43,
           "subtitulo": "Blockchain de Alta Velocidad",
-          "var_ytd": -55.05
+          "var_ytd": -54.27
         },
         {
           "id": "CRYPTO_BNB",
@@ -15052,19 +15052,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 426.61,
+          "precio": 430.43,
           "open": 428.8985,
           "high": 431.553,
           "low": 420.8834,
           "moneda": "USD",
-          "cap_bursatil": 56396574720,
-          "ma50": 645.19,
-          "ma200": 649.09,
-          "var_1d": -16.57,
-          "var_1m": -32.22,
-          "var_12m": -30.44,
+          "cap_bursatil": 56433868800,
+          "ma50": 645.26,
+          "ma200": 649.11,
+          "var_1d": -14.91,
+          "var_1m": -31.62,
+          "var_12m": -29.82,
           "subtitulo": "Ecosistema BNB Chain",
-          "var_ytd": -50.58
+          "var_ytd": -50.14
         },
         {
           "id": "CRYPTO_XRP",
@@ -15073,19 +15073,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.7188,
+          "precio": 0.7275,
           "open": 0.7343,
           "high": 0.7343,
           "low": 0.7078,
           "moneda": "USD",
-          "cap_bursatil": 45932339200,
+          "cap_bursatil": 45998694400,
           "ma50": 1.11,
           "ma200": 1.21,
-          "var_1d": -15.35,
-          "var_1m": -28.79,
-          "var_12m": -45.75,
+          "var_1d": -13.4,
+          "var_1m": -27.97,
+          "var_12m": -45.12,
           "subtitulo": "Pagos y Liquidaciones",
-          "var_ytd": -60.93
+          "var_ytd": -60.46
         },
         {
           "id": "CRYPTO_ADA",
@@ -15094,19 +15094,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.1182,
+          "precio": 0.1203,
           "open": 0.121,
           "high": 0.121,
           "low": 0.1153,
           "moneda": "USD",
-          "cap_bursatil": 4374700544,
+          "cap_bursatil": 4403775488,
           "ma50": 0.18,
           "ma200": 0.19,
-          "var_1d": -15.45,
-          "var_1m": -29.73,
-          "var_12m": -51.95,
+          "var_1d": -13.28,
+          "var_1m": -28.42,
+          "var_12m": -51.06,
           "subtitulo": "Blockchain Proof of Stake",
-          "var_ytd": -64.48
+          "var_ytd": -63.85
         },
         {
           "id": "CRYPTO_DOGE",
@@ -15115,19 +15115,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.0454,
+          "precio": 0.0459,
           "open": 0.0469,
           "high": 0.0469,
           "low": 0.0444,
           "moneda": "USD",
-          "cap_bursatil": 7155595776,
+          "cap_bursatil": 7180586496,
           "ma50": 0.07,
           "ma200": 0.08,
-          "var_1d": -19.0,
-          "var_1m": -29.5,
-          "var_12m": -49.56,
+          "var_1d": -17.35,
+          "var_1m": -28.73,
+          "var_12m": -49.0,
           "subtitulo": "Moneda Digital Memética",
-          "var_ytd": -61.3
+          "var_ytd": -60.87
         },
         {
           "id": "CRYPTO_USDT",
@@ -15136,19 +15136,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.9983,
+          "precio": 0.9981,
           "open": 0.9998,
           "high": 0.9999,
-          "low": 0.9982,
+          "low": 0.998,
           "moneda": "USD",
-          "cap_bursatil": 172429115392,
+          "cap_bursatil": 172341035008,
           "ma50": 1.0,
           "ma200": 1.0,
-          "var_1d": 0.02,
-          "var_1m": -0.06,
-          "var_12m": -0.11,
+          "var_1d": 0.01,
+          "var_1m": -0.08,
+          "var_12m": -0.13,
           "subtitulo": "Stablecoin Dólar",
-          "var_ytd": -0.01
+          "var_ytd": -0.03
         }
       ]
     },
