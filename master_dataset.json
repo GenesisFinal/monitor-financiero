@@ -1134,6 +1134,45 @@
           "var_ytd": 6.67
         },
         {
+          "id": "TASA_SOFR",
+          "nombre": "Tasa SOFR Overnight (EE.UU.)",
+          "categoria": "Tasas Internacionales",
+          "tipo": "rate",
+          "precio": 3.93,
+          "moneda": "%",
+          "var_1d": -1.5,
+          "var_1m": -0.51,
+          "var_12m": -4.61,
+          "subtitulo": "Secured Overnight Financing Rate (NY Fed)",
+          "var_ytd": 1.55
+        },
+        {
+          "id": "TASA_SOFR_30D",
+          "nombre": "SOFR Promedio Compuesto 30 Días",
+          "categoria": "Tasas Internacionales",
+          "tipo": "rate",
+          "precio": 3.9354,
+          "moneda": "%",
+          "var_1d": -0.03,
+          "var_1m": 0.71,
+          "var_12m": -1.69,
+          "subtitulo": "30-Day Compounded Average SOFR (NY Fed)",
+          "var_ytd": 3.93
+        },
+        {
+          "id": "TASA_SOFR_90D",
+          "nombre": "SOFR Promedio Compuesto 90 Días",
+          "categoria": "Tasas Internacionales",
+          "tipo": "rate",
+          "precio": 3.8891,
+          "moneda": "%",
+          "var_1d": 0.08,
+          "var_1m": 2.66,
+          "var_12m": -7.02,
+          "subtitulo": "90-Day Compounded Average SOFR (NY Fed)",
+          "var_ytd": -3.03
+        },
+        {
           "id": "TASA_ECB_DEP",
           "nombre": "Tasa de Depósito BCE (Europa)",
           "categoria": "Tasas Internacionales",
