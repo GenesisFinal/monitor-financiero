@@ -2337,11 +2337,132 @@ def fetch_etfs():
     print(f"   [ETFs] {len(items)} fondos cotizados procesados exitosamente.")
     return items, series_map
 
+def compute_item_ytd(item, series_pts, current_year):
+    """Calcula var_ytd (%) para un item usando su serie histórica."""
+    if not series_pts or not item.get('precio'):
+        return
+    prev_year_pts = [p for p in series_pts if (p.get('date') or p.get('time', '')) < f"{current_year}-01-01"]
+    if prev_year_pts:
+        close_eoy = float(prev_year_pts[-1]['close'])
+        if close_eoy > 0:
+            item['var_ytd'] = round(((float(item['precio']) - close_eoy) / close_eoy) * 100, 2)
+    elif item.get('var_ytd') is None:
+        curr_pts = [p for p in series_pts if (p.get('date') or p.get('time', '')) >= f"{current_year}-01-01"]
+        if len(curr_pts) >= 2:
+            c_start = float(curr_pts[0]['close'])
+            if c_start > 0:
+                item['var_ytd'] = round(((float(item['precio']) - c_start) / c_start) * 100, 2)
+
+def fetch_tasas_internacionales(prev_series):
+    """Obtiene rendimientos del Tesoro (Yahoo Finance) y tasas oficiales (NY Fed EFFR/SOFR/SOFRAI + BCE)."""
+    tasas_int_items, tasas_int_series = fetch_yahoo_market_group(CONFIG_TASAS_INT, 'Tasas Internacionales')
+    fred_configs = [
+        ('TASA_FED_FUNDS', 'DFEDTARU', 'Tasa de Referencia Fed (EE.UU.)', 'Target Range Federal Reserve', 4.00, 2),
+        ('TASA_SOFR', 'SOFR', 'Tasa SOFR Overnight (EE.UU.)', 'Secured Overnight Financing Rate (NY Fed)', 3.93, 4),
+        ('TASA_SOFR_30D', 'SOFR30DAYAVG', 'SOFR Promedio Compuesto 30 Días', '30-Day Compounded Average SOFR (NY Fed)', 3.94, 4),
+        ('TASA_SOFR_90D', 'SOFR90DAYAVG', 'SOFR Promedio Compuesto 90 Días', '90-Day Compounded Average SOFR (NY Fed)', 3.89, 4),
+        ('TASA_ECB_DEP', 'ECBDFR', 'Tasa de Depósito BCE (Europa)', 'Banco Central Europeo', 2.50, 2),
+    ]
+
+    sofrai_rows = []
+    try:
+        r_sofrai = requests.get(
+            'https://markets.newyorkfed.org/api/rates/secured/sofrai/search.json?startDate=2020-03-02',
+            headers=HEADERS,
+            timeout=20
+        )
+        if r_sofrai.status_code == 200:
+            sofrai_rows = r_sofrai.json().get('refRates', [])
+    except Exception as e:
+        print(f'   [Warn NY Fed SOFRAI]: {e}')
+
+    for tid, fred_id, t_nom, t_sub, fb_val, decimals in fred_configs:
+        pts_by_dt = {}
+        for p_old in prev_series.get(tid, []):
+            dt_old = p_old.get('date')
+            cl_old = safe_float(p_old.get('close'))
+            if dt_old and cl_old is not None:
+                pts_by_dt[dt_old] = round(cl_old, decimals)
+
+        if tid == 'TASA_FED_FUNDS':
+            try:
+                r_nyf = requests.get('https://markets.newyorkfed.org/api/rates/unsecured/effr/last/500.json', headers=HEADERS, timeout=10)
+                if r_nyf.status_code == 200:
+                    for row in r_nyf.json().get('refRates', []):
+                        dt_f = row.get('effectiveDate')
+                        val_f = safe_float(row.get('targetRateTo') or row.get('percentRate'))
+                        if dt_f and val_f is not None:
+                            pts_by_dt[dt_f] = round(val_f, decimals)
+            except Exception as e:
+                print(f'   [Warn NY Fed {tid}]: {e}')
+        elif tid == 'TASA_SOFR':
+            try:
+                r_sofr = requests.get(
+                    'https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2018-04-03',
+                    headers=HEADERS,
+                    timeout=20
+                )
+                if r_sofr.status_code == 200:
+                    for row in r_sofr.json().get('refRates', []):
+                        dt_f = row.get('effectiveDate')
+                        val_f = safe_float(row.get('percentRate'))
+                        if dt_f and val_f is not None:
+                            pts_by_dt[dt_f] = round(val_f, decimals)
+            except Exception as e:
+                print(f'   [Warn NY Fed {tid}]: {e}')
+        elif tid in ('TASA_SOFR_30D', 'TASA_SOFR_90D'):
+            avg_key = 'average30day' if tid == 'TASA_SOFR_30D' else 'average90day'
+            for row in sofrai_rows:
+                dt_f = row.get('effectiveDate')
+                val_f = safe_float(row.get(avg_key))
+                if dt_f and val_f is not None:
+                    pts_by_dt[dt_f] = round(val_f, decimals)
+        elif tid == 'TASA_ECB_DEP':
+            try:
+                r_ecb = requests.get('https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata&startPeriod=2016-01-01', headers=HEADERS, timeout=10)
+                if r_ecb.status_code == 200:
+                    lines_ecb = r_ecb.text.strip().splitlines()
+                    if len(lines_ecb) > 1:
+                        hdr_cols = lines_ecb[0].split(',')
+                        idx_dt = hdr_cols.index('TIME_PERIOD') if 'TIME_PERIOD' in hdr_cols else 8
+                        idx_val = hdr_cols.index('OBS_VALUE') if 'OBS_VALUE' in hdr_cols else 9
+                        for ln in lines_ecb[1:]:
+                            parts = ln.split(',')
+                            if len(parts) > max(idx_dt, idx_val):
+                                dt_e = parts[idx_dt]
+                                val_e = safe_float(parts[idx_val])
+                                if dt_e and dt_e >= '2016-01-01' and val_e is not None:
+                                    if datetime.date.fromisoformat(dt_e).weekday() < 5:
+                                        pts_by_dt[dt_e] = round(val_e, decimals)
+            except Exception as e:
+                print(f'   [Warn ECB API {tid}]: {e}')
+
+        pts_fred = [{'date': d, 'close': pts_by_dt[d]} for d in sorted(pts_by_dt.keys())]
+        last_f_val = pts_fred[-1]['close'] if pts_fred else fb_val
+        vars_f = calc_variations(pts_fred)
+        tasas_int_items.append({
+            'id': tid,
+            'nombre': t_nom,
+            'categoria': 'Tasas Internacionales',
+            'tipo': 'rate',
+            'precio': last_f_val,
+            'moneda': '%',
+            'var_1d': vars_f['var_1d'],
+            'var_1m': vars_f['var_1m'],
+            'var_12m': vars_f['var_12m'],
+            'subtitulo': t_sub
+        })
+        if pts_fred:
+            tasas_int_series[tid] = pts_fred
+
+    return tasas_int_items, tasas_int_series
+
 def main():
     import argparse
     parser = argparse.ArgumentParser(description='Actualizador Incremental del Monitor Financiero')
     parser.add_argument('--force-all', action='store_true', help='Fuerza la descarga completa de todos los activos sin delta')
     parser.add_argument('--reconcile-fci', action='store_true', help='Fuerza la reconciliación total de cuotapartes de FCI')
+    parser.add_argument('--only-tasas-int', action='store_true', help='Actualiza únicamente la sección Tasas Internacionales preservando el resto')
     args, _ = parser.parse_known_args()
 
     now_dt = datetime.datetime.now()
@@ -2372,6 +2493,45 @@ def main():
                 prev_series = json.load(f)
         except Exception:
             prev_series = {}
+
+    if args.only_tasas_int:
+        print('-> [Modo Selectivo] Actualizando únicamente Tasas Internacionales (preservando el resto)...')
+        tasas_int_items, tasas_int_series = fetch_tasas_internacionales(prev_series)
+        current_year = datetime.datetime.now().year
+        for item in tasas_int_items:
+            iid = item.get('id')
+            compute_item_ytd(item, tasas_int_series.get(iid), current_year)
+
+        if not prev_master:
+            prev_master = {
+                'version': '2.0',
+                'marca': 'La Segunda Seguros',
+                'ultima_actualizacion': NOW_STR,
+                'fecha_cierre': TODAY_STR,
+                'secciones': {}
+            }
+        prev_master.setdefault('secciones', {})
+        prev_master['secciones']['tasas_internacionales'] = {
+            'titulo': 'Tasas Internacionales',
+            'icono': 'trending-up',
+            'items': tasas_int_items
+        }
+
+        for k, v in tasas_int_series.items():
+            clean_pts = []
+            for p in v[-2600:]:
+                dt = p.get('date') or p.get('time') or p.get('fecha')
+                c = safe_float(p.get('close'))
+                if dt and c is not None and datetime.date.fromisoformat(dt).weekday() < 5:
+                    clean_pts.append({'date': dt, 'close': round(c, 4)})
+            prev_series[k] = clean_pts
+
+        with open('master_dataset.json', 'w', encoding='utf-8') as f:
+            json.dump(prev_master, f, ensure_ascii=False, indent=2)
+        with open('series_historicas.json', 'w', encoding='utf-8') as f:
+            json.dump(prev_series, f, separators=(',', ':'), ensure_ascii=False)
+        print(f"=== TASAS INTERNACIONALES ACTUALIZADAS ({len(tasas_int_items)} instrumentos) ===")
+        return
 
     is_same_day = (prev_master.get('fecha_cierre') == TODAY_STR)
     prev_secciones = prev_master.get('secciones', {}) if is_same_day else {}
@@ -2430,72 +2590,14 @@ def main():
     process_yahoo_group(CONFIG_COMMODITIES, 'Commodities', 'commodities', 'layers')
 
     # 5. Tasas Internacionales
-    if is_same_day and 'tasas_internacionales' in prev_secciones and not args.force_all:
+    required_tasas_int = {'TASA_SOFR', 'TASA_SOFR_30D', 'TASA_SOFR_90D'}
+    prev_tasas_int_ids = {x.get('id') for x in prev_secciones.get('tasas_internacionales', {}).get('items', [])}
+    if is_same_day and 'tasas_internacionales' in prev_secciones and required_tasas_int.issubset(prev_tasas_int_ids) and not args.force_all:
         master_dataset['secciones']['tasas_internacionales'] = prev_secciones['tasas_internacionales']
         stats_skipped += len(prev_secciones['tasas_internacionales'].get('items', []))
         print(f'   [Delta Tasas Internacionales] Reutilizando datos de hoy.')
     else:
-        tasas_int_items, tasas_int_series = fetch_yahoo_market_group(CONFIG_TASAS_INT, 'Tasas Internacionales')
-        fred_configs = [
-            ('TASA_FED_FUNDS', 'DFEDTARU', 'Tasa de Referencia Fed (EE.UU.)', 'Target Range Federal Reserve', 4.00),
-            ('TASA_ECB_DEP', 'ECBDFR', 'Tasa de Depósito BCE (Europa)', 'Banco Central Europeo', 2.50)
-        ]
-        for tid, fred_id, t_nom, t_sub, fb_val in fred_configs:
-            pts_by_dt = {}
-            for p_old in prev_series.get(tid, []):
-                dt_old = p_old.get('date')
-                cl_old = safe_float(p_old.get('close'))
-                if dt_old and cl_old is not None:
-                    pts_by_dt[dt_old] = round(cl_old, 2)
-
-            if tid == 'TASA_FED_FUNDS':
-                try:
-                    r_nyf = requests.get('https://markets.newyorkfed.org/api/rates/unsecured/effr/last/500.json', headers=HEADERS, timeout=10)
-                    if r_nyf.status_code == 200:
-                        for row in r_nyf.json().get('refRates', []):
-                            dt_f = row.get('effectiveDate')
-                            val_f = safe_float(row.get('targetRateTo') or row.get('percentRate'))
-                            if dt_f and val_f is not None:
-                                pts_by_dt[dt_f] = round(val_f, 2)
-                except Exception as e:
-                    print(f'   [Warn NY Fed {tid}]: {e}')
-            elif tid == 'TASA_ECB_DEP':
-                try:
-                    r_ecb = requests.get('https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata&startPeriod=2016-01-01', headers=HEADERS, timeout=10)
-                    if r_ecb.status_code == 200:
-                        lines_ecb = r_ecb.text.strip().splitlines()
-                        if len(lines_ecb) > 1:
-                            hdr_cols = lines_ecb[0].split(',')
-                            idx_dt = hdr_cols.index('TIME_PERIOD') if 'TIME_PERIOD' in hdr_cols else 8
-                            idx_val = hdr_cols.index('OBS_VALUE') if 'OBS_VALUE' in hdr_cols else 9
-                            for ln in lines_ecb[1:]:
-                                parts = ln.split(',')
-                                if len(parts) > max(idx_dt, idx_val):
-                                    dt_e = parts[idx_dt]
-                                    val_e = safe_float(parts[idx_val])
-                                    if dt_e and dt_e >= '2016-01-01' and val_e is not None:
-                                        if datetime.date.fromisoformat(dt_e).weekday() < 5:
-                                            pts_by_dt[dt_e] = round(val_e, 2)
-                except Exception as e:
-                    print(f'   [Warn ECB API {tid}]: {e}')
-
-            pts_fred = [{'date': d, 'close': pts_by_dt[d]} for d in sorted(pts_by_dt.keys())]
-            last_f_val = pts_fred[-1]['close'] if pts_fred else fb_val
-            vars_f = calc_variations(pts_fred)
-            tasas_int_items.append({
-                'id': tid,
-                'nombre': t_nom,
-                'categoria': 'Tasas Internacionales',
-                'tipo': 'rate',
-                'precio': last_f_val,
-                'moneda': '%',
-                'var_1d': vars_f['var_1d'],
-                'var_1m': vars_f['var_1m'],
-                'var_12m': vars_f['var_12m'],
-                'subtitulo': t_sub
-            })
-            if pts_fred:
-                tasas_int_series[tid] = pts_fred
+        tasas_int_items, tasas_int_series = fetch_tasas_internacionales(prev_series)
         master_dataset['secciones']['tasas_internacionales'] = {'titulo': 'Tasas Internacionales', 'icono': 'trending-up', 'items': tasas_int_items}
         all_series.update(tasas_int_series)
         stats_updated += len(tasas_int_items)
@@ -2613,18 +2715,7 @@ def main():
             if iid in ['INFLACION_IPC_INDEC', 'INFLACION_IPC_INTERANUAL']:
                 continue
             if iid in all_series and all_series[iid]:
-                pts = all_series[iid]
-                prev_year_pts = [p for p in pts if (p.get('date') or p.get('time', '')) < f"{current_year}-01-01"]
-                if prev_year_pts:
-                    close_eoy = float(prev_year_pts[-1]['close'])
-                    if close_eoy > 0 and item.get('precio'):
-                        item['var_ytd'] = round(((float(item['precio']) - close_eoy) / close_eoy) * 100, 2)
-                elif item.get('var_ytd') is None:
-                    curr_pts = [p for p in pts if (p.get('date') or p.get('time', '')) >= f"{current_year}-01-01"]
-                    if curr_pts and len(curr_pts) >= 2 and item.get('precio'):
-                        c_start = float(curr_pts[0]['close'])
-                        if c_start > 0:
-                            item['var_ytd'] = round(((float(item['precio']) - c_start) / c_start) * 100, 2)
+                compute_item_ytd(item, all_series[iid], current_year)
 
     # Filtrar estrictamente días sin operación (fines de semana y feriados bursátiles)
     byma_op_dates = set()
@@ -2650,13 +2741,15 @@ def main():
         
     print('-> Compactando y guardando series_historicas.json (solo ruedas con operación real)...')
     compact_series = {}
+    intl_tasa_ids = {'TASA_FED_FUNDS', 'TASA_ECB_DEP', 'TASA_SOFR', 'TASA_SOFR_30D', 'TASA_SOFR_90D', 'TASA_US10Y', 'TASA_US3M', 'TASA_US30Y'}
+    us_holiday_exempt_tasas = {'TASA_ECB_DEP', 'TASA_SOFR', 'TASA_SOFR_30D', 'TASA_SOFR_90D'}
     for k, v in all_series.items():
         if isinstance(v, list) and v:
             clean_pts = []
             is_24_7 = (k.startswith('CRYPTO_') or k == 'USD_CRIPTO' or k in ['INFLACION_IPC_INDEC', 'INFLACION_IPC_INTERANUAL'])
             is_arg = (
                 k.startswith('USD_') or k == 'RIESGO_PAIS' or
-                (k.startswith('TASA_') and k not in ['TASA_FED_FUNDS', 'TASA_ECB_DEP']) or
+                (k.startswith('TASA_') and k not in intl_tasa_ids) or
                 k.startswith('BONO_') or k.startswith('ON_') or
                 k.startswith('ARG_') or k.startswith('CEDEAR_') or k.startswith('FCI_')
             )
@@ -2669,7 +2762,7 @@ def main():
                             continue
                         if is_arg and byma_op_dates and dt >= '2016-10-20' and dt not in byma_op_dates:
                             continue
-                        if not is_arg and us_op_dates and dt >= '2016-10-20' and not k.startswith('IDX_') and not k.startswith('FX_') and k != 'TASA_ECB_DEP' and dt not in us_op_dates:
+                        if not is_arg and us_op_dates and dt >= '2016-10-20' and not k.startswith('IDX_') and not k.startswith('FX_') and k not in us_holiday_exempt_tasas and dt not in us_op_dates:
                             continue
                     clean_pts.append({'date': dt, 'close': round(c, 4)})
             compact_series[k] = clean_pts
