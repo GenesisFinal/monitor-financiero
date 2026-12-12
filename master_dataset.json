@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "marca": "La Segunda Seguros",
-  "ultima_actualizacion": "2026-12-12 08:26:49",
+  "ultima_actualizacion": "2026-12-12 09:19:50",
   "fecha_cierre": "2026-12-12",
   "secciones": {
     "dolar": {
@@ -32,7 +32,7 @@
           "compra": 1660.0,
           "venta": 1680.0,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-12T05:44:00.000Z",
+          "fecha_actualizacion": "2026-12-12T12:05:00.000Z",
           "var_1d": -0.3,
           "var_1m": 6.71,
           "var_12m": 10.96,
@@ -47,7 +47,7 @@
           "compra": 1650.8,
           "venta": 1665.4,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-12T05:44:00.000Z",
+          "fecha_actualizacion": "2026-12-12T12:05:00.000Z",
           "var_1d": -0.91,
           "var_1m": 5.42,
           "var_12m": 10.5,
@@ -62,7 +62,7 @@
           "compra": 1758.9,
           "venta": 1761.2,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-12T05:44:00.000Z",
+          "fecha_actualizacion": "2026-12-12T12:05:00.000Z",
           "var_1d": 0.06,
           "var_1m": 5.27,
           "var_12m": 15.15,
@@ -88,15 +88,15 @@
           "nombre": "Dólar Cripto",
           "categoria": "Dólar",
           "tipo": "single_price",
-          "precio": 1758.5,
-          "compra": 1754.43,
-          "venta": 1758.5,
+          "precio": 1757.29,
+          "compra": 1753.6,
+          "venta": 1757.29,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-12T05:44:00.000Z",
-          "var_1d": 0.51,
-          "var_1m": -0.57,
-          "var_12m": 20.26,
-          "var_ytd": 14.14
+          "fecha_actualizacion": "2026-12-12T12:05:00.000Z",
+          "var_1d": 0.44,
+          "var_1m": -0.64,
+          "var_12m": 20.17,
+          "var_ytd": 14.06
         },
         {
           "id": "USD_TARJETA",
@@ -13390,6 +13390,7 @@
           "cap_bursatil": 5117750272,
           "tags": [
             "day_losers",
+            "losers_52w",
             "most_actives"
           ],
           "tipo": "market_asset",
@@ -13624,25 +13625,6 @@
           "var_ytd": 372.65
         },
         {
-          "id": "EQ_MAAS",
-          "symbol": "MAAS",
-          "nombre": "Maase Inc.",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 15.17,
-          "var_1d": -2.13,
-          "var_1m": 46.71,
-          "var_12m": 241.67,
-          "volumen": 140200.0,
-          "cap_bursatil": 6708483072,
-          "tags": [
-            "gainers_52w"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": 180.93
-        },
-        {
           "id": "EQ_CDNA",
           "symbol": "CDNA",
           "nombre": "CareDx, Inc.",
@@ -13700,6 +13682,25 @@
           "var_ytd": 263.29
         },
         {
+          "id": "EQ_MAAS",
+          "symbol": "MAAS",
+          "nombre": "Maase Inc.",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 15.17,
+          "var_1d": -2.13,
+          "var_1m": 46.71,
+          "var_12m": 241.67,
+          "volumen": 140200.0,
+          "cap_bursatil": 6708483072,
+          "tags": [
+            "gainers_52w"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": 180.93
+        },
+        {
           "id": "EQ_SNDK",
           "symbol": "SNDK",
           "nombre": "Sandisk Corporation",
@@ -13737,6 +13738,25 @@
           ],
           "tipo": "market_asset",
           "var_ytd": -74.74
+        },
+        {
+          "id": "EQ_RGC",
+          "symbol": "RGC",
+          "nombre": "Regencell Bioscience Holdings Limited",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 4.44,
+          "var_1d": -7.5,
+          "var_1m": -17.93,
+          "var_12m": -74.28,
+          "volumen": 47800.0,
+          "cap_bursatil": 2201726720,
+          "tags": [
+            "losers_52w"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": -78.86
         },
         {
           "id": "EQ_JOBY",
@@ -13796,25 +13816,6 @@
           "var_ytd": -69.33
         },
         {
-          "id": "EQ_RGC",
-          "symbol": "RGC",
-          "nombre": "Regencell Bioscience Holdings Limited",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 4.44,
-          "var_1d": -7.5,
-          "var_1m": -17.93,
-          "var_12m": -74.28,
-          "volumen": 47800.0,
-          "cap_bursatil": 2201726720,
-          "tags": [
-            "losers_52w"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": -78.86
-        },
-        {
           "id": "EQ_FLUT",
           "symbol": "FLUT",
           "nombre": "Flutter Entertainment plc",
@@ -13853,6 +13854,25 @@
           "var_ytd": -66.97
         },
         {
+          "id": "EQ_FICO",
+          "symbol": "FICO",
+          "nombre": "Fair Isaac Corporation",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 611.59,
+          "var_1d": -2.01,
+          "var_1m": -16.09,
+          "var_12m": -66.17,
+          "volumen": 532200.0,
+          "cap_bursatil": 13076362240,
+          "tags": [
+            "losers_52w"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": -63.82
+        },
+        {
           "id": "EQ_CBRS",
           "symbol": "CBRS",
           "nombre": "Cerebras Systems Inc.",
@@ -13870,44 +13890,6 @@
           ],
           "tipo": "market_asset",
           "var_ytd": -66.15
-        },
-        {
-          "id": "EQ_ASTS",
-          "symbol": "ASTS",
-          "nombre": "AST SpaceMobile, Inc.",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 23.91,
-          "var_1d": -4.09,
-          "var_1m": -34.71,
-          "var_12m": -64.74,
-          "volumen": 11061100.0,
-          "cap_bursatil": 9581406208,
-          "tags": [
-            "losers_52w"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": -67.08
-        },
-        {
-          "id": "EQ_BMNR",
-          "symbol": "BMNR",
-          "nombre": "Bitmine Immersion Technologies, Inc.",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 11.31,
-          "var_1d": -2.92,
-          "var_1m": -41.17,
-          "var_12m": -63.43,
-          "volumen": 31898600.0,
-          "cap_bursatil": 7085160960,
-          "tags": [
-            "losers_52w"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": -58.31
         },
         {
           "id": "EQ_SPCX",
@@ -14826,7 +14808,7 @@
           "high": 9700.0,
           "low": 9400.0,
           "moneda": "ARS",
-          "cap_bursatil": 6192494542848,
+          "cap_bursatil": 6092197724160,
           "ma50": 9874.2,
           "ma200": 11700.88,
           "var_1d": 2.0,
@@ -15037,19 +15019,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 47736.76,
+          "precio": 47682.89,
           "open": 46934.4688,
           "high": 47753.5117,
           "low": 46934.4688,
           "moneda": "USD",
-          "cap_bursatil": 960164003840,
-          "ma50": 64996.84,
-          "ma200": 69836.6,
-          "var_1d": 1.75,
-          "var_1m": -20.56,
-          "var_12m": -29.06,
+          "cap_bursatil": 959591874560,
+          "ma50": 64995.76,
+          "ma200": 69836.33,
+          "var_1d": 2.04,
+          "var_1m": -20.65,
+          "var_12m": -29.14,
           "subtitulo": "Criptomoneda Líder / Reserva Digital",
-          "var_ytd": -45.45
+          "var_ytd": -45.51
         },
         {
           "id": "CRYPTO_ETH",
@@ -15058,19 +15040,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 1463.86,
+          "precio": 1464.9,
           "open": 1448.7328,
           "high": 1465.3639,
           "low": 1448.7328,
           "moneda": "USD",
-          "cap_bursatil": 178975473664,
-          "ma50": 1873.94,
+          "cap_bursatil": 179199180800,
+          "ma50": 1873.96,
           "ma200": 2058.7,
-          "var_1d": 0.37,
-          "var_1m": -12.98,
-          "var_12m": -29.12,
+          "var_1d": 0.9,
+          "var_1m": -12.92,
+          "var_12m": -29.07,
           "subtitulo": "Contratos Inteligentes / Web3",
-          "var_ytd": -50.66
+          "var_ytd": -50.63
         },
         {
           "id": "CRYPTO_SOL",
@@ -15079,19 +15061,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 58.01,
+          "precio": 58.08,
           "open": 57.2718,
           "high": 58.0666,
           "low": 57.2718,
           "moneda": "USD",
-          "cap_bursatil": 34420977664,
+          "cap_bursatil": 34504863744,
           "ma50": 77.87,
           "ma200": 86.01,
-          "var_1d": 1.01,
-          "var_1m": -17.38,
-          "var_12m": -28.21,
+          "var_1d": 1.34,
+          "var_1m": -17.28,
+          "var_12m": -28.13,
           "subtitulo": "Blockchain de Alta Velocidad",
-          "var_ytd": -53.4
+          "var_ytd": -53.34
         },
         {
           "id": "CRYPTO_BNB",
@@ -15100,19 +15082,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 450.37,
+          "precio": 450.26,
           "open": 445.4187,
           "high": 450.9532,
           "low": 445.4187,
           "moneda": "USD",
-          "cap_bursatil": 59200966656,
+          "cap_bursatil": 59207806976,
           "ma50": 599.76,
           "ma200": 640.84,
-          "var_1d": 1.67,
-          "var_1m": -17.74,
-          "var_12m": -24.09,
+          "var_1d": 2.4,
+          "var_1m": -17.76,
+          "var_12m": -24.11,
           "subtitulo": "Ecosistema BNB Chain",
-          "var_ytd": -47.83
+          "var_ytd": -47.84
         },
         {
           "id": "CRYPTO_XRP",
@@ -15121,19 +15103,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.7806,
+          "precio": 0.7828,
           "open": 0.7747,
-          "high": 0.7825,
+          "high": 0.7828,
           "low": 0.7739,
           "moneda": "USD",
-          "cap_bursatil": 49755422720,
+          "cap_bursatil": 49899069440,
           "ma50": 1.02,
           "ma200": 1.19,
-          "var_1d": 0.06,
-          "var_1m": -16.19,
-          "var_12m": -40.67,
+          "var_1d": 0.88,
+          "var_1m": -15.95,
+          "var_12m": -40.5,
           "subtitulo": "Pagos y Liquidaciones",
-          "var_ytd": -57.58
+          "var_ytd": -57.46
         },
         {
           "id": "CRYPTO_ADA",
@@ -15142,19 +15124,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.1251,
+          "precio": 0.1253,
           "open": 0.1252,
           "high": 0.1264,
           "low": 0.1247,
           "moneda": "USD",
-          "cap_bursatil": 4613512704,
+          "cap_bursatil": 4619387392,
           "ma50": 0.16,
           "ma200": 0.19,
-          "var_1d": -0.34,
-          "var_1m": -13.31,
-          "var_12m": -49.54,
+          "var_1d": 0.34,
+          "var_1m": -13.17,
+          "var_12m": -49.46,
           "subtitulo": "Blockchain Proof of Stake",
-          "var_ytd": -62.41
+          "var_ytd": -62.35
         },
         {
           "id": "CRYPTO_DOGE",
@@ -15163,19 +15145,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.0476,
+          "precio": 0.0477,
           "open": 0.0473,
           "high": 0.0479,
           "low": 0.0473,
           "moneda": "USD",
-          "cap_bursatil": 7482615808,
+          "cap_bursatil": 7491195904,
           "ma50": 0.06,
           "ma200": 0.08,
-          "var_1d": 0.72,
-          "var_1m": -13.77,
-          "var_12m": -48.26,
+          "var_1d": 1.3,
+          "var_1m": -13.59,
+          "var_12m": -48.15,
           "subtitulo": "Moneda Digital Memética",
-          "var_ytd": -59.42
+          "var_ytd": -59.34
         },
         {
           "id": "CRYPTO_USDT",
@@ -15189,7 +15171,7 @@
           "high": 0.9997,
           "low": 0.9992,
           "moneda": "USD",
-          "cap_bursatil": 171805048832,
+          "cap_bursatil": 171819909120,
           "ma50": 1.0,
           "ma200": 1.0,
           "var_1d": 0.03,
