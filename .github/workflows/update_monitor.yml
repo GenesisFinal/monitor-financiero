@@ -2,6 +2,8 @@ name: Actualizar Monitor Financiero 24/7
 
 on:
   schedule:
+    # 0. 10:15 ART (13:15 UTC) Lunes a Viernes - Publicación matinal SOFR / NY Fed
+    - cron: '15 13 * * 1-5'
     # 1. 18:37 ART (21:37 UTC) Lunes a Viernes - Cierre BYMA y Wall Street
     - cron: '37 21 * * 1-5'
     # 2. 20:17 ART (23:17 UTC) Lunes a Viernes - Cierres Tardíos y Cuotapartes FCI
@@ -15,13 +17,20 @@ on:
     # 6. 06:17 ART (09:17 UTC) Martes a Sábado - Cierres Consolidados de Asia y Pre-Apertura
     - cron: '17 9 * * 2-6'
   workflow_dispatch:
+  repository_dispatch:
+    types: [trigger-update]
 
 permissions:
   contents: write
 
+concurrency:
+  group: update-monitor-financial-data
+  cancel-in-progress: false
+
 jobs:
   update-financial-data:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -49,4 +58,8 @@ jobs:
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
           git add -A
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update financial data [skip ci]" && git push)
+          if ! git diff --quiet || ! git diff --staged --quiet; then
+            git commit -m "Auto-update financial data [skip ci]"
+            git pull --rebase --autostash origin main
+            git push
+          fi
