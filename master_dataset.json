@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "marca": "La Segunda Seguros",
-  "ultima_actualizacion": "2026-12-19 06:58:26",
+  "ultima_actualizacion": "2026-12-19 12:01:19",
   "fecha_cierre": "2026-12-19",
   "secciones": {
     "dolar": {
@@ -17,7 +17,7 @@
           "compra": 1600.0,
           "venta": 1650.0,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-18T18:50:00.000Z",
+          "fecha_actualizacion": "2026-12-18T18:55:00.000Z",
           "var_1d": 0.3,
           "var_1m": 4.1,
           "var_12m": 11.49,
@@ -32,7 +32,7 @@
           "compra": 1670.0,
           "venta": 1690.0,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-18T21:48:00.000Z",
+          "fecha_actualizacion": "2026-12-19T12:05:00.000Z",
           "var_1d": -0.29,
           "var_1m": 3.05,
           "var_12m": 10.46,
@@ -47,7 +47,7 @@
           "compra": 1655.5,
           "venta": 1661.3,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-18T21:48:00.000Z",
+          "fecha_actualizacion": "2026-12-19T12:05:00.000Z",
           "var_1d": -1.02,
           "var_1m": 0.7,
           "var_12m": 10.64,
@@ -62,7 +62,7 @@
           "compra": 1746.3,
           "venta": 1748.2,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-18T21:48:00.000Z",
+          "fecha_actualizacion": "2026-12-19T12:05:00.000Z",
           "var_1d": 0.09,
           "var_1m": 0.0,
           "var_12m": 14.76,
@@ -88,15 +88,15 @@
           "nombre": "Dólar Cripto",
           "categoria": "Dólar",
           "tipo": "single_price",
-          "precio": 1745.52,
-          "compra": 1740.11,
-          "venta": 1745.52,
+          "precio": 1742.81,
+          "compra": 1738.57,
+          "venta": 1742.81,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-18T21:48:00.000Z",
-          "var_1d": 0.31,
-          "var_1m": 0.19,
-          "var_12m": 18.98,
-          "var_ytd": 13.3
+          "fecha_actualizacion": "2026-12-19T12:05:00.000Z",
+          "var_1d": -0.16,
+          "var_1m": 0.15,
+          "var_12m": 18.45,
+          "var_ytd": 13.12
         },
         {
           "id": "USD_TARJETA",
@@ -107,7 +107,7 @@
           "compra": 2080.0,
           "venta": 2145.0,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-18T18:50:00.000Z",
+          "fecha_actualizacion": "2026-12-18T18:55:00.000Z",
           "var_1d": 0.3,
           "var_1m": 4.1,
           "var_12m": 11.49,
@@ -13214,7 +13214,8 @@
           "volumen": 31549900.0,
           "cap_bursatil": 3960256512,
           "tags": [
-            "day_gainers"
+            "day_gainers",
+            "losers_52w"
           ],
           "tipo": "market_asset",
           "var_ytd": -60.15
@@ -13365,7 +13366,7 @@
           "var_1m": 23.79,
           "var_12m": 323.21,
           "volumen": 2100900.0,
-          "cap_bursatil": 7918093312,
+          "cap_bursatil": 8339241984,
           "tags": [
             "day_losers",
             "gainers_52w"
@@ -13461,7 +13462,7 @@
           "var_1m": 14.33,
           "var_12m": 191.87,
           "volumen": 69951600.0,
-          "cap_bursatil": 915176947712,
+          "cap_bursatil": 911726346240,
           "tags": [
             "day_losers"
           ],
@@ -13594,7 +13595,7 @@
           "var_1m": 42.66,
           "var_12m": 437.81,
           "volumen": 11365900.0,
-          "cap_bursatil": 7365153280,
+          "cap_bursatil": 7436534784,
           "tags": [
             "gainers_52w"
           ],
@@ -13621,23 +13622,23 @@
           "var_ytd": 411.5
         },
         {
-          "id": "EQ_SLS",
-          "symbol": "SLS",
-          "nombre": "SELLAS Life Sciences Group, Inc.",
+          "id": "EQ_ETON",
+          "symbol": "ETON",
+          "nombre": "Eton Pharmaceuticals, Inc.",
           "categoria": "Acciones Mundiales",
           "subtitulo": "Acción Global",
           "moneda": "USD",
-          "precio": 10.81,
-          "var_1d": -5.67,
-          "var_1m": -39.78,
-          "var_12m": 309.47,
-          "volumen": 11352700.0,
-          "cap_bursatil": 2347158016,
+          "precio": 74.02,
+          "var_1d": 5.22,
+          "var_1m": 19.41,
+          "var_12m": 346.71,
+          "volumen": 1092000.0,
+          "cap_bursatil": 2134900736,
           "tags": [
             "gainers_52w"
           ],
           "tipo": "market_asset",
-          "var_ytd": 186.74
+          "var_ytd": 337.73
         },
         {
           "id": "EQ_CDNA",
@@ -13678,23 +13679,23 @@
           "var_ytd": 337.34
         },
         {
-          "id": "EQ_ETON",
-          "symbol": "ETON",
-          "nombre": "Eton Pharmaceuticals, Inc.",
+          "id": "EQ_SLS",
+          "symbol": "SLS",
+          "nombre": "SELLAS Life Sciences Group, Inc.",
           "categoria": "Acciones Mundiales",
           "subtitulo": "Acción Global",
           "moneda": "USD",
-          "precio": 74.02,
-          "var_1d": 5.22,
-          "var_1m": 19.41,
-          "var_12m": 346.71,
-          "volumen": 1092000.0,
-          "cap_bursatil": 2134900736,
+          "precio": 10.81,
+          "var_1d": -5.67,
+          "var_1m": -39.78,
+          "var_12m": 309.47,
+          "volumen": 11352700.0,
+          "cap_bursatil": 2347158016,
           "tags": [
             "gainers_52w"
           ],
           "tipo": "market_asset",
-          "var_ytd": 337.73
+          "var_ytd": 186.74
         },
         {
           "id": "EQ_RGC",
@@ -13735,25 +13736,6 @@
           "var_ytd": -71.36
         },
         {
-          "id": "EQ_OKLO",
-          "symbol": "OKLO",
-          "nombre": "Oklo Inc.",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 21.89,
-          "var_1d": 8.26,
-          "var_1m": 0.41,
-          "var_12m": -73.77,
-          "volumen": 17273800.0,
-          "cap_bursatil": 4274889216,
-          "tags": [
-            "losers_52w"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": -69.5
-        },
-        {
           "id": "EQ_STLA",
           "symbol": "STLA",
           "nombre": "Stellantis N.V.",
@@ -13773,23 +13755,23 @@
           "var_ytd": -73.65
         },
         {
-          "id": "EQ_IEP",
-          "symbol": "IEP",
-          "nombre": "Icahn Enterprises L.P.",
+          "id": "EQ_OKLO",
+          "symbol": "OKLO",
+          "nombre": "Oklo Inc.",
           "categoria": "Acciones Mundiales",
           "subtitulo": "Acción Global",
           "moneda": "USD",
-          "precio": 2.77,
-          "var_1d": 29.44,
-          "var_1m": -1.77,
-          "var_12m": -48.87,
-          "volumen": 7097600.0,
-          "cap_bursatil": 2096782720,
+          "precio": 21.89,
+          "var_1d": 8.26,
+          "var_1m": 0.41,
+          "var_12m": -73.77,
+          "volumen": 17273800.0,
+          "cap_bursatil": 4274889216,
           "tags": [
             "losers_52w"
           ],
           "tipo": "market_asset",
-          "var_ytd": -50.09
+          "var_ytd": -69.5
         },
         {
           "id": "EQ_CDLR",
@@ -13811,25 +13793,6 @@
           "var_ytd": -68.8
         },
         {
-          "id": "EQ_XE",
-          "symbol": "XE",
-          "nombre": "X-Energy, Inc.",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 9.51,
-          "var_1d": 8.31,
-          "var_1m": -5.75,
-          "var_12m": -67.43,
-          "volumen": 17246700.0,
-          "cap_bursatil": 3864541696,
-          "tags": [
-            "losers_52w"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": -67.43
-        },
-        {
           "id": "EQ_FLUT",
           "symbol": "FLUT",
           "nombre": "Flutter Entertainment plc",
@@ -13849,42 +13812,61 @@
           "var_ytd": -66.96
         },
         {
-          "id": "EQ_IREN",
-          "symbol": "IREN",
-          "nombre": "IREN Limited",
+          "id": "EQ_ASTS",
+          "symbol": "ASTS",
+          "nombre": "AST SpaceMobile, Inc.",
           "categoria": "Acciones Mundiales",
           "subtitulo": "Acción Global",
           "moneda": "USD",
-          "precio": 14.18,
-          "var_1d": 7.51,
-          "var_1m": -6.96,
-          "var_12m": -66.27,
-          "volumen": 83307800.0,
-          "cap_bursatil": 6017387520,
+          "precio": 28.12,
+          "var_1d": 8.32,
+          "var_1m": 10.32,
+          "var_12m": -67.48,
+          "volumen": 18589800.0,
+          "cap_bursatil": 11268471808,
           "tags": [
             "losers_52w"
           ],
           "tipo": "market_asset",
-          "var_ytd": -62.46
+          "var_ytd": -61.28
         },
         {
-          "id": "EQ_ACHR",
-          "symbol": "ACHR",
-          "nombre": "Archer Aviation Inc.",
+          "id": "EQ_XE",
+          "symbol": "XE",
+          "nombre": "X-Energy, Inc.",
           "categoria": "Acciones Mundiales",
           "subtitulo": "Acción Global",
           "moneda": "USD",
-          "precio": 2.97,
-          "var_1d": 9.19,
-          "var_1m": -8.05,
-          "var_12m": -64.64,
-          "volumen": 35584100.0,
-          "cap_bursatil": 2845735936,
+          "precio": 9.51,
+          "var_1d": 8.31,
+          "var_1m": -5.75,
+          "var_12m": -67.43,
+          "volumen": 17246700.0,
+          "cap_bursatil": 3864541696,
           "tags": [
             "losers_52w"
           ],
           "tipo": "market_asset",
-          "var_ytd": -60.51
+          "var_ytd": -67.43
+        },
+        {
+          "id": "EQ_IONS",
+          "symbol": "IONS",
+          "nombre": "Ionis Pharmaceuticals, Inc.",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 27.42,
+          "var_1d": -1.37,
+          "var_1m": 0.11,
+          "var_12m": -66.29,
+          "volumen": 8895200.0,
+          "cap_bursatil": 4566666752,
+          "tags": [
+            "losers_52w"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": -65.34
         },
         {
           "id": "EQ_SPCX",
@@ -15071,19 +15053,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 46986.2,
+          "precio": 47265.51,
           "open": 45702.7305,
           "high": 47369.9883,
           "low": 45702.7305,
           "moneda": "USD",
-          "cap_bursatil": 945209868288,
-          "ma50": 60216.14,
-          "ma200": 68897.7,
-          "var_1d": 5.43,
-          "var_1m": -20.79,
-          "var_12m": -35.68,
+          "cap_bursatil": 950767779840,
+          "ma50": 60221.72,
+          "ma200": 68899.1,
+          "var_1d": 4.3,
+          "var_1m": -20.32,
+          "var_12m": -35.3,
           "subtitulo": "Criptomoneda Líder / Reserva Digital",
-          "var_ytd": -46.31
+          "var_ytd": -45.99
         },
         {
           "id": "CRYPTO_ETH",
@@ -15092,19 +15074,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 1565.52,
+          "precio": 1559.56,
           "open": 1514.8109,
           "high": 1582.7308,
           "low": 1514.8109,
           "moneda": "USD",
-          "cap_bursatil": 191380520960,
-          "ma50": 1751.98,
-          "ma200": 2039.57,
-          "var_1d": 8.78,
-          "var_1m": -4.89,
-          "var_12m": -31.5,
+          "cap_bursatil": 190710956032,
+          "ma50": 1751.86,
+          "ma200": 2039.54,
+          "var_1d": 4.29,
+          "var_1m": -5.25,
+          "var_12m": -31.76,
           "subtitulo": "Contratos Inteligentes / Web3",
-          "var_ytd": -47.24
+          "var_ytd": -47.44
         },
         {
           "id": "CRYPTO_SOL",
@@ -15113,19 +15095,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 60.08,
+          "precio": 60.39,
           "open": 57.6935,
-          "high": 60.4651,
+          "high": 60.4792,
           "low": 57.6935,
           "moneda": "USD",
-          "cap_bursatil": 35842670592,
-          "ma50": 71.78,
+          "cap_bursatil": 35959013376,
+          "ma50": 71.79,
           "ma200": 85.16,
-          "var_1d": 8.55,
-          "var_1m": -14.74,
-          "var_12m": -29.29,
+          "var_1d": 7.36,
+          "var_1m": -14.29,
+          "var_12m": -28.91,
           "subtitulo": "Blockchain de Alta Velocidad",
-          "var_ytd": -51.74
+          "var_ytd": -51.49
         },
         {
           "id": "CRYPTO_BNB",
@@ -15134,19 +15116,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 455.09,
+          "precio": 456.27,
           "open": 442.866,
           "high": 456.7174,
           "low": 442.866,
           "moneda": "USD",
-          "cap_bursatil": 59892830208,
-          "ma50": 558.86,
-          "ma200": 632.74,
-          "var_1d": 4.99,
-          "var_1m": -17.51,
-          "var_12m": -25.07,
+          "cap_bursatil": 59977691136,
+          "ma50": 558.88,
+          "ma200": 632.75,
+          "var_1d": 3.46,
+          "var_1m": -17.29,
+          "var_12m": -24.88,
           "subtitulo": "Ecosistema BNB Chain",
-          "var_ytd": -47.28
+          "var_ytd": -47.15
         },
         {
           "id": "CRYPTO_XRP",
@@ -15155,19 +15137,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.7956,
+          "precio": 0.7985,
           "open": 0.77,
           "high": 0.8013,
           "low": 0.77,
           "moneda": "USD",
-          "cap_bursatil": 50742812672,
+          "cap_bursatil": 50865893376,
           "ma50": 0.95,
           "ma200": 1.17,
-          "var_1d": 4.51,
-          "var_1m": -15.27,
-          "var_12m": -41.3,
+          "var_1d": 4.24,
+          "var_1m": -14.97,
+          "var_12m": -41.09,
           "subtitulo": "Pagos y Liquidaciones",
-          "var_ytd": -56.76
+          "var_ytd": -56.6
         },
         {
           "id": "CRYPTO_ADA",
@@ -15176,19 +15158,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.1356,
+          "precio": 0.1332,
           "open": 0.131,
           "high": 0.1359,
           "low": 0.131,
           "moneda": "USD",
-          "cap_bursatil": 5002991104,
+          "cap_bursatil": 4913567232,
           "ma50": 0.15,
           "ma200": 0.18,
-          "var_1d": 6.73,
-          "var_1m": -6.87,
-          "var_12m": -45.69,
+          "var_1d": 2.9,
+          "var_1m": -8.52,
+          "var_12m": -46.66,
           "subtitulo": "Blockchain Proof of Stake",
-          "var_ytd": -59.25
+          "var_ytd": -59.98
         },
         {
           "id": "CRYPTO_DOGE",
@@ -15197,19 +15179,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.05,
+          "precio": 0.0498,
           "open": 0.0479,
-          "high": 0.0503,
+          "high": 0.0505,
           "low": 0.0479,
           "moneda": "USD",
-          "cap_bursatil": 7867537920,
+          "cap_bursatil": 7840984576,
           "ma50": 0.06,
           "ma200": 0.08,
-          "var_1d": 8.91,
-          "var_1m": -11.82,
-          "var_12m": -46.29,
+          "var_1d": 6.36,
+          "var_1m": -12.17,
+          "var_12m": -46.51,
           "subtitulo": "Moneda Digital Memética",
-          "var_ytd": -57.37
+          "var_ytd": -57.54
         },
         {
           "id": "CRYPTO_USDT",
@@ -15218,19 +15200,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.9992,
+          "precio": 0.9993,
           "open": 0.9991,
           "high": 0.9995,
           "low": 0.999,
           "moneda": "USD",
-          "cap_bursatil": 170039001088,
+          "cap_bursatil": 170080387072,
           "ma50": 1.0,
           "ma200": 1.0,
-          "var_1d": 0.03,
-          "var_1m": 0.0,
-          "var_12m": -0.1,
+          "var_1d": 0.04,
+          "var_1m": 0.01,
+          "var_12m": -0.09,
           "subtitulo": "Stablecoin Dólar",
-          "var_ytd": 0.08
+          "var_ytd": 0.09
         }
       ]
     },
@@ -15818,7 +15800,7 @@
           "cedear_symbol": null,
           "ratio": null,
           "ccl_implicito": null,
-          "var_1d": 0.21,
+          "var_1d": 0.2,
           "var_1m": 0.92,
           "var_12m": -1.69,
           "expense_ratio_pct": 0.14,
