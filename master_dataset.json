@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "marca": "La Segunda Seguros",
-  "ultima_actualizacion": "2026-12-25 16:18:59",
+  "ultima_actualizacion": "2026-12-25 22:38:41",
   "fecha_cierre": "2026-12-25",
   "secciones": {
     "dolar": {
@@ -17,7 +17,7 @@
           "compra": 1605.0,
           "venta": 1655.0,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-24T16:05:00.000Z",
+          "fecha_actualizacion": "2026-12-24T18:55:00.000Z",
           "var_1d": 0.0,
           "var_1m": 1.53,
           "var_12m": 11.07,
@@ -32,7 +32,7 @@
           "compra": 1685.0,
           "venta": 1705.0,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-25T19:02:00.000Z",
+          "fecha_actualizacion": "2026-12-25T23:22:00.000Z",
           "var_1d": 0.0,
           "var_1m": -0.29,
           "var_12m": 12.54,
@@ -47,7 +47,7 @@
           "compra": 1597.0,
           "venta": 1928.8,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-25T19:02:00.000Z",
+          "fecha_actualizacion": "2026-12-25T23:22:00.000Z",
           "var_1d": 0.0,
           "var_1m": 15.75,
           "var_12m": 28.7,
@@ -62,7 +62,7 @@
           "compra": 1748.8,
           "venta": 1751.3,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-25T19:02:00.000Z",
+          "fecha_actualizacion": "2026-12-25T23:22:00.000Z",
           "var_1d": 0.0,
           "var_1m": -0.94,
           "var_12m": 14.34,
@@ -92,7 +92,7 @@
           "compra": 1744.32,
           "venta": 1749.86,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-25T19:02:00.000Z",
+          "fecha_actualizacion": "2026-12-25T23:22:00.000Z",
           "var_1d": 0.0,
           "var_1m": 0.3,
           "var_12m": 20.31,
@@ -107,7 +107,7 @@
           "compra": 2086.5,
           "venta": 2151.5,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-24T16:05:00.000Z",
+          "fecha_actualizacion": "2026-12-24T18:55:00.000Z",
           "var_1d": 0.0,
           "var_1m": 1.53,
           "var_12m": 11.07,
@@ -485,19 +485,19 @@
           "categoria": "Divisas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 1.0716,
-          "open": 1.0708,
-          "high": 1.0716,
-          "low": 1.0697,
+          "precio": 1.0704,
+          "open": 1.0673,
+          "high": 1.0719,
+          "low": 1.0673,
           "moneda": "FX_4",
           "cap_bursatil": null,
           "ma50": 1.1,
           "ma200": 1.14,
-          "var_1d": 0.15,
-          "var_1m": -2.32,
-          "var_12m": -8.32,
+          "var_1d": 0.04,
+          "var_1m": -2.62,
+          "var_12m": -8.88,
           "subtitulo": "Zona Euro (USD por 1 EUR)",
-          "var_ytd": -8.78
+          "var_ytd": -8.88
         },
         {
           "id": "FX_GBPUSD",
@@ -506,19 +506,19 @@
           "categoria": "Divisas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 1.2792,
-          "open": 1.279,
-          "high": 1.2798,
-          "low": 1.2772,
+          "precio": 1.2796,
+          "open": 1.275,
+          "high": 1.2823,
+          "low": 1.275,
           "moneda": "FX_4",
           "cap_bursatil": null,
           "ma50": 1.31,
           "ma200": 1.33,
-          "var_1d": -0.06,
-          "var_1m": -2.45,
-          "var_12m": -5.25,
+          "var_1d": -0.03,
+          "var_1m": -2.76,
+          "var_12m": -5.79,
           "subtitulo": "Reino Unido (USD por 1 GBP)",
-          "var_ytd": -5.01
+          "var_ytd": -4.98
         },
         {
           "id": "FX_USDBRL",
@@ -527,19 +527,19 @@
           "categoria": "Divisas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 5.6474,
-          "open": 5.642,
-          "high": 5.6487,
-          "low": 5.642,
+          "precio": 5.6436,
+          "open": 5.645,
+          "high": 5.653,
+          "low": 5.6387,
           "moneda": "FX_4",
           "cap_bursatil": null,
-          "ma50": 5.57,
+          "ma50": 5.56,
           "ma200": 5.22,
-          "var_1d": 0.1,
-          "var_1m": -3.0,
-          "var_12m": 5.13,
+          "var_1d": 0.03,
+          "var_1m": -4.38,
+          "var_12m": 4.4,
           "subtitulo": "Brasil (BRL por 1 USD)",
-          "var_ytd": 3.13
+          "var_ytd": 3.06
         },
         {
           "id": "FX_USDJPY",
@@ -549,16 +549,16 @@
           "subtipo": "",
           "tipo": "market_asset",
           "precio": 161.8,
-          "open": 161.934,
-          "high": 161.985,
-          "low": 161.717,
+          "open": 161.819,
+          "high": 162.024,
+          "low": 161.706,
           "moneda": "FX_2",
           "cap_bursatil": null,
-          "ma50": 159.57,
-          "ma200": 159.33,
+          "ma50": 159.49,
+          "ma200": 159.31,
           "var_1d": -0.1,
-          "var_1m": 1.62,
-          "var_12m": 3.27,
+          "var_1m": 1.6,
+          "var_12m": 3.31,
           "subtitulo": "Japón (JPY por 1 USD)",
           "var_ytd": 3.44
         },
@@ -570,16 +570,16 @@
           "subtipo": "",
           "tipo": "market_asset",
           "precio": 6.6713,
-          "open": 6.6693,
-          "high": 6.6866,
-          "low": 6.6688,
+          "open": 6.7052,
+          "high": 6.7052,
+          "low": 6.7052,
           "moneda": "FX_4",
           "cap_bursatil": null,
           "ma50": 6.68,
           "ma200": 6.75,
           "var_1d": 0.03,
-          "var_1m": 0.11,
-          "var_12m": -4.47,
+          "var_1m": 0.62,
+          "var_12m": -4.05,
           "subtitulo": "China (CNY por 1 USD)",
           "var_ytd": -4.64
         },
@@ -591,16 +591,16 @@
           "subtipo": "",
           "tipo": "market_asset",
           "precio": 1012.93,
-          "open": 1012.93,
-          "high": 1012.93,
-          "low": 1012.93,
+          "open": 1013.43,
+          "high": 1017.06,
+          "low": 1011.48,
           "moneda": "FX_2",
           "cap_bursatil": null,
-          "ma50": 1000.61,
-          "ma200": 941.29,
+          "ma50": 999.97,
+          "ma200": 940.79,
           "var_1d": 0.0,
-          "var_1m": -2.33,
-          "var_12m": 13.38,
+          "var_1m": -1.85,
+          "var_12m": 12.16,
           "subtitulo": "Chile (CLP por 1 USD)",
           "var_ytd": 12.56
         },
@@ -612,16 +612,16 @@
           "subtipo": "",
           "tipo": "market_asset",
           "precio": 41.3,
-          "open": 41.3,
-          "high": 41.3,
-          "low": 41.3,
+          "open": 40.0451,
+          "high": 40.1609,
+          "low": 40.0451,
           "moneda": "FX_2",
           "cap_bursatil": null,
-          "ma50": 39.47,
-          "ma200": 39.52,
+          "ma50": 39.42,
+          "ma200": 39.51,
           "var_1d": 0.0,
-          "var_1m": 5.31,
-          "var_12m": 7.63,
+          "var_1m": 2.14,
+          "var_12m": 4.0,
           "subtitulo": "Uruguay (UYU por 1 USD)",
           "var_ytd": 6.85
         }
@@ -3654,8 +3654,8 @@
           "subtitulo": "Bono USD Ley Arg. - 1.00% - vto. 07/2029",
           "var_1d": 0.0,
           "var_1m": 8.26,
-          "var_12m": 8.15,
-          "var_ytd": 7.55
+          "var_12m": -8.94,
+          "var_ytd": -9.45
         },
         {
           "id": "BONO_GD29D",
@@ -3723,8 +3723,8 @@
           "subtitulo": "Bono USD Ley NY - 1.00% - vto. 07/2029",
           "var_1d": 0.0,
           "var_1m": 9.45,
-          "var_12m": 4.78,
-          "var_ytd": 6.14
+          "var_12m": -12.05,
+          "var_ytd": -10.92
         },
         {
           "id": "BONO_AL30D",
@@ -3803,9 +3803,9 @@
           ],
           "subtitulo": "Bono USD Ley Arg. - vto. 07/2030",
           "var_1d": 0.0,
-          "var_1m": 8.55,
-          "var_12m": 5.12,
-          "var_ytd": 3.26
+          "var_1m": 8.26,
+          "var_12m": -8.39,
+          "var_ytd": -9.98
         },
         {
           "id": "BONO_GD30D",
@@ -3885,8 +3885,8 @@
           "subtitulo": "Bono USD Ley NY - vto. 07/2030",
           "var_1d": 0.0,
           "var_1m": 11.45,
-          "var_12m": 5.3,
-          "var_ytd": 4.06
+          "var_12m": -8.26,
+          "var_ytd": -9.35
         },
         {
           "id": "BONO_AL35D",
@@ -3983,9 +3983,9 @@
           ],
           "subtitulo": "Bono USD Ley Arg. - vto. 07/2035",
           "var_1d": 0.0,
-          "var_1m": 12.27,
-          "var_12m": -2.01,
-          "var_ytd": -5.15
+          "var_1m": 14.32,
+          "var_12m": -4.47,
+          "var_ytd": -7.53
         },
         {
           "id": "BONO_GD35D",
@@ -4082,9 +4082,9 @@
           ],
           "subtitulo": "Bono USD Ley NY - vto. 07/2035",
           "var_1d": 0.0,
-          "var_1m": 10.06,
-          "var_12m": 0.23,
-          "var_ytd": -2.67
+          "var_1m": 10.91,
+          "var_12m": -2.26,
+          "var_ytd": -5.1
         },
         {
           "id": "BONO_AE38D",
@@ -4182,8 +4182,8 @@
           "subtitulo": "Bono USD Ley Arg. - vto. 01/2038",
           "var_1d": 0.0,
           "var_1m": 13.48,
-          "var_12m": -1.54,
-          "var_ytd": -3.84
+          "var_12m": -4.43,
+          "var_ytd": -6.67
         },
         {
           "id": "BONO_GD38D",
@@ -4281,8 +4281,8 @@
           "subtitulo": "Bono USD Ley NY - vto. 01/2038",
           "var_1d": 0.0,
           "var_1m": 10.75,
-          "var_12m": 2.38,
-          "var_ytd": -0.62
+          "var_12m": -0.59,
+          "var_ytd": -3.5
         },
         {
           "id": "BONO_AL41D",
@@ -4380,8 +4380,8 @@
           "subtitulo": "Bono USD Ley Arg. - vto. 07/2041",
           "var_1d": 0.0,
           "var_1m": 16.14,
-          "var_12m": -2.47,
-          "var_ytd": -6.23
+          "var_12m": -4.64,
+          "var_ytd": -8.32
         },
         {
           "id": "BONO_GD41D",
@@ -4479,8 +4479,8 @@
           "subtitulo": "Bono USD Ley NY - vto. 07/2041",
           "var_1d": 0.0,
           "var_1m": 10.89,
-          "var_12m": 0.87,
-          "var_ytd": -1.15
+          "var_12m": -1.41,
+          "var_ytd": -3.38
         },
         {
           "id": "BONO_GD46D",
@@ -4578,8 +4578,8 @@
           "subtitulo": "Bono USD Ley NY - vto. 07/2046",
           "var_1d": 0.0,
           "var_1m": 11.55,
-          "var_12m": 2.82,
-          "var_ytd": 0.52
+          "var_12m": -0.75,
+          "var_ytd": -5.19
         },
         {
           "id": "BONO_AL30",
@@ -4658,9 +4658,9 @@
           ],
           "subtitulo": "Bono USD Ley Arg. - vto. 07/2030",
           "var_1d": 0.0,
-          "var_1m": 8.25,
-          "var_12m": 17.31,
-          "var_ytd": 16.14
+          "var_1m": 8.32,
+          "var_12m": 2.24,
+          "var_ytd": 1.22
         },
         {
           "id": "BONO_GD30",
@@ -4740,8 +4740,8 @@
           "subtitulo": "Bono USD Ley NY - vto. 07/2030",
           "var_1d": 0.0,
           "var_1m": 8.95,
-          "var_12m": 16.1,
-          "var_ytd": 15.11
+          "var_12m": 1.18,
+          "var_ytd": 0.31
         },
         {
           "id": "BONO_AL35",
@@ -4839,8 +4839,8 @@
           "subtitulo": "Bono USD Ley Arg. - vto. 07/2035",
           "var_1d": 0.0,
           "var_1m": 12.97,
-          "var_12m": 9.02,
-          "var_ytd": 5.75
+          "var_12m": 6.28,
+          "var_ytd": 3.09
         },
         {
           "id": "BONO_GD35",
@@ -4938,8 +4938,8 @@
           "subtitulo": "Bono USD Ley NY - vto. 07/2035",
           "var_1d": 0.0,
           "var_1m": 10.52,
-          "var_12m": 11.23,
-          "var_ytd": 8.48
+          "var_12m": 8.46,
+          "var_ytd": 5.78
         },
         {
           "id": "BONO_AE38",
@@ -5037,8 +5037,8 @@
           "subtitulo": "Bono USD Ley Arg. - vto. 01/2038",
           "var_1d": 0.0,
           "var_1m": 11.5,
-          "var_12m": 9.61,
-          "var_ytd": 7.34
+          "var_12m": 6.39,
+          "var_ytd": 4.19
         },
         {
           "id": "BONO_GD38",
@@ -5136,8 +5136,8 @@
           "subtitulo": "Bono USD Ley NY - vto. 01/2038",
           "var_1d": 0.0,
           "var_1m": 10.27,
-          "var_12m": 14.06,
-          "var_ytd": 12.04
+          "var_12m": 10.8,
+          "var_ytd": 8.84
         },
         {
           "id": "BONO_TX26",
@@ -5199,8 +5199,8 @@
           "subtitulo": "Bonos CER (Inflación) • Ley Argentina",
           "var_1d": 0.0,
           "var_1m": 0.0,
-          "var_12m": 33.6,
-          "var_ytd": 33.31
+          "var_12m": -33.39,
+          "var_ytd": -33.53
         },
         {
           "id": "BONO_TZXD6",
@@ -5262,7 +5262,7 @@
           "subtitulo": "Bonos CER (Inflación) • Ley Argentina",
           "var_1d": 0.0,
           "var_1m": 1.25,
-          "var_12m": 41.39,
+          "var_12m": 43.91,
           "var_ytd": 40.78
         },
         {
@@ -5306,8 +5306,8 @@
           ],
           "subtitulo": "Bono CER - vto. 03/2027",
           "var_1d": 0.0,
-          "var_1m": 1.98,
-          "var_12m": 43.39,
+          "var_1m": 2.07,
+          "var_12m": 46.79,
           "var_ytd": 43.44
         },
         {
@@ -5352,7 +5352,7 @@
           "subtitulo": "Bono CER - vto. 04/2027",
           "var_1d": 0.0,
           "var_1m": 3.06,
-          "var_12m": 43.84,
+          "var_12m": 48.5,
           "var_ytd": 38.45
         },
         {
@@ -5396,7 +5396,7 @@
           ],
           "subtitulo": "Bono CER - vto. 05/2027",
           "var_1d": 0.0,
-          "var_1m": 1.94,
+          "var_1m": 1.98,
           "var_12m": 31.5,
           "var_ytd": 42.32
         },
@@ -5441,8 +5441,8 @@
           ],
           "subtitulo": "Bono CER - vto. 06/2027",
           "var_1d": 0.0,
-          "var_1m": 2.58,
-          "var_12m": 44.47,
+          "var_1m": 2.41,
+          "var_12m": 48.68,
           "var_ytd": 43.37
         },
         {
@@ -5531,7 +5531,7 @@
           ],
           "subtitulo": "Bono CER - vto. 10/2027",
           "var_1d": 0.0,
-          "var_1m": 2.28,
+          "var_1m": 2.43,
           "var_12m": 14.15,
           "var_ytd": 14.15
         },
@@ -5577,7 +5577,7 @@
           "subtitulo": "Bono CER - vto. 12/2027",
           "var_1d": 0.0,
           "var_1m": 2.35,
-          "var_12m": 41.54,
+          "var_12m": 45.77,
           "var_ytd": 39.1
         },
         {
@@ -5627,7 +5627,7 @@
           ],
           "subtitulo": "Bono CER - vto. 03/2028",
           "var_1d": 0.0,
-          "var_1m": 2.25,
+          "var_1m": 2.06,
           "var_12m": 33.31,
           "var_ytd": 33.31
         },
@@ -5685,7 +5685,7 @@
           "subtitulo": "Bono CER - vto. 06/2028",
           "var_1d": 0.0,
           "var_1m": 3.77,
-          "var_12m": 37.75,
+          "var_12m": 40.83,
           "var_ytd": 36.32
         },
         {
@@ -5741,7 +5741,7 @@
           ],
           "subtitulo": "Bono CER - vto. 09/2028",
           "var_1d": 0.0,
-          "var_1m": 3.7,
+          "var_1m": 3.91,
           "var_12m": 20.6,
           "var_ytd": 20.6
         },
@@ -5798,9 +5798,9 @@
           ],
           "subtitulo": "Bono CER - vto. 11/2028",
           "var_1d": 0.0,
-          "var_1m": 2.97,
-          "var_12m": 41.17,
-          "var_ytd": 38.68
+          "var_1m": 3.26,
+          "var_12m": -9.85,
+          "var_ytd": -11.44
         },
         {
           "id": "BONO_TZXD8",
@@ -6011,9 +6011,9 @@
           ],
           "subtitulo": "Bono CER - vto. 11/2031",
           "var_1d": 0.0,
-          "var_1m": 3.76,
-          "var_12m": 28.96,
-          "var_ytd": 30.35
+          "var_1m": 1.98,
+          "var_12m": 28.72,
+          "var_ytd": 26.4
         },
         {
           "id": "BONO_DICP",
@@ -6111,8 +6111,8 @@
           "subtitulo": "Bono CER - vto. 12/2033",
           "var_1d": 0.0,
           "var_1m": 4.16,
-          "var_12m": 29.97,
-          "var_ytd": 28.25
+          "var_12m": 17.45,
+          "var_ytd": 15.9
         },
         {
           "id": "BONO_PARP",
@@ -6210,8 +6210,8 @@
           "subtitulo": "Bono CER - vto. 12/2038",
           "var_1d": 0.0,
           "var_1m": 4.02,
-          "var_12m": 13.81,
-          "var_ytd": 12.5
+          "var_12m": 10.61,
+          "var_ytd": 9.34
         },
         {
           "id": "BONO_CUAP",
@@ -6308,9 +6308,9 @@
           ],
           "subtitulo": "Bono CER - vto. 12/2045",
           "var_1d": 0.0,
-          "var_1m": 6.23,
-          "var_12m": 17.4,
-          "var_ytd": 11.75
+          "var_1m": 6.28,
+          "var_12m": 14.2,
+          "var_ytd": 8.7
         },
         {
           "id": "BONO_S30N6",
@@ -6372,7 +6372,7 @@
           "subtitulo": "LECAPs & Tasa Fija • Ley Argentina",
           "var_1d": 0.0,
           "var_1m": 0.14,
-          "var_12m": 28.52,
+          "var_12m": 29.32,
           "var_ytd": 29.68
         },
         {
@@ -6461,7 +6461,7 @@
           ],
           "subtitulo": "Bono Tasa Fija ARS - 35.28% - vto. 04/2027",
           "var_1d": 0.0,
-          "var_1m": 3.46,
+          "var_1m": 3.39,
           "var_12m": 34.47,
           "var_ytd": 35.23
         },
@@ -6551,7 +6551,7 @@
           ],
           "subtitulo": "Bono Tasa Fija ARS - 35.75% - vto. 06/2027",
           "var_1d": 0.0,
-          "var_1m": 4.65,
+          "var_1m": 4.78,
           "var_12m": 36.28,
           "var_ytd": 36.28
         },
@@ -6626,9 +6626,9 @@
           ],
           "subtitulo": "Bono Tasa Fija ARS - 29.50% - vto. 05/2030",
           "var_1d": 0.0,
-          "var_1m": 3.85,
-          "var_12m": 22.1,
-          "var_ytd": 22.1
+          "var_1m": -9.65,
+          "var_12m": -6.56,
+          "var_ytd": -6.56
         },
         {
           "id": "BONO_TTD26_TAM",
@@ -6689,8 +6689,8 @@
           ],
           "subtitulo": "Bonos TAMAR / Badlar • Ley Argentina",
           "var_1d": 0.0,
-          "var_1m": 1.33,
-          "var_12m": 35.23,
+          "var_1m": 1.35,
+          "var_12m": 36.46,
           "var_ytd": 34.33
         },
         {
@@ -6780,8 +6780,8 @@
           "subtitulo": "Bono TAMAR - vto. 07/2027",
           "var_1d": 0.0,
           "var_1m": 3.45,
-          "var_12m": 14.95,
-          "var_ytd": 14.95
+          "var_12m": 15.23,
+          "var_ytd": 15.23
         },
         {
           "id": "BONO_TMG27",
@@ -6875,7 +6875,7 @@
           ],
           "subtitulo": "Bono TAMAR - vto. 02/2028",
           "var_1d": 0.0,
-          "var_1m": 4.05,
+          "var_1m": 3.6,
           "var_12m": 13.01,
           "var_ytd": 13.01
         },
@@ -6927,8 +6927,8 @@
           "subtitulo": "Bono BADLAR - vto. 02/2028",
           "var_1d": 0.0,
           "var_1m": 2.89,
-          "var_12m": 22.04,
-          "var_ytd": 18.8
+          "var_12m": -7.73,
+          "var_ytd": -10.18
         },
         {
           "id": "BONO_TMG28",
@@ -6983,9 +6983,9 @@
           ],
           "subtitulo": "Bono TAMAR - vto. 08/2028",
           "var_1d": 0.0,
-          "var_1m": 4.36,
-          "var_12m": 11.93,
-          "var_ytd": 11.93
+          "var_1m": 4.74,
+          "var_12m": 12.04,
+          "var_ytd": 12.04
         },
         {
           "id": "BONO_TXMJ8",
@@ -7041,8 +7041,8 @@
           "subtitulo": "Bono ARS - vto. 06/2028",
           "var_1d": 0.0,
           "var_1m": 4.93,
-          "var_12m": 16.4,
-          "var_ytd": 16.4
+          "var_12m": 16.35,
+          "var_ytd": 16.35
         },
         {
           "id": "BONO_TXMD8",
@@ -7097,9 +7097,9 @@
           ],
           "subtitulo": "Bono ARS - vto. 12/2028",
           "var_1d": 0.0,
-          "var_1m": 4.54,
-          "var_12m": 10.48,
-          "var_ytd": 10.48
+          "var_1m": 4.81,
+          "var_12m": 10.42,
+          "var_ytd": 10.42
         },
         {
           "id": "BONO_TXMJ9",
@@ -7167,8 +7167,8 @@
           "subtitulo": "Bono Dual - vto. 06/2029",
           "var_1d": 0.0,
           "var_1m": 6.25,
-          "var_12m": 17.88,
-          "var_ytd": 17.88
+          "var_12m": 17.81,
+          "var_ytd": 17.81
         },
         {
           "id": "BONO_TXMD9",
@@ -7241,7 +7241,7 @@
           ],
           "subtitulo": "Bono ARS - vto. 12/2029",
           "var_1d": 0.0,
-          "var_1m": 8.85,
+          "var_1m": 8.72,
           "var_12m": 12.31,
           "var_ytd": 12.31
         },
@@ -7411,8 +7411,8 @@
             }
           ],
           "subtitulo": "Bono DL (sin cupón) - vto. 05/2027",
-          "var_1d": 0.0,
-          "var_1m": 0.56,
+          "var_1d": -0.06,
+          "var_1m": 9.75,
           "var_12m": 9.75,
           "var_ytd": 9.75
         },
@@ -7514,7 +7514,7 @@
           ],
           "subtitulo": "Bono DL (sin cupón) - vto. 06/2028",
           "var_1d": 0.0,
-          "var_1m": 4.96,
+          "var_1m": 3.44,
           "var_12m": 12.83,
           "var_ytd": 12.83
         },
@@ -7617,8 +7617,8 @@
           "subtitulo": "BOPREAL USD - vto. 10/2027",
           "var_1d": 0.0,
           "var_1m": 2.04,
-          "var_12m": 9.98,
-          "var_ytd": 10.25
+          "var_12m": 4.74,
+          "var_ytd": 5.0
         },
         {
           "id": "BONO_BPB7D",
@@ -7662,8 +7662,8 @@
           "subtitulo": "BOPREAL USD - vto. 10/2027",
           "var_1d": 0.0,
           "var_1m": 1.89,
-          "var_12m": 11.44,
-          "var_ytd": 11.11
+          "var_12m": 6.14,
+          "var_ytd": 5.83
         },
         {
           "id": "BONO_BPC7D",
@@ -7707,8 +7707,8 @@
           "subtitulo": "BOPREAL USD - vto. 10/2027",
           "var_1d": 0.0,
           "var_1m": 1.84,
-          "var_12m": 13.34,
-          "var_ytd": 11.54
+          "var_12m": 7.96,
+          "var_ytd": 6.24
         },
         {
           "id": "BONO_BPD7D",
@@ -7751,9 +7751,9 @@
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2027",
           "var_1d": 0.0,
-          "var_1m": 1.7,
-          "var_12m": 13.61,
-          "var_ytd": 11.45
+          "var_1m": 1.75,
+          "var_12m": 8.22,
+          "var_ytd": 6.17
         },
         {
           "id": "BONO_BPA8D",
@@ -7808,9 +7808,9 @@
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2028",
           "var_1d": 0.0,
-          "var_1m": 17.32,
-          "var_12m": 14.41,
-          "var_ytd": 12.64
+          "var_1m": 18.05,
+          "var_12m": 13.35,
+          "var_ytd": 8.96
         },
         {
           "id": "BONO_BPB8D",
@@ -7866,8 +7866,8 @@
           "subtitulo": "BOPREAL USD - vto. 10/2028",
           "var_1d": 0.0,
           "var_1m": 11.39,
-          "var_12m": 8.45,
-          "var_ytd": 4.95
+          "var_12m": 5.64,
+          "var_ytd": 1.5
         },
         {
           "id": "BONO_BPOA7",
@@ -7911,8 +7911,8 @@
           "subtitulo": "BOPREAL USD - vto. 10/2027",
           "var_1d": 0.0,
           "var_1m": 1.05,
-          "var_12m": 22.15,
-          "var_ytd": 24.02
+          "var_12m": 16.32,
+          "var_ytd": 18.1
         },
         {
           "id": "BONO_BPOB7",
@@ -7956,8 +7956,8 @@
           "subtitulo": "BOPREAL USD - vto. 10/2027",
           "var_1d": 0.0,
           "var_1m": 1.78,
-          "var_12m": 23.08,
-          "var_ytd": 24.67
+          "var_12m": 17.23,
+          "var_ytd": 18.74
         },
         {
           "id": "BONO_BPOC7",
@@ -8001,8 +8001,8 @@
           "subtitulo": "BOPREAL USD - vto. 10/2027",
           "var_1d": 0.0,
           "var_1m": 1.21,
-          "var_12m": 26.44,
-          "var_ytd": 25.64
+          "var_12m": 20.43,
+          "var_ytd": 19.66
         },
         {
           "id": "BONO_BPOD7",
@@ -8045,9 +8045,9 @@
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2027",
           "var_1d": 0.0,
-          "var_1m": 1.34,
-          "var_12m": 27.0,
-          "var_ytd": 25.53
+          "var_1m": 1.51,
+          "var_12m": 20.99,
+          "var_ytd": 19.58
         },
         {
           "id": "BONO_BPOA8",
@@ -8103,8 +8103,8 @@
           "subtitulo": "BOPREAL USD - vto. 10/2028",
           "var_1d": 0.0,
           "var_1m": 17.0,
-          "var_12m": 27.56,
-          "var_ytd": 28.31
+          "var_12m": 23.37,
+          "var_ytd": 24.09
         },
         {
           "id": "BONO_BPOB8",
@@ -8159,9 +8159,9 @@
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2028",
           "var_1d": 0.0,
-          "var_1m": 9.66,
-          "var_12m": 18.66,
-          "var_ytd": 16.82
+          "var_1m": 9.65,
+          "var_12m": 14.77,
+          "var_ytd": 12.99
         }
       ]
     },
@@ -8220,8 +8220,8 @@
           "proximo_pago_monto": "100.756%",
           "var_1d": 0.0,
           "var_1m": -0.15,
-          "var_12m": 7.58,
-          "var_ytd": 6.27
+          "var_12m": 2.31,
+          "var_ytd": 1.6
         },
         {
           "id": "ON_YFCMD",
@@ -8273,9 +8273,9 @@
           "proximo_pago_fecha": "2027-05-20",
           "proximo_pago_monto": "100.812%",
           "var_1d": 0.0,
-          "var_1m": -0.15,
-          "var_12m": 14.22,
-          "var_ytd": 13.56
+          "var_1m": -0.29,
+          "var_12m": -0.15,
+          "var_ytd": -1.49
         },
         {
           "id": "ON_PN38D",
@@ -8341,9 +8341,9 @@
           "proximo_pago_fecha": "2027-02-11",
           "proximo_pago_monto": "1.638%",
           "var_1d": 0.0,
-          "var_1m": 1.58,
-          "var_12m": 12.65,
-          "var_ytd": 11.9
+          "var_1m": 0.41,
+          "var_12m": 5.51,
+          "var_ytd": 5.0
         },
         {
           "id": "ON_PN34O",
@@ -8409,9 +8409,9 @@
           "proximo_pago_fecha": "2027-03-27",
           "proximo_pago_monto": "1.232%",
           "var_1d": 0.0,
-          "var_1m": 0.31,
-          "var_12m": 22.97,
-          "var_ytd": 21.3
+          "var_1m": 2.27,
+          "var_12m": 15.88,
+          "var_ytd": 15.65
         },
         {
           "id": "ON_TTCBD",
@@ -8478,8 +8478,8 @@
           "proximo_pago_monto": "1.621%",
           "var_1d": 0.0,
           "var_1m": 0.92,
-          "var_12m": 7.45,
-          "var_ytd": 8.5
+          "var_12m": 2.46,
+          "var_ytd": 1.96
         },
         {
           "id": "ON_PLC3D",
@@ -8560,8 +8560,8 @@
           "proximo_pago_monto": "1.827%",
           "var_1d": 0.0,
           "var_1m": 0.53,
-          "var_12m": 9.05,
-          "var_ytd": 7.67
+          "var_12m": 6.0,
+          "var_ytd": 4.06
         },
         {
           "id": "ON_CACBO",
@@ -8641,9 +8641,9 @@
           "proximo_pago_fecha": "2027-06-17",
           "proximo_pago_monto": "0.955%",
           "var_1d": 0.0,
-          "var_1m": 3.42,
-          "var_12m": 22.65,
-          "var_ytd": 25.62
+          "var_1m": 8.35,
+          "var_12m": 51.04,
+          "var_ytd": 16.33
         },
         {
           "id": "ON_CS48D",
@@ -8738,8 +8738,8 @@
           "proximo_pago_monto": "2.016%",
           "var_1d": 0.0,
           "var_1m": 1.48,
-          "var_12m": 8.28,
-          "var_ytd": 8.69
+          "var_12m": 3.73,
+          "var_ytd": 4.56
         },
         {
           "id": "ON_MGCQD",
@@ -8834,8 +8834,8 @@
           "proximo_pago_monto": "1.827%",
           "var_1d": 0.0,
           "var_1m": 0.97,
-          "var_12m": 12.78,
-          "var_ytd": 12.03
+          "var_12m": 8.96,
+          "var_ytd": 8.24
         },
         {
           "id": "ON_VSCPD",
@@ -8944,8 +8944,8 @@
           "proximo_pago_monto": "1.984%",
           "var_1d": 0.0,
           "var_1m": 1.04,
-          "var_12m": 10.46,
-          "var_ytd": 9.0
+          "var_12m": 1.61,
+          "var_ytd": 0.9
         },
         {
           "id": "ON_YM40D",
@@ -9039,9 +9039,9 @@
           "proximo_pago_fecha": "2027-02-28",
           "proximo_pago_monto": "0.945%",
           "var_1d": 0.0,
-          "var_1m": 1.59,
-          "var_12m": 11.8,
-          "var_ytd": 7.95
+          "var_1m": -0.24,
+          "var_12m": 3.4,
+          "var_ytd": 0.48
         },
         {
           "id": "ON_CS47D",
@@ -9136,8 +9136,8 @@
           "proximo_pago_monto": "1.736%",
           "var_1d": 0.0,
           "var_1m": 2.72,
-          "var_12m": 10.45,
-          "var_ytd": 8.83
+          "var_12m": 3.23,
+          "var_ytd": 1.72
         },
         {
           "id": "ON_MCC1D",
@@ -9246,8 +9246,8 @@
           "proximo_pago_monto": "1.959%",
           "var_1d": 0.0,
           "var_1m": 3.81,
-          "var_12m": 14.79,
-          "var_ytd": 9.49
+          "var_12m": 5.56,
+          "var_ytd": 1.42
         },
         {
           "id": "ON_PN41D",
@@ -9370,8 +9370,8 @@
           "proximo_pago_monto": "1.890%",
           "var_1d": 0.0,
           "var_1m": 1.2,
-          "var_12m": 9.42,
-          "var_ytd": 7.25
+          "var_12m": 1.54,
+          "var_ytd": -0.05
         },
         {
           "id": "ON_PN35D",
@@ -9494,8 +9494,8 @@
           "proximo_pago_monto": "1.736%",
           "var_1d": 0.0,
           "var_1m": 0.87,
-          "var_12m": 9.9,
-          "var_ytd": 9.1
+          "var_12m": 2.7,
+          "var_ytd": 2.1
         },
         {
           "id": "ON_TTC9O",
@@ -9618,8 +9618,8 @@
           "proximo_pago_monto": "1.695%",
           "var_1d": 0.0,
           "var_1m": -2.37,
-          "var_12m": 22.18,
-          "var_ytd": 18.75
+          "var_12m": 16.47,
+          "var_ytd": 11.38
         },
         {
           "id": "ON_PLC2O",
@@ -9756,8 +9756,8 @@
           "proximo_pago_monto": "1.870%",
           "var_1d": 0.0,
           "var_1m": -1.48,
-          "var_12m": 26.89,
-          "var_ytd": 19.77
+          "var_12m": 12.51,
+          "var_ytd": 9.6
         },
         {
           "id": "ON_VSCUD",
@@ -9894,8 +9894,8 @@
           "proximo_pago_monto": "1.860%",
           "var_1d": 0.0,
           "var_1m": 0.57,
-          "var_12m": 10.03,
-          "var_ytd": 8.87
+          "var_12m": 1.91,
+          "var_ytd": 2.11
         },
         {
           "id": "ON_VSCRD",
@@ -10074,8 +10074,8 @@
           "proximo_pago_monto": "1.907%",
           "var_1d": 0.0,
           "var_1m": 1.92,
-          "var_12m": 9.11,
-          "var_ytd": 7.82
+          "var_12m": 2.51,
+          "var_ytd": 0.14
         },
         {
           "id": "ON_TTCDD",
@@ -10225,9 +10225,9 @@
           "proximo_pago_fecha": "2027-05-03",
           "proximo_pago_monto": "1.906%",
           "var_1d": 0.0,
-          "var_1m": 4.98,
-          "var_12m": 11.75,
-          "var_ytd": 10.41
+          "var_1m": 3.45,
+          "var_12m": 3.45,
+          "var_ytd": 2.5
         },
         {
           "id": "ON_YMCXD",
@@ -10406,8 +10406,8 @@
           "proximo_pago_monto": "2.188%",
           "var_1d": 0.0,
           "var_1m": 3.27,
-          "var_12m": 11.24,
-          "var_ytd": 9.77
+          "var_12m": 3.03,
+          "var_ytd": 1.14
         },
         {
           "id": "ON_TSC3D",
@@ -10586,8 +10586,8 @@
           "proximo_pago_monto": "2.125%",
           "var_1d": 0.0,
           "var_1m": 1.53,
-          "var_12m": 8.38,
-          "var_ytd": 8.38
+          "var_12m": 3.54,
+          "var_ytd": 4.21
         },
         {
           "id": "ON_MGCMD",
@@ -10765,9 +10765,9 @@
           "proximo_pago_fecha": "2027-03-10",
           "proximo_pago_monto": "1.988%",
           "var_1d": 0.0,
-          "var_1m": 2.45,
-          "var_12m": 9.13,
-          "var_ytd": 8.03
+          "var_1m": 0.93,
+          "var_12m": 1.5,
+          "var_ytd": 0.18
         },
         {
           "id": "ON_YFCJD",
@@ -10974,8 +10974,8 @@
           "proximo_pago_monto": "1.969%",
           "var_1d": 0.0,
           "var_1m": 4.31,
-          "var_12m": 7.97,
-          "var_ytd": 6.42
+          "var_12m": 0.49,
+          "var_ytd": -1.39
         },
         {
           "id": "ON_VSCVD",
@@ -11195,9 +11195,9 @@
           "proximo_pago_fecha": "2027-06-10",
           "proximo_pago_monto": "2.125%",
           "var_1d": 0.0,
-          "var_1m": 2.98,
-          "var_12m": 9.47,
-          "var_ytd": 7.87
+          "var_1m": -1.26,
+          "var_12m": -4.48,
+          "var_ytd": -0.52
         },
         {
           "id": "ON_PLC4O",
@@ -11389,9 +11389,9 @@
           "proximo_pago_fecha": "2027-05-28",
           "proximo_pago_monto": "2.125%",
           "var_1d": 0.0,
-          "var_1m": 5.72,
-          "var_12m": 28.16,
-          "var_ytd": 25.77
+          "var_1m": 1.23,
+          "var_12m": 19.18,
+          "var_ytd": 15.76
         },
         {
           "id": "ON_YM34D",
@@ -11640,8 +11640,8 @@
           "proximo_pago_monto": "2.062%",
           "var_1d": 0.0,
           "var_1m": 6.06,
-          "var_12m": 9.42,
-          "var_ytd": 6.69
+          "var_12m": 5.25,
+          "var_ytd": 2.67
         },
         {
           "id": "ON_VSCTD",
@@ -11931,9 +11931,9 @@
           "proximo_pago_fecha": "2027-06-10",
           "proximo_pago_monto": "1.906%",
           "var_1d": 0.0,
-          "var_1m": 5.51,
-          "var_12m": 7.32,
-          "var_ytd": 5.12
+          "var_1m": 0.15,
+          "var_12m": -5.92,
+          "var_ytd": -2.63
         },
         {
           "id": "ON_MGCOD",
@@ -12195,9 +12195,9 @@
           "proximo_pago_fecha": "2027-06-16",
           "proximo_pago_monto": "1.969%",
           "var_1d": 0.0,
-          "var_1m": 4.12,
-          "var_12m": 9.2,
-          "var_ytd": 7.59
+          "var_1m": -0.92,
+          "var_12m": 1.11,
+          "var_ytd": -0.44
         },
         {
           "id": "ON_IRCPD",
@@ -12473,9 +12473,9 @@
           "proximo_pago_fecha": "2027-03-28",
           "proximo_pago_monto": "2.000%",
           "var_1d": 0.0,
-          "var_1m": 3.79,
-          "var_12m": 7.56,
-          "var_ytd": 6.55
+          "var_1m": 4.67,
+          "var_12m": -1.38,
+          "var_ytd": -1.42
         },
         {
           "id": "ON_MGCRD",
@@ -12822,8 +12822,8 @@
           "proximo_pago_monto": "1.938%",
           "var_1d": 0.0,
           "var_1m": 5.17,
-          "var_12m": 7.11,
-          "var_ytd": 5.19
+          "var_12m": -0.4,
+          "var_ytd": -2.72
         }
       ]
     },
@@ -14803,7 +14803,7 @@
           "high": 1355.0,
           "low": 1302.0,
           "moneda": "ARS",
-          "cap_bursatil": null,
+          "cap_bursatil": 1158527713280,
           "ma50": 1278.86,
           "ma200": 1771.95,
           "var_1d": -0.08,
@@ -14888,19 +14888,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 49360.69,
-          "open": 49192.8125,
-          "high": 50582.8398,
-          "low": 49099.4258,
+          "precio": 50005.02,
+          "open": 46998.7852,
+          "high": 49911.2188,
+          "low": 46879.4414,
           "moneda": "USD",
-          "cap_bursatil": 993329086464,
-          "ma50": 56594.71,
-          "ma200": 68442.93,
-          "var_1d": 2.13,
-          "var_1m": 8.82,
-          "var_12m": -36.0,
+          "cap_bursatil": 1005978189824,
+          "ma50": 57126.34,
+          "ma200": 68511.58,
+          "var_1d": 0.98,
+          "var_1m": -6.77,
+          "var_12m": -34.55,
           "subtitulo": "Criptomoneda Líder / Reserva Digital",
-          "var_ytd": -43.59
+          "var_ytd": -42.86
         },
         {
           "id": "CRYPTO_ETH",
@@ -14909,19 +14909,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 1573.72,
-          "open": 1560.1012,
-          "high": 1621.7766,
-          "low": 1555.7148,
+          "precio": 1590.42,
+          "open": 1524.1122,
+          "high": 1601.1719,
+          "low": 1520.3707,
           "moneda": "USD",
-          "cap_bursatil": 192465698816,
-          "ma50": 1662.42,
-          "ma200": 2035.16,
-          "var_1d": 2.68,
-          "var_1m": 11.43,
-          "var_12m": -35.0,
+          "cap_bursatil": 194532442112,
+          "ma50": 1675.64,
+          "ma200": 2035.75,
+          "var_1d": 1.4,
+          "var_1m": -3.16,
+          "var_12m": -33.58,
           "subtitulo": "Contratos Inteligentes / Web3",
-          "var_ytd": -46.96
+          "var_ytd": -46.4
         },
         {
           "id": "CRYPTO_SOL",
@@ -14930,19 +14930,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 60.89,
-          "open": 61.2582,
-          "high": 62.5523,
-          "low": 60.7858,
+          "precio": 61.41,
+          "open": 59.1451,
+          "high": 62.0381,
+          "low": 58.8108,
           "moneda": "USD",
-          "cap_bursatil": 36331261952,
-          "ma50": 67.79,
-          "ma200": 84.96,
-          "var_1d": 1.93,
-          "var_1m": 5.76,
-          "var_12m": -31.48,
+          "cap_bursatil": 36633677824,
+          "ma50": 68.35,
+          "ma200": 84.99,
+          "var_1d": -0.03,
+          "var_1m": -10.96,
+          "var_12m": -31.17,
           "subtitulo": "Blockchain de Alta Velocidad",
-          "var_ytd": -51.09
+          "var_ytd": -50.67
         },
         {
           "id": "CRYPTO_BNB",
@@ -14951,19 +14951,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 464.58,
-          "open": 463.3742,
-          "high": 475.1441,
-          "low": 462.7486,
+          "precio": 466.89,
+          "open": 453.5086,
+          "high": 470.5579,
+          "low": 451.8904,
           "moneda": "USD",
-          "cap_bursatil": 61133205504,
-          "ma50": 529.16,
-          "ma200": 628.53,
-          "var_1d": 1.68,
-          "var_1m": 8.33,
-          "var_12m": -27.8,
+          "cap_bursatil": 61417029632,
+          "ma50": 533.63,
+          "ma200": 629.22,
+          "var_1d": 0.46,
+          "var_1m": -10.81,
+          "var_12m": -27.09,
           "subtitulo": "Ecosistema BNB Chain",
-          "var_ytd": -46.18
+          "var_ytd": -45.92
         },
         {
           "id": "CRYPTO_XRP",
@@ -14972,19 +14972,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.8137,
-          "open": 0.8122,
-          "high": 0.8314,
-          "low": 0.8083,
+          "precio": 0.8188,
+          "open": 0.7746,
+          "high": 0.8228,
+          "low": 0.7716,
           "moneda": "USD",
-          "cap_bursatil": 51881877504,
-          "ma50": 0.89,
+          "cap_bursatil": 52187074560,
+          "ma50": 0.9,
           "ma200": 1.16,
-          "var_1d": 2.08,
-          "var_1m": 10.83,
-          "var_12m": -44.91,
+          "var_1d": 0.36,
+          "var_1m": -4.53,
+          "var_12m": -44.09,
           "subtitulo": "Pagos y Liquidaciones",
-          "var_ytd": -55.78
+          "var_ytd": -55.5
         },
         {
           "id": "CRYPTO_ADA",
@@ -14993,19 +14993,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.1292,
-          "open": 0.1312,
-          "high": 0.1341,
-          "low": 0.1291,
+          "precio": 0.1307,
+          "open": 0.1273,
+          "high": 0.1339,
+          "low": 0.1268,
           "moneda": "USD",
-          "cap_bursatil": 4764295168,
+          "cap_bursatil": 4819540480,
           "ma50": 0.14,
           "ma200": 0.18,
-          "var_1d": 0.69,
-          "var_1m": 6.78,
-          "var_12m": -50.1,
+          "var_1d": -0.19,
+          "var_1m": -6.95,
+          "var_12m": -49.38,
           "subtitulo": "Blockchain Proof of Stake",
-          "var_ytd": -61.18
+          "var_ytd": -60.73
         },
         {
           "id": "CRYPTO_DOGE",
@@ -15014,19 +15014,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.0498,
-          "open": 0.0502,
-          "high": 0.0513,
-          "low": 0.0497,
+          "precio": 0.0502,
+          "open": 0.0497,
+          "high": 0.0514,
+          "low": 0.0491,
           "moneda": "USD",
-          "cap_bursatil": 7843232256,
-          "ma50": 0.05,
+          "cap_bursatil": 7902064640,
+          "ma50": 0.06,
           "ma200": 0.07,
-          "var_1d": 1.26,
-          "var_1m": 6.18,
-          "var_12m": -49.95,
+          "var_1d": -0.12,
+          "var_1m": -11.15,
+          "var_12m": -49.4,
           "subtitulo": "Moneda Digital Memética",
-          "var_ytd": -57.54
+          "var_ytd": -57.2
         },
         {
           "id": "CRYPTO_USDT",
@@ -15035,19 +15035,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.9994,
-          "open": 0.9994,
-          "high": 1.0,
-          "low": 0.9991,
+          "precio": 0.9992,
+          "open": 0.9988,
+          "high": 1.0002,
+          "low": 0.9985,
           "moneda": "USD",
-          "cap_bursatil": 169805840384,
+          "cap_bursatil": 169778806784,
           "ma50": 1.0,
           "ma200": 1.0,
-          "var_1d": 0.0,
-          "var_1m": 0.02,
-          "var_12m": -0.09,
+          "var_1d": -0.02,
+          "var_1m": 0.11,
+          "var_12m": -0.07,
           "subtitulo": "Stablecoin Dólar",
-          "var_ytd": 0.1
+          "var_ytd": 0.08
         }
       ]
     },
