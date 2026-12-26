@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "marca": "La Segunda Seguros",
-  "ultima_actualizacion": "2026-12-25 22:38:41",
-  "fecha_cierre": "2026-12-25",
+  "ultima_actualizacion": "2026-12-26 00:02:43",
+  "fecha_cierre": "2026-12-26",
   "secciones": {
     "dolar": {
       "titulo": "Dólar & Riesgo País",
@@ -19,8 +19,8 @@
           "moneda": "ARS",
           "fecha_actualizacion": "2026-12-24T18:55:00.000Z",
           "var_1d": 0.0,
-          "var_1m": 1.53,
-          "var_12m": 11.07,
+          "var_1m": 1.85,
+          "var_12m": 11.45,
           "var_ytd": 11.82
         },
         {
@@ -79,8 +79,8 @@
           "moneda": "ARS",
           "fecha_actualizacion": "2026-12-23T15:24:00.000Z",
           "var_1d": 0.0,
-          "var_1m": 1.56,
-          "var_12m": 11.01,
+          "var_1m": 1.72,
+          "var_12m": 11.58,
           "var_ytd": 11.96
         },
         {
@@ -109,8 +109,8 @@
           "moneda": "ARS",
           "fecha_actualizacion": "2026-12-24T18:55:00.000Z",
           "var_1d": 0.0,
-          "var_1m": 1.53,
-          "var_12m": 11.07,
+          "var_1m": 1.85,
+          "var_12m": 11.45,
           "var_ytd": 11.82
         },
         {
@@ -417,16 +417,16 @@
           "subtipo": "",
           "tipo": "market_asset",
           "precio": 60245.04,
-          "open": 60687.25,
-          "high": 61036.0195,
-          "low": 60390.5781,
+          "open": 60493.3594,
+          "high": 60722.8516,
+          "low": 60153.6211,
           "moneda": "Pts",
           "cap_bursatil": null,
-          "ma50": 60860.08,
-          "ma200": 62670.84,
+          "ma50": 60710.1,
+          "ma200": 62690.67,
           "var_1d": -0.61,
-          "var_1m": 6.32,
-          "var_12m": 19.79,
+          "var_1m": 4.78,
+          "var_12m": 20.13,
           "subtitulo": "Japón - Bolsa de Tokio",
           "var_ytd": 19.68
         },
@@ -570,16 +570,16 @@
           "subtipo": "",
           "tipo": "market_asset",
           "precio": 6.6713,
-          "open": 6.7052,
-          "high": 6.7052,
-          "low": 6.7052,
+          "open": 6.6713,
+          "high": 6.6713,
+          "low": 6.6713,
           "moneda": "FX_4",
           "cap_bursatil": null,
           "ma50": 6.68,
           "ma200": 6.75,
           "var_1d": 0.03,
-          "var_1m": 0.62,
-          "var_12m": -4.05,
+          "var_1m": 0.11,
+          "var_12m": -4.47,
           "subtitulo": "China (CNY por 1 USD)",
           "var_ytd": -4.64
         },
@@ -3601,9 +3601,9 @@
           "moneda_pago": "USD (Hard / Cable)",
           "moneda": "USD",
           "precio": 54.4,
-          "open": 54.4,
-          "high": 54.4,
-          "low": 54.4,
+          "open": 54.58,
+          "high": 54.59,
+          "low": 53.92,
           "paridad_pct": 90.24,
           "valor_tecnico": 60.28,
           "valor_residual_pct": 100.0,
@@ -3617,45 +3617,45 @@
           "dias_vto": 925,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2029-07-09",
-          "proximo_pago_fecha": "2027-06-28",
+          "proximo_pago_fecha": "2027-06-29",
           "proximo_pago_monto": "US$ 0.15 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-28",
+              "fecha": "2027-06-29",
               "renta": 0.15,
               "amort": 0.0,
               "total": 0.15
             },
             {
-              "fecha": "2027-12-30",
+              "fecha": "2027-12-31",
               "renta": 0.15,
               "amort": 0.0,
               "total": 0.15
             },
             {
-              "fecha": "2028-07-02",
+              "fecha": "2028-07-03",
               "renta": 0.15,
               "amort": 0.0,
               "total": 0.15
             },
             {
-              "fecha": "2029-01-03",
+              "fecha": "2029-01-04",
               "renta": 0.15,
               "amort": 0.0,
               "total": 0.15
             },
             {
-              "fecha": "2029-07-07",
+              "fecha": "2029-07-08",
               "renta": 0.15,
               "amort": 100.0,
               "total": 100.15
             }
           ],
           "subtitulo": "Bono USD Ley Arg. - 1.00% - vto. 07/2029",
-          "var_1d": 0.0,
-          "var_1m": 8.26,
-          "var_12m": -8.94,
-          "var_ytd": -9.45
+          "var_1d": 0.35,
+          "var_1m": 9.9,
+          "var_12m": 9.32,
+          "var_ytd": 7.55
         },
         {
           "id": "BONO_GD29D",
@@ -3670,9 +3670,9 @@
           "moneda_pago": "USD (Hard / Cable)",
           "moneda": "USD",
           "precio": 55.47,
-          "open": 55.47,
+          "open": 55.32,
           "high": 55.47,
-          "low": 55.47,
+          "low": 55.32,
           "paridad_pct": 92.02,
           "valor_tecnico": 60.28,
           "valor_residual_pct": 100.0,
@@ -3686,45 +3686,45 @@
           "dias_vto": 925,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2029-07-09",
-          "proximo_pago_fecha": "2027-06-28",
+          "proximo_pago_fecha": "2027-06-29",
           "proximo_pago_monto": "US$ 0.15 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-28",
+              "fecha": "2027-06-29",
               "renta": 0.15,
               "amort": 0.0,
               "total": 0.15
             },
             {
-              "fecha": "2027-12-30",
+              "fecha": "2027-12-31",
               "renta": 0.15,
               "amort": 0.0,
               "total": 0.15
             },
             {
-              "fecha": "2028-07-02",
+              "fecha": "2028-07-03",
               "renta": 0.15,
               "amort": 0.0,
               "total": 0.15
             },
             {
-              "fecha": "2029-01-03",
+              "fecha": "2029-01-04",
               "renta": 0.15,
               "amort": 0.0,
               "total": 0.15
             },
             {
-              "fecha": "2029-07-07",
+              "fecha": "2029-07-08",
               "renta": 0.15,
               "amort": 100.0,
               "total": 100.15
             }
           ],
           "subtitulo": "Bono USD Ley NY - 1.00% - vto. 07/2029",
-          "var_1d": 0.0,
-          "var_1m": 9.45,
-          "var_12m": -12.05,
-          "var_ytd": -10.92
+          "var_1d": 1.11,
+          "var_1m": 10.34,
+          "var_12m": 7.75,
+          "var_ytd": 6.14
         },
         {
           "id": "BONO_AL30D",
@@ -3739,9 +3739,9 @@
           "moneda_pago": "USD (Hard / Cable)",
           "moneda": "USD",
           "precio": 53.19,
-          "open": 53.19,
-          "high": 53.19,
-          "low": 53.19,
+          "open": 52.97,
+          "high": 53.29,
+          "low": 52.97,
           "paridad_pct": 82.82,
           "valor_tecnico": 64.23,
           "valor_residual_pct": 100.0,
@@ -3755,57 +3755,57 @@
           "dias_vto": 1290,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2030-07-09",
-          "proximo_pago_fecha": "2027-06-27",
+          "proximo_pago_fecha": "2027-06-28",
           "proximo_pago_monto": "US$ 0.12 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-27",
+              "fecha": "2027-06-28",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2027-12-28",
+              "fecha": "2027-12-29",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2028-06-29",
+              "fecha": "2028-06-30",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2028-12-31",
+              "fecha": "2029-01-01",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2029-07-03",
+              "fecha": "2029-07-04",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2030-01-03",
+              "fecha": "2030-01-04",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2030-07-07",
+              "fecha": "2030-07-08",
               "renta": 0.12,
               "amort": 100.0,
               "total": 100.12
             }
           ],
           "subtitulo": "Bono USD Ley Arg. - vto. 07/2030",
-          "var_1d": 0.0,
-          "var_1m": 8.26,
-          "var_12m": -8.39,
-          "var_ytd": -9.98
+          "var_1d": 0.02,
+          "var_1m": 11.86,
+          "var_12m": 5.91,
+          "var_ytd": 3.26
         },
         {
           "id": "BONO_GD30D",
@@ -3820,9 +3820,9 @@
           "moneda_pago": "USD (Hard / Cable)",
           "moneda": "USD",
           "precio": 55.86,
-          "open": 55.86,
+          "open": 55.44,
           "high": 55.86,
-          "low": 55.86,
+          "low": 54.75,
           "paridad_pct": 86.98,
           "valor_tecnico": 64.23,
           "valor_residual_pct": 100.0,
@@ -3836,57 +3836,57 @@
           "dias_vto": 1290,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2030-07-09",
-          "proximo_pago_fecha": "2027-06-27",
+          "proximo_pago_fecha": "2027-06-28",
           "proximo_pago_monto": "US$ 0.12 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-27",
+              "fecha": "2027-06-28",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2027-12-28",
+              "fecha": "2027-12-29",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2028-06-29",
+              "fecha": "2028-06-30",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2028-12-31",
+              "fecha": "2029-01-01",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2029-07-03",
+              "fecha": "2029-07-04",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2030-01-03",
+              "fecha": "2030-01-04",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2030-07-07",
+              "fecha": "2030-07-08",
               "renta": 0.12,
               "amort": 100.0,
               "total": 100.12
             }
           ],
           "subtitulo": "Bono USD Ley NY - vto. 07/2030",
-          "var_1d": 0.0,
-          "var_1m": 11.45,
-          "var_12m": -8.26,
-          "var_ytd": -9.35
+          "var_1d": -0.25,
+          "var_1m": 13.54,
+          "var_12m": 6.38,
+          "var_ytd": 4.06
         },
         {
           "id": "BONO_AL35D",
@@ -3901,9 +3901,9 @@
           "moneda_pago": "USD (Hard / Cable)",
           "moneda": "USD",
           "precio": 69.38,
-          "open": 69.38,
-          "high": 69.38,
-          "low": 69.38,
+          "open": 69.93,
+          "high": 69.94,
+          "low": 68.88,
           "paridad_pct": 68.06,
           "valor_tecnico": 101.94,
           "valor_residual_pct": 100.0,
@@ -3917,75 +3917,75 @@
           "dias_vto": 3116,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2035-07-09",
-          "proximo_pago_fecha": "2027-11-01",
+          "proximo_pago_fecha": "2027-11-02",
           "proximo_pago_monto": "US$ 1.03 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-11-01",
+              "fecha": "2027-11-02",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2028-09-08",
+              "fecha": "2028-09-09",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2029-07-16",
+              "fecha": "2029-07-17",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2030-05-24",
+              "fecha": "2030-05-25",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2031-04-01",
+              "fecha": "2031-04-02",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2032-02-06",
+              "fecha": "2032-02-07",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2032-12-14",
+              "fecha": "2032-12-15",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2033-10-21",
+              "fecha": "2033-10-22",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2034-08-29",
+              "fecha": "2034-08-30",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2035-07-07",
+              "fecha": "2035-07-08",
               "renta": 1.03,
               "amort": 100.0,
               "total": 101.03
             }
           ],
           "subtitulo": "Bono USD Ley Arg. - vto. 07/2035",
-          "var_1d": 0.0,
-          "var_1m": 14.32,
-          "var_12m": -4.47,
-          "var_ytd": -7.53
+          "var_1d": 0.49,
+          "var_1m": 16.19,
+          "var_12m": -0.74,
+          "var_ytd": -5.15
         },
         {
           "id": "BONO_GD35D",
@@ -4000,9 +4000,9 @@
           "moneda_pago": "USD (Hard / Cable)",
           "moneda": "USD",
           "precio": 72.56,
-          "open": 72.56,
-          "high": 72.56,
-          "low": 72.56,
+          "open": 73.09,
+          "high": 73.09,
+          "low": 72.24,
           "paridad_pct": 71.18,
           "valor_tecnico": 101.94,
           "valor_residual_pct": 100.0,
@@ -4016,75 +4016,75 @@
           "dias_vto": 3116,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2035-07-09",
-          "proximo_pago_fecha": "2027-11-01",
+          "proximo_pago_fecha": "2027-11-02",
           "proximo_pago_monto": "US$ 1.03 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-11-01",
+              "fecha": "2027-11-02",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2028-09-08",
+              "fecha": "2028-09-09",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2029-07-16",
+              "fecha": "2029-07-17",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2030-05-24",
+              "fecha": "2030-05-25",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2031-04-01",
+              "fecha": "2031-04-02",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2032-02-06",
+              "fecha": "2032-02-07",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2032-12-14",
+              "fecha": "2032-12-15",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2033-10-21",
+              "fecha": "2033-10-22",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2034-08-29",
+              "fecha": "2034-08-30",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2035-07-07",
+              "fecha": "2035-07-08",
               "renta": 1.03,
               "amort": 100.0,
               "total": 101.03
             }
           ],
           "subtitulo": "Bono USD Ley NY - vto. 07/2035",
-          "var_1d": 0.0,
-          "var_1m": 10.91,
-          "var_12m": -2.26,
-          "var_ytd": -5.1
+          "var_1d": 0.23,
+          "var_1m": 13.2,
+          "var_12m": 1.71,
+          "var_ytd": -2.67
         },
         {
           "id": "BONO_AE38D",
@@ -4099,9 +4099,9 @@
           "moneda_pago": "USD (Hard / Cable)",
           "moneda": "USD",
           "precio": 71.83,
-          "open": 71.83,
-          "high": 71.83,
-          "low": 71.83,
+          "open": 71.61,
+          "high": 72.24,
+          "low": 71.03,
           "paridad_pct": 70.18,
           "valor_tecnico": 102.35,
           "valor_residual_pct": 100.0,
@@ -4115,75 +4115,75 @@
           "dias_vto": 4032,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2038-01-09",
-          "proximo_pago_fecha": "2028-02-01",
+          "proximo_pago_fecha": "2028-02-02",
           "proximo_pago_monto": "US$ 1.25 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-02-01",
+              "fecha": "2028-02-02",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2029-03-10",
+              "fecha": "2029-03-11",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2030-04-17",
+              "fecha": "2030-04-18",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2031-05-25",
+              "fecha": "2031-05-26",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2032-07-02",
+              "fecha": "2032-07-03",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2033-08-09",
+              "fecha": "2033-08-10",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2034-09-16",
+              "fecha": "2034-09-17",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2035-10-24",
+              "fecha": "2035-10-25",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2036-11-30",
+              "fecha": "2036-12-01",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2038-01-08",
+              "fecha": "2038-01-09",
               "renta": 1.25,
               "amort": 100.0,
               "total": 101.25
             }
           ],
           "subtitulo": "Bono USD Ley Arg. - vto. 01/2038",
-          "var_1d": 0.0,
-          "var_1m": 13.48,
-          "var_12m": -4.43,
-          "var_ytd": -6.67
+          "var_1d": 0.32,
+          "var_1m": 14.42,
+          "var_12m": -0.5,
+          "var_ytd": -3.84
         },
         {
           "id": "BONO_GD38D",
@@ -4198,9 +4198,9 @@
           "moneda_pago": "USD (Hard / Cable)",
           "moneda": "USD",
           "precio": 77.5,
-          "open": 77.5,
-          "high": 77.5,
-          "low": 77.5,
+          "open": 77.59,
+          "high": 78.6,
+          "low": 76.73,
           "paridad_pct": 75.72,
           "valor_tecnico": 102.35,
           "valor_residual_pct": 100.0,
@@ -4214,65 +4214,65 @@
           "dias_vto": 4032,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2038-01-09",
-          "proximo_pago_fecha": "2028-02-01",
+          "proximo_pago_fecha": "2028-02-02",
           "proximo_pago_monto": "US$ 1.25 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-02-01",
+              "fecha": "2028-02-02",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2029-03-10",
+              "fecha": "2029-03-11",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2030-04-17",
+              "fecha": "2030-04-18",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2031-05-25",
+              "fecha": "2031-05-26",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2032-07-02",
+              "fecha": "2032-07-03",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2033-08-09",
+              "fecha": "2033-08-10",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2034-09-16",
+              "fecha": "2034-09-17",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2035-10-24",
+              "fecha": "2035-10-25",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2036-11-30",
+              "fecha": "2036-12-01",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2038-01-08",
+              "fecha": "2038-01-09",
               "renta": 1.25,
               "amort": 100.0,
               "total": 101.25
@@ -4280,9 +4280,9 @@
           ],
           "subtitulo": "Bono USD Ley NY - vto. 01/2038",
           "var_1d": 0.0,
-          "var_1m": 10.75,
-          "var_12m": -0.59,
-          "var_ytd": -3.5
+          "var_1m": 12.89,
+          "var_12m": 3.65,
+          "var_ytd": -0.62
         },
         {
           "id": "BONO_AL41D",
@@ -4297,9 +4297,9 @@
           "moneda_pago": "USD (Hard / Cable)",
           "moneda": "USD",
           "precio": 65.49,
-          "open": 65.49,
-          "high": 65.49,
-          "low": 65.49,
+          "open": 65.63,
+          "high": 65.68,
+          "low": 64.97,
           "paridad_pct": 64.43,
           "valor_tecnico": 101.64,
           "valor_residual_pct": 100.0,
@@ -4313,75 +4313,75 @@
           "dias_vto": 5308,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2041-07-09",
-          "proximo_pago_fecha": "2028-06-07",
+          "proximo_pago_fecha": "2028-06-08",
           "proximo_pago_monto": "US$ 0.88 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-06-07",
+              "fecha": "2028-06-08",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2029-11-20",
+              "fecha": "2029-11-21",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2031-05-05",
+              "fecha": "2031-05-06",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2032-10-17",
+              "fecha": "2032-10-18",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2034-04-01",
+              "fecha": "2034-04-02",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2035-09-13",
+              "fecha": "2035-09-14",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2037-02-25",
+              "fecha": "2037-02-26",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2038-08-10",
+              "fecha": "2038-08-11",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2040-01-23",
+              "fecha": "2040-01-24",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2041-07-07",
+              "fecha": "2041-07-08",
               "renta": 0.875,
               "amort": 100.0,
               "total": 100.875
             }
           ],
           "subtitulo": "Bono USD Ley Arg. - vto. 07/2041",
-          "var_1d": 0.0,
-          "var_1m": 16.14,
-          "var_12m": -4.64,
-          "var_ytd": -8.32
+          "var_1d": 0.18,
+          "var_1m": 16.61,
+          "var_12m": -0.92,
+          "var_ytd": -6.23
         },
         {
           "id": "BONO_GD41D",
@@ -4396,9 +4396,9 @@
           "moneda_pago": "USD (Hard / Cable)",
           "moneda": "USD",
           "precio": 68.55,
-          "open": 68.55,
-          "high": 68.55,
-          "low": 68.55,
+          "open": 68.89,
+          "high": 69.2,
+          "low": 68.32,
           "paridad_pct": 67.44,
           "valor_tecnico": 101.64,
           "valor_residual_pct": 100.0,
@@ -4412,75 +4412,75 @@
           "dias_vto": 5308,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2041-07-09",
-          "proximo_pago_fecha": "2028-06-07",
+          "proximo_pago_fecha": "2028-06-08",
           "proximo_pago_monto": "US$ 0.88 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-06-07",
+              "fecha": "2028-06-08",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2029-11-20",
+              "fecha": "2029-11-21",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2031-05-05",
+              "fecha": "2031-05-06",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2032-10-17",
+              "fecha": "2032-10-18",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2034-04-01",
+              "fecha": "2034-04-02",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2035-09-13",
+              "fecha": "2035-09-14",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2037-02-25",
+              "fecha": "2037-02-26",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2038-08-10",
+              "fecha": "2038-08-11",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2040-01-23",
+              "fecha": "2040-01-24",
               "renta": 0.875,
               "amort": 0.0,
               "total": 0.875
             },
             {
-              "fecha": "2041-07-07",
+              "fecha": "2041-07-08",
               "renta": 0.875,
               "amort": 100.0,
               "total": 100.875
             }
           ],
           "subtitulo": "Bono USD Ley NY - vto. 07/2041",
-          "var_1d": 0.0,
-          "var_1m": 10.89,
-          "var_12m": -1.41,
-          "var_ytd": -3.38
+          "var_1d": 0.18,
+          "var_1m": 11.86,
+          "var_12m": 2.76,
+          "var_ytd": -1.15
         },
         {
           "id": "BONO_GD46D",
@@ -4495,8 +4495,8 @@
           "moneda_pago": "USD (Hard / Cable)",
           "moneda": "USD",
           "precio": 63.76,
-          "open": 63.76,
-          "high": 63.76,
+          "open": 64.5,
+          "high": 65.37,
           "low": 63.76,
           "paridad_pct": 68.8,
           "valor_tecnico": 92.67,
@@ -4511,75 +4511,75 @@
           "dias_vto": 7134,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2046-07-09",
-          "proximo_pago_fecha": "2028-12-07",
+          "proximo_pago_fecha": "2028-12-08",
           "proximo_pago_monto": "US$ 0.94 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-12-07",
+              "fecha": "2028-12-08",
               "renta": 0.94,
               "amort": 0.0,
               "total": 0.94
             },
             {
-              "fecha": "2030-11-20",
+              "fecha": "2030-11-21",
               "renta": 0.94,
               "amort": 0.0,
               "total": 0.94
             },
             {
-              "fecha": "2032-11-03",
+              "fecha": "2032-11-04",
               "renta": 0.94,
               "amort": 0.0,
               "total": 0.94
             },
             {
-              "fecha": "2034-10-17",
+              "fecha": "2034-10-18",
               "renta": 0.94,
               "amort": 0.0,
               "total": 0.94
             },
             {
-              "fecha": "2036-09-30",
+              "fecha": "2036-10-01",
               "renta": 0.94,
               "amort": 0.0,
               "total": 0.94
             },
             {
-              "fecha": "2038-09-13",
+              "fecha": "2038-09-14",
               "renta": 0.94,
               "amort": 0.0,
               "total": 0.94
             },
             {
-              "fecha": "2040-08-26",
+              "fecha": "2040-08-27",
               "renta": 0.94,
               "amort": 0.0,
               "total": 0.94
             },
             {
-              "fecha": "2042-08-10",
+              "fecha": "2042-08-11",
               "renta": 0.94,
               "amort": 0.0,
               "total": 0.94
             },
             {
-              "fecha": "2044-07-23",
+              "fecha": "2044-07-24",
               "renta": 0.94,
               "amort": 0.0,
               "total": 0.94
             },
             {
-              "fecha": "2046-07-07",
+              "fecha": "2046-07-08",
               "renta": 0.94,
               "amort": 100.0,
               "total": 100.94
             }
           ],
           "subtitulo": "Bono USD Ley NY - vto. 07/2046",
-          "var_1d": 0.0,
-          "var_1m": 11.55,
-          "var_12m": -0.75,
-          "var_ytd": -5.19
+          "var_1d": 0.02,
+          "var_1m": 12.37,
+          "var_12m": 3.93,
+          "var_ytd": 0.52
         },
         {
           "id": "BONO_AL30",
@@ -4594,9 +4594,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 88550.0,
-          "open": 88550.0,
-          "high": 88550.0,
-          "low": 88550.0,
+          "open": 88750.0,
+          "high": 88750.0,
+          "low": 88030.0,
           "paridad_pct": 82.82,
           "valor_tecnico": 64.23,
           "valor_residual_pct": 100.0,
@@ -4610,57 +4610,57 @@
           "dias_vto": 1290,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2030-07-09",
-          "proximo_pago_fecha": "2027-06-27",
+          "proximo_pago_fecha": "2027-06-28",
           "proximo_pago_monto": "$ 0.12 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-27",
+              "fecha": "2027-06-28",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2027-12-28",
+              "fecha": "2027-12-29",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2028-06-29",
+              "fecha": "2028-06-30",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2028-12-31",
+              "fecha": "2029-01-01",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2029-07-03",
+              "fecha": "2029-07-04",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2030-01-03",
+              "fecha": "2030-01-04",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2030-07-07",
+              "fecha": "2030-07-08",
               "renta": 0.12,
               "amort": 100.0,
               "total": 100.12
             }
           ],
           "subtitulo": "Bono USD Ley Arg. - vto. 07/2030",
-          "var_1d": 0.0,
-          "var_1m": 8.32,
-          "var_12m": 2.24,
-          "var_ytd": 1.22
+          "var_1d": 0.28,
+          "var_1m": 10.15,
+          "var_12m": 19.26,
+          "var_ytd": 16.14
         },
         {
           "id": "BONO_GD30",
@@ -4675,9 +4675,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 91660.0,
-          "open": 91660.0,
-          "high": 91660.0,
-          "low": 91660.0,
+          "open": 91640.0,
+          "high": 92260.0,
+          "low": 90650.0,
           "paridad_pct": 86.98,
           "valor_tecnico": 64.23,
           "valor_residual_pct": 100.0,
@@ -4691,57 +4691,57 @@
           "dias_vto": 1290,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2030-07-09",
-          "proximo_pago_fecha": "2027-06-27",
+          "proximo_pago_fecha": "2027-06-28",
           "proximo_pago_monto": "$ 0.12 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-27",
+              "fecha": "2027-06-28",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2027-12-28",
+              "fecha": "2027-12-29",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2028-06-29",
+              "fecha": "2028-06-30",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2028-12-31",
+              "fecha": "2029-01-01",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2029-07-03",
+              "fecha": "2029-07-04",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2030-01-03",
+              "fecha": "2030-01-04",
               "renta": 0.12,
               "amort": 0.0,
               "total": 0.12
             },
             {
-              "fecha": "2030-07-07",
+              "fecha": "2030-07-08",
               "renta": 0.12,
               "amort": 100.0,
               "total": 100.12
             }
           ],
           "subtitulo": "Bono USD Ley NY - vto. 07/2030",
-          "var_1d": 0.0,
-          "var_1m": 8.95,
-          "var_12m": 1.18,
-          "var_ytd": 0.31
+          "var_1d": 0.34,
+          "var_1m": 10.43,
+          "var_12m": 18.25,
+          "var_ytd": 15.11
         },
         {
           "id": "BONO_AL35",
@@ -4756,9 +4756,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 115000.0,
-          "open": 115000.0,
-          "high": 115000.0,
-          "low": 115000.0,
+          "open": 114280.0,
+          "high": 115590.0,
+          "low": 114280.0,
           "paridad_pct": 67.77,
           "valor_tecnico": 101.94,
           "valor_residual_pct": 100.0,
@@ -4772,75 +4772,75 @@
           "dias_vto": 3116,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2035-07-09",
-          "proximo_pago_fecha": "2027-11-01",
+          "proximo_pago_fecha": "2027-11-02",
           "proximo_pago_monto": "$ 1.03 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-11-01",
+              "fecha": "2027-11-02",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2028-09-08",
+              "fecha": "2028-09-09",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2029-07-16",
+              "fecha": "2029-07-17",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2030-05-24",
+              "fecha": "2030-05-25",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2031-04-01",
+              "fecha": "2031-04-02",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2032-02-06",
+              "fecha": "2032-02-07",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2032-12-14",
+              "fecha": "2032-12-15",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2033-10-21",
+              "fecha": "2033-10-22",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2034-08-29",
+              "fecha": "2034-08-30",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2035-07-07",
+              "fecha": "2035-07-08",
               "renta": 1.03,
               "amort": 100.0,
               "total": 101.03
             }
           ],
           "subtitulo": "Bono USD Ley Arg. - vto. 07/2035",
-          "var_1d": 0.0,
-          "var_1m": 12.97,
-          "var_12m": 6.28,
-          "var_ytd": 3.09
+          "var_1d": 0.22,
+          "var_1m": 13.65,
+          "var_12m": 11.22,
+          "var_ytd": 5.75
         },
         {
           "id": "BONO_GD35",
@@ -4855,9 +4855,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 120300.0,
-          "open": 120300.0,
-          "high": 120300.0,
-          "low": 120300.0,
+          "open": 119060.0,
+          "high": 121170.0,
+          "low": 119060.0,
           "paridad_pct": 71.92,
           "valor_tecnico": 101.94,
           "valor_residual_pct": 100.0,
@@ -4871,75 +4871,75 @@
           "dias_vto": 3116,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2035-07-09",
-          "proximo_pago_fecha": "2027-11-01",
+          "proximo_pago_fecha": "2027-11-02",
           "proximo_pago_monto": "$ 1.03 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-11-01",
+              "fecha": "2027-11-02",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2028-09-08",
+              "fecha": "2028-09-09",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2029-07-16",
+              "fecha": "2029-07-17",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2030-05-24",
+              "fecha": "2030-05-25",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2031-04-01",
+              "fecha": "2031-04-02",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2032-02-06",
+              "fecha": "2032-02-07",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2032-12-14",
+              "fecha": "2032-12-15",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2033-10-21",
+              "fecha": "2033-10-22",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2034-08-29",
+              "fecha": "2034-08-30",
               "renta": 1.03,
               "amort": 0.0,
               "total": 1.03
             },
             {
-              "fecha": "2035-07-07",
+              "fecha": "2035-07-08",
               "renta": 1.03,
               "amort": 100.0,
               "total": 101.03
             }
           ],
           "subtitulo": "Bono USD Ley NY - vto. 07/2035",
-          "var_1d": 0.0,
-          "var_1m": 10.52,
-          "var_12m": 8.46,
-          "var_ytd": 5.78
+          "var_1d": 0.12,
+          "var_1m": 11.15,
+          "var_12m": 14.19,
+          "var_ytd": 8.48
         },
         {
           "id": "BONO_AE38",
@@ -4954,9 +4954,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 119310.0,
-          "open": 119310.0,
-          "high": 119310.0,
-          "low": 119310.0,
+          "open": 118650.0,
+          "high": 119600.0,
+          "low": 117520.0,
           "paridad_pct": 70.02,
           "valor_tecnico": 102.35,
           "valor_residual_pct": 100.0,
@@ -4970,75 +4970,75 @@
           "dias_vto": 4032,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2038-01-09",
-          "proximo_pago_fecha": "2028-02-01",
+          "proximo_pago_fecha": "2028-02-02",
           "proximo_pago_monto": "$ 1.25 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-02-01",
+              "fecha": "2028-02-02",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2029-03-10",
+              "fecha": "2029-03-11",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2030-04-17",
+              "fecha": "2030-04-18",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2031-05-25",
+              "fecha": "2031-05-26",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2032-07-02",
+              "fecha": "2032-07-03",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2033-08-09",
+              "fecha": "2033-08-10",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2034-09-16",
+              "fecha": "2034-09-17",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2035-10-24",
+              "fecha": "2035-10-25",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2036-11-30",
+              "fecha": "2036-12-01",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2038-01-08",
+              "fecha": "2038-01-09",
               "renta": 1.25,
               "amort": 100.0,
               "total": 101.25
             }
           ],
           "subtitulo": "Bono USD Ley Arg. - vto. 01/2038",
-          "var_1d": 0.0,
-          "var_1m": 11.5,
-          "var_12m": 6.39,
-          "var_ytd": 4.19
+          "var_1d": 0.18,
+          "var_1m": 12.45,
+          "var_12m": 11.7,
+          "var_ytd": 7.34
         },
         {
           "id": "BONO_GD38",
@@ -5053,9 +5053,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 128690.0,
-          "open": 128690.0,
-          "high": 128690.0,
-          "low": 128690.0,
+          "open": 129890.0,
+          "high": 130500.0,
+          "low": 127140.0,
           "paridad_pct": 76.63,
           "valor_tecnico": 102.35,
           "valor_residual_pct": 100.0,
@@ -5069,75 +5069,75 @@
           "dias_vto": 4032,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2038-01-09",
-          "proximo_pago_fecha": "2028-02-01",
+          "proximo_pago_fecha": "2028-02-02",
           "proximo_pago_monto": "$ 1.25 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-02-01",
+              "fecha": "2028-02-02",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2029-03-10",
+              "fecha": "2029-03-11",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2030-04-17",
+              "fecha": "2030-04-18",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2031-05-25",
+              "fecha": "2031-05-26",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2032-07-02",
+              "fecha": "2032-07-03",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2033-08-09",
+              "fecha": "2033-08-10",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2034-09-16",
+              "fecha": "2034-09-17",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2035-10-24",
+              "fecha": "2035-10-25",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2036-11-30",
+              "fecha": "2036-12-01",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2038-01-08",
+              "fecha": "2038-01-09",
               "renta": 1.25,
               "amort": 100.0,
               "total": 101.25
             }
           ],
           "subtitulo": "Bono USD Ley NY - vto. 01/2038",
-          "var_1d": 0.0,
-          "var_1m": 10.27,
-          "var_12m": 10.8,
-          "var_ytd": 8.84
+          "var_1d": -0.04,
+          "var_1m": 10.75,
+          "var_12m": 16.69,
+          "var_ytd": 12.04
         },
         {
           "id": "BONO_TX26",
@@ -5168,29 +5168,29 @@
           "dias_vto": 720,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-06-23",
+          "proximo_pago_fecha": "2027-06-24",
           "proximo_pago_monto": "$ 1.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-23",
+              "fecha": "2027-06-24",
               "renta": 1.0,
               "amort": 0.0,
               "total": 1.0
             },
             {
-              "fecha": "2027-12-20",
+              "fecha": "2027-12-21",
               "renta": 1.0,
               "amort": 0.0,
               "total": 1.0
             },
             {
-              "fecha": "2028-06-17",
+              "fecha": "2028-06-18",
               "renta": 1.0,
               "amort": 0.0,
               "total": 1.0
             },
             {
-              "fecha": "2028-12-14",
+              "fecha": "2028-12-15",
               "renta": 1.0,
               "amort": 100.0,
               "total": 101.0
@@ -5199,8 +5199,8 @@
           "subtitulo": "Bonos CER (Inflación) • Ley Argentina",
           "var_1d": 0.0,
           "var_1m": 0.0,
-          "var_12m": -33.39,
-          "var_ytd": -33.53
+          "var_12m": 33.6,
+          "var_ytd": 33.31
         },
         {
           "id": "BONO_TZXD6",
@@ -5231,29 +5231,29 @@
           "dias_vto": 720,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-06-23",
+          "proximo_pago_fecha": "2027-06-24",
           "proximo_pago_monto": "$ 0.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-23",
+              "fecha": "2027-06-24",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2027-12-20",
+              "fecha": "2027-12-21",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-06-17",
+              "fecha": "2028-06-18",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-12-14",
+              "fecha": "2028-12-15",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -5262,7 +5262,7 @@
           "subtitulo": "Bonos CER (Inflación) • Ley Argentina",
           "var_1d": 0.0,
           "var_1m": 1.25,
-          "var_12m": 43.91,
+          "var_12m": 41.39,
           "var_ytd": 40.78
         },
         {
@@ -5278,9 +5278,9 @@
           "moneda_pago": "ARS (CER)",
           "moneda": "ARS",
           "precio": 242.05,
-          "open": 242.05,
-          "high": 242.05,
-          "low": 242.05,
+          "open": 241.85,
+          "high": 242.5,
+          "low": 241.8,
           "paridad_pct": 98.57,
           "valor_tecnico": 245.57,
           "valor_residual_pct": 100.0,
@@ -5294,20 +5294,20 @@
           "dias_vto": 93,
           "fecha_emision": "2024-05-20",
           "fecha_vto": "2027-03-31",
-          "proximo_pago_fecha": "2027-03-28",
+          "proximo_pago_fecha": "2027-03-29",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-03-28",
+              "fecha": "2027-03-29",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
             }
           ],
           "subtitulo": "Bono CER - vto. 03/2027",
-          "var_1d": 0.0,
-          "var_1m": 2.07,
-          "var_12m": 46.79,
+          "var_1d": 0.04,
+          "var_1m": 2.0,
+          "var_12m": 44.81,
           "var_ytd": 43.44
         },
         {
@@ -5323,9 +5323,9 @@
           "moneda_pago": "ARS (CER)",
           "moneda": "ARS",
           "precio": 134.85,
-          "open": 134.85,
-          "high": 134.85,
-          "low": 134.85,
+          "open": 136.9,
+          "high": 136.9,
+          "low": 133.5,
           "paridad_pct": 99.08,
           "valor_tecnico": 136.11,
           "valor_residual_pct": 100.0,
@@ -5339,20 +5339,20 @@
           "dias_vto": 123,
           "fecha_emision": "2025-11-28",
           "fecha_vto": "2027-04-30",
-          "proximo_pago_fecha": "2027-04-27",
+          "proximo_pago_fecha": "2027-04-28",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-04-27",
+              "fecha": "2027-04-28",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
             }
           ],
           "subtitulo": "Bono CER - vto. 04/2027",
-          "var_1d": 0.0,
+          "var_1d": 0.97,
           "var_1m": 3.06,
-          "var_12m": 48.5,
+          "var_12m": 45.96,
           "var_ytd": 38.45
         },
         {
@@ -5368,9 +5368,9 @@
           "moneda_pago": "ARS (CER)",
           "moneda": "ARS",
           "precio": 131.5,
-          "open": 131.5,
-          "high": 131.5,
-          "low": 131.5,
+          "open": 131.7,
+          "high": 131.7,
+          "low": 131.1,
           "paridad_pct": 97.77,
           "valor_tecnico": 134.5,
           "valor_residual_pct": 100.0,
@@ -5384,19 +5384,19 @@
           "dias_vto": 154,
           "fecha_emision": "2025-12-15",
           "fecha_vto": "2027-05-31",
-          "proximo_pago_fecha": "2027-05-28",
+          "proximo_pago_fecha": "2027-05-29",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-05-28",
+              "fecha": "2027-05-29",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
             }
           ],
           "subtitulo": "Bono CER - vto. 05/2027",
-          "var_1d": 0.0,
-          "var_1m": 1.98,
+          "var_1d": 0.27,
+          "var_1m": 1.9,
           "var_12m": 31.5,
           "var_ytd": 42.32
         },
@@ -5415,7 +5415,7 @@
           "precio": 433.4,
           "open": 433.4,
           "high": 433.4,
-          "low": 433.4,
+          "low": 426.05,
           "paridad_pct": 97.88,
           "valor_tecnico": 442.78,
           "valor_residual_pct": 100.0,
@@ -5429,20 +5429,20 @@
           "dias_vto": 184,
           "fecha_emision": "2024-02-01",
           "fecha_vto": "2027-06-30",
-          "proximo_pago_fecha": "2027-06-27",
+          "proximo_pago_fecha": "2027-06-28",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-27",
+              "fecha": "2027-06-28",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
             }
           ],
           "subtitulo": "Bono CER - vto. 06/2027",
-          "var_1d": 0.0,
-          "var_1m": 2.41,
-          "var_12m": 48.68,
+          "var_1d": 0.69,
+          "var_1m": 2.29,
+          "var_12m": 46.17,
           "var_ytd": 43.37
         },
         {
@@ -5458,9 +5458,9 @@
           "moneda_pago": "ARS (CER)",
           "moneda": "ARS",
           "precio": 116.4,
-          "open": 116.4,
-          "high": 116.4,
-          "low": 116.4,
+          "open": 116.9,
+          "high": 116.9,
+          "low": 113.55,
           "paridad_pct": 94.86,
           "valor_tecnico": 122.71,
           "valor_residual_pct": 100.0,
@@ -5474,19 +5474,19 @@
           "dias_vto": 276,
           "fecha_emision": "2026-03-31",
           "fecha_vto": "2027-09-30",
-          "proximo_pago_fecha": "2027-09-27",
+          "proximo_pago_fecha": "2027-09-28",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-09-27",
+              "fecha": "2027-09-28",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
             }
           ],
           "subtitulo": "Bono CER - vto. 09/2027",
-          "var_1d": 0.0,
-          "var_1m": 2.11,
+          "var_1d": 0.26,
+          "var_1m": 2.65,
           "var_12m": 23.83,
           "var_ytd": 23.83
         },
@@ -5503,9 +5503,9 @@
           "moneda_pago": "ARS (CER)",
           "moneda": "ARS",
           "precio": 105.25,
-          "open": 105.25,
-          "high": 105.25,
-          "low": 105.25,
+          "open": 105.45,
+          "high": 105.45,
+          "low": 105.1,
           "paridad_pct": 93.89,
           "valor_tecnico": 112.1,
           "valor_residual_pct": 100.0,
@@ -5519,19 +5519,19 @@
           "dias_vto": 305,
           "fecha_emision": "2026-06-30",
           "fecha_vto": "2027-10-29",
-          "proximo_pago_fecha": "2027-10-26",
+          "proximo_pago_fecha": "2027-10-27",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-26",
+              "fecha": "2027-10-27",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
             }
           ],
           "subtitulo": "Bono CER - vto. 10/2027",
-          "var_1d": 0.0,
-          "var_1m": 2.43,
+          "var_1d": 0.24,
+          "var_1m": 2.38,
           "var_12m": 14.15,
           "var_ytd": 14.15
         },
@@ -5548,9 +5548,9 @@
           "moneda_pago": "ARS (CER)",
           "moneda": "ARS",
           "precio": 297.95,
-          "open": 297.95,
-          "high": 297.95,
-          "low": 297.95,
+          "open": 298.5,
+          "high": 298.95,
+          "low": 297.0,
           "paridad_pct": 91.02,
           "valor_tecnico": 327.35,
           "valor_residual_pct": 100.0,
@@ -5564,20 +5564,20 @@
           "dias_vto": 352,
           "fecha_emision": "2024-03-15",
           "fecha_vto": "2027-12-15",
-          "proximo_pago_fecha": "2027-12-12",
+          "proximo_pago_fecha": "2027-12-13",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-12-12",
+              "fecha": "2027-12-13",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
             }
           ],
           "subtitulo": "Bono CER - vto. 12/2027",
-          "var_1d": 0.0,
-          "var_1m": 2.35,
-          "var_12m": 45.77,
+          "var_1d": 0.08,
+          "var_1m": 2.39,
+          "var_12m": 42.66,
           "var_ytd": 39.1
         },
         {
@@ -5593,8 +5593,8 @@
           "moneda_pago": "ARS (CER)",
           "moneda": "ARS",
           "precio": 106.65,
-          "open": 106.65,
-          "high": 106.65,
+          "open": 107.95,
+          "high": 107.95,
           "low": 106.65,
           "paridad_pct": 86.91,
           "valor_tecnico": 122.71,
@@ -5609,25 +5609,25 @@
           "dias_vto": 459,
           "fecha_emision": "2026-03-31",
           "fecha_vto": "2028-03-31",
-          "proximo_pago_fecha": "2027-08-11",
+          "proximo_pago_fecha": "2027-08-12",
           "proximo_pago_monto": "$ 0.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-11",
+              "fecha": "2027-08-12",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-03-28",
+              "fecha": "2028-03-29",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
             }
           ],
           "subtitulo": "Bono CER - vto. 03/2028",
-          "var_1d": 0.0,
-          "var_1m": 2.06,
+          "var_1d": -0.42,
+          "var_1m": 2.8,
           "var_12m": 33.31,
           "var_ytd": 33.31
         },
@@ -5644,9 +5644,9 @@
           "moneda_pago": "ARS (CER)",
           "moneda": "ARS",
           "precio": 374.6,
-          "open": 374.6,
-          "high": 374.6,
-          "low": 374.6,
+          "open": 375.0,
+          "high": 375.0,
+          "low": 372.5,
           "paridad_pct": 84.6,
           "valor_tecnico": 442.78,
           "valor_residual_pct": 100.0,
@@ -5660,32 +5660,32 @@
           "dias_vto": 550,
           "fecha_emision": "2024-02-01",
           "fecha_vto": "2028-06-30",
-          "proximo_pago_fecha": "2027-06-26",
+          "proximo_pago_fecha": "2027-06-27",
           "proximo_pago_monto": "$ 0.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-26",
+              "fecha": "2027-06-27",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2027-12-26",
+              "fecha": "2027-12-27",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-06-27",
+              "fecha": "2028-06-28",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
             }
           ],
           "subtitulo": "Bono CER - vto. 06/2028",
-          "var_1d": 0.0,
-          "var_1m": 3.77,
-          "var_12m": 40.83,
+          "var_1d": 0.51,
+          "var_1m": 3.67,
+          "var_12m": 40.3,
           "var_ytd": 36.32
         },
         {
@@ -5701,9 +5701,9 @@
           "moneda_pago": "ARS (CER)",
           "moneda": "ARS",
           "precio": 101.0,
-          "open": 101.0,
-          "high": 101.0,
-          "low": 101.0,
+          "open": 101.45,
+          "high": 101.45,
+          "low": 100.65,
           "paridad_pct": 82.31,
           "valor_tecnico": 122.71,
           "valor_residual_pct": 100.0,
@@ -5717,31 +5717,31 @@
           "dias_vto": 641,
           "fecha_emision": "2026-03-31",
           "fecha_vto": "2028-09-29",
-          "proximo_pago_fecha": "2027-07-26",
+          "proximo_pago_fecha": "2027-07-27",
           "proximo_pago_monto": "$ 0.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-26",
+              "fecha": "2027-07-27",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-02-25",
+              "fecha": "2028-02-26",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-09-26",
+              "fecha": "2028-09-27",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
             }
           ],
           "subtitulo": "Bono CER - vto. 09/2028",
-          "var_1d": 0.0,
-          "var_1m": 3.91,
+          "var_1d": 0.2,
+          "var_1m": 3.17,
           "var_12m": 20.6,
           "var_ytd": 20.6
         },
@@ -5758,9 +5758,9 @@
           "moneda_pago": "ARS (CER)",
           "moneda": "ARS",
           "precio": 1456.0,
-          "open": 1456.0,
-          "high": 1456.0,
-          "low": 1456.0,
+          "open": 1462.0,
+          "high": 1466.5,
+          "low": 1433.5,
           "paridad_pct": 92.2,
           "valor_tecnico": 1579.11,
           "valor_residual_pct": 100.0,
@@ -5774,33 +5774,33 @@
           "dias_vto": 682,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2028-11-09",
-          "proximo_pago_fecha": "2027-08-09",
+          "proximo_pago_fecha": "2027-08-10",
           "proximo_pago_monto": "$ 8.86 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-09",
+              "fecha": "2027-08-10",
               "renta": 8.855,
               "amort": 0.0,
               "total": 8.855
             },
             {
-              "fecha": "2028-03-23",
+              "fecha": "2028-03-24",
               "renta": 8.855,
               "amort": 0.0,
               "total": 8.855
             },
             {
-              "fecha": "2028-11-06",
+              "fecha": "2028-11-07",
               "renta": 8.855,
               "amort": 100.0,
               "total": 108.855
             }
           ],
           "subtitulo": "Bono CER - vto. 11/2028",
-          "var_1d": 0.0,
-          "var_1m": 3.26,
-          "var_12m": -9.85,
-          "var_ytd": -11.44
+          "var_1d": 0.28,
+          "var_1m": 3.37,
+          "var_12m": 42.23,
+          "var_ytd": 38.68
         },
         {
           "id": "BONO_TZXD8",
@@ -5815,8 +5815,8 @@
           "moneda_pago": "ARS (CER)",
           "moneda": "ARS",
           "precio": 94.89,
-          "open": 94.89,
-          "high": 94.89,
+          "open": 95.69,
+          "high": 95.69,
           "low": 94.89,
           "paridad_pct": 84.65,
           "valor_tecnico": 112.1,
@@ -5831,31 +5831,31 @@
           "dias_vto": 718,
           "fecha_emision": "2026-06-30",
           "fecha_vto": "2028-12-15",
-          "proximo_pago_fecha": "2027-08-21",
+          "proximo_pago_fecha": "2027-08-22",
           "proximo_pago_monto": "$ 0.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-21",
+              "fecha": "2027-08-22",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-04-16",
+              "fecha": "2028-04-17",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-12-12",
+              "fecha": "2028-12-13",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
             }
           ],
           "subtitulo": "Bono CER - vto. 12/2028",
-          "var_1d": 0.0,
-          "var_1m": 7.34,
+          "var_1d": 3.43,
+          "var_1m": 8.2,
           "var_12m": 15.82,
           "var_ytd": 15.82
         },
@@ -5872,9 +5872,9 @@
           "moneda_pago": "ARS (CER)",
           "moneda": "ARS",
           "precio": 97.6,
-          "open": 97.6,
-          "high": 97.6,
-          "low": 97.6,
+          "open": 97.7,
+          "high": 97.7,
+          "low": 95.75,
           "paridad_pct": 79.54,
           "valor_tecnico": 122.71,
           "valor_residual_pct": 100.0,
@@ -5888,37 +5888,37 @@
           "dias_vto": 821,
           "fecha_emision": "2026-03-31",
           "fecha_vto": "2029-03-28",
-          "proximo_pago_fecha": "2027-07-18",
+          "proximo_pago_fecha": "2027-07-19",
           "proximo_pago_monto": "$ 0.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-18",
+              "fecha": "2027-07-19",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-02-08",
+              "fecha": "2028-02-09",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-08-31",
+              "fecha": "2028-09-01",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2029-03-25",
+              "fecha": "2029-03-26",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
             }
           ],
           "subtitulo": "Bono CER - vto. 03/2029",
-          "var_1d": 0.0,
-          "var_1m": 4.83,
+          "var_1d": 0.62,
+          "var_1m": 5.67,
           "var_12m": 22.0,
           "var_ytd": 22.0
         },
@@ -5935,9 +5935,9 @@
           "moneda_pago": "ARS (CER)",
           "moneda": "ARS",
           "precio": 1470.0,
-          "open": 1470.0,
-          "high": 1470.0,
-          "low": 1470.0,
+          "open": 1465.0,
+          "high": 1471.5,
+          "low": 1457.0,
           "paridad_pct": 77.57,
           "valor_tecnico": 1894.99,
           "valor_residual_pct": 100.0,
@@ -5951,69 +5951,69 @@
           "dias_vto": 1799,
           "fecha_emision": "2022-05-31",
           "fecha_vto": "2031-11-30",
-          "proximo_pago_fecha": "2027-07-12",
+          "proximo_pago_fecha": "2027-07-13",
           "proximo_pago_monto": "$ 11.82 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-12",
+              "fecha": "2027-07-13",
               "renta": 11.82,
               "amort": 0.0,
               "total": 11.82
             },
             {
-              "fecha": "2028-01-28",
+              "fecha": "2028-01-29",
               "renta": 11.82,
               "amort": 0.0,
               "total": 11.82
             },
             {
-              "fecha": "2028-08-15",
+              "fecha": "2028-08-16",
               "renta": 11.82,
               "amort": 0.0,
               "total": 11.82
             },
             {
-              "fecha": "2029-03-03",
+              "fecha": "2029-03-04",
               "renta": 11.82,
               "amort": 0.0,
               "total": 11.82
             },
             {
-              "fecha": "2029-09-19",
+              "fecha": "2029-09-20",
               "renta": 11.82,
               "amort": 0.0,
               "total": 11.82
             },
             {
-              "fecha": "2030-04-07",
+              "fecha": "2030-04-08",
               "renta": 11.82,
               "amort": 0.0,
               "total": 11.82
             },
             {
-              "fecha": "2030-10-24",
+              "fecha": "2030-10-25",
               "renta": 11.82,
               "amort": 0.0,
               "total": 11.82
             },
             {
-              "fecha": "2031-05-12",
+              "fecha": "2031-05-13",
               "renta": 11.82,
               "amort": 0.0,
               "total": 11.82
             },
             {
-              "fecha": "2031-11-28",
+              "fecha": "2031-11-29",
               "renta": 11.82,
               "amort": 100.0,
               "total": 111.82
             }
           ],
           "subtitulo": "Bono CER - vto. 11/2031",
-          "var_1d": 0.0,
-          "var_1m": 1.98,
-          "var_12m": 28.72,
-          "var_ytd": 26.4
+          "var_1d": 0.34,
+          "var_1m": 3.15,
+          "var_12m": 29.23,
+          "var_ytd": 30.35
         },
         {
           "id": "BONO_DICP",
@@ -6028,9 +6028,9 @@
           "moneda_pago": "ARS (CER)",
           "moneda": "ARS",
           "precio": 49935.0,
-          "open": 49935.0,
-          "high": 49935.0,
-          "low": 49935.0,
+          "open": 49845.0,
+          "high": 50180.0,
+          "low": 49415.0,
           "paridad_pct": 83.56,
           "valor_tecnico": 59756.27,
           "valor_residual_pct": 100.0,
@@ -6044,75 +6044,75 @@
           "dias_vto": 2562,
           "fecha_emision": "2003-12-31",
           "fecha_vto": "2033-12-31",
-          "proximo_pago_fecha": "2027-09-07",
+          "proximo_pago_fecha": "2027-09-08",
           "proximo_pago_monto": "$ 848.93 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-09-07",
+              "fecha": "2027-09-08",
               "renta": 848.935,
               "amort": 0.0,
               "total": 848.935
             },
             {
-              "fecha": "2028-05-20",
+              "fecha": "2028-05-21",
               "renta": 848.935,
               "amort": 0.0,
               "total": 848.935
             },
             {
-              "fecha": "2029-01-31",
+              "fecha": "2029-02-01",
               "renta": 848.935,
               "amort": 0.0,
               "total": 848.935
             },
             {
-              "fecha": "2029-10-14",
+              "fecha": "2029-10-15",
               "renta": 848.935,
               "amort": 0.0,
               "total": 848.935
             },
             {
-              "fecha": "2030-06-28",
+              "fecha": "2030-06-29",
               "renta": 848.935,
               "amort": 0.0,
               "total": 848.935
             },
             {
-              "fecha": "2031-03-11",
+              "fecha": "2031-03-12",
               "renta": 848.935,
               "amort": 0.0,
               "total": 848.935
             },
             {
-              "fecha": "2031-11-22",
+              "fecha": "2031-11-23",
               "renta": 848.935,
               "amort": 0.0,
               "total": 848.935
             },
             {
-              "fecha": "2032-08-04",
+              "fecha": "2032-08-05",
               "renta": 848.935,
               "amort": 0.0,
               "total": 848.935
             },
             {
-              "fecha": "2033-04-17",
+              "fecha": "2033-04-18",
               "renta": 848.935,
               "amort": 0.0,
               "total": 848.935
             },
             {
-              "fecha": "2033-12-30",
+              "fecha": "2033-12-31",
               "renta": 848.935,
               "amort": 100.0,
               "total": 948.935
             }
           ],
           "subtitulo": "Bono CER - vto. 12/2033",
-          "var_1d": 0.0,
-          "var_1m": 4.16,
-          "var_12m": 17.45,
-          "var_ytd": 15.9
+          "var_1d": 0.17,
+          "var_1m": 3.61,
+          "var_12m": 32.26,
+          "var_ytd": 28.25
         },
         {
           "id": "BONO_PARP",
@@ -6127,9 +6127,9 @@
           "moneda_pago": "ARS (CER)",
           "moneda": "ARS",
           "precio": 32475.0,
-          "open": 32475.0,
-          "high": 32475.0,
-          "low": 32475.0,
+          "open": 32720.0,
+          "high": 32900.0,
+          "low": 32350.0,
           "paridad_pct": 53.03,
           "valor_tecnico": 61240.42,
           "valor_residual_pct": 100.0,
@@ -6143,75 +6143,75 @@
           "dias_vto": 4386,
           "fecha_emision": "2003-12-31",
           "fecha_vto": "2038-12-31",
-          "proximo_pago_fecha": "2028-03-07",
+          "proximo_pago_fecha": "2028-03-08",
           "proximo_pago_monto": "$ 269.82 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-03-07",
+              "fecha": "2028-03-08",
               "renta": 269.82,
               "amort": 0.0,
               "total": 269.82
             },
             {
-              "fecha": "2029-05-20",
+              "fecha": "2029-05-21",
               "renta": 269.82,
               "amort": 0.0,
               "total": 269.82
             },
             {
-              "fecha": "2030-08-01",
+              "fecha": "2030-08-02",
               "renta": 269.82,
               "amort": 0.0,
               "total": 269.82
             },
             {
-              "fecha": "2031-10-14",
+              "fecha": "2031-10-15",
               "renta": 269.82,
               "amort": 0.0,
               "total": 269.82
             },
             {
-              "fecha": "2032-12-26",
+              "fecha": "2032-12-27",
               "renta": 269.82,
               "amort": 0.0,
               "total": 269.82
             },
             {
-              "fecha": "2034-03-09",
+              "fecha": "2034-03-10",
               "renta": 269.82,
               "amort": 0.0,
               "total": 269.82
             },
             {
-              "fecha": "2035-05-22",
+              "fecha": "2035-05-23",
               "renta": 269.82,
               "amort": 0.0,
               "total": 269.82
             },
             {
-              "fecha": "2036-08-02",
+              "fecha": "2036-08-03",
               "renta": 269.82,
               "amort": 0.0,
               "total": 269.82
             },
             {
-              "fecha": "2037-10-15",
+              "fecha": "2037-10-16",
               "renta": 269.82,
               "amort": 0.0,
               "total": 269.82
             },
             {
-              "fecha": "2038-12-28",
+              "fecha": "2038-12-29",
               "renta": 269.82,
               "amort": 100.0,
               "total": 369.82
             }
           ],
           "subtitulo": "Bono CER - vto. 12/2038",
-          "var_1d": 0.0,
-          "var_1m": 4.02,
-          "var_12m": 10.61,
-          "var_ytd": 9.34
+          "var_1d": -0.08,
+          "var_1m": 3.42,
+          "var_12m": 18.91,
+          "var_ytd": 12.5
         },
         {
           "id": "BONO_CUAP",
@@ -6226,8 +6226,8 @@
           "moneda_pago": "ARS (CER)",
           "moneda": "ARS",
           "precio": 40525.0,
-          "open": 40525.0,
-          "high": 40525.0,
+          "open": 40545.0,
+          "high": 40545.0,
           "low": 40525.0,
           "paridad_pct": 47.09,
           "valor_tecnico": 86061.36,
@@ -6242,75 +6242,75 @@
           "dias_vto": 6945,
           "fecha_emision": "2003-12-31",
           "fecha_vto": "2045-12-31",
-          "proximo_pago_fecha": "2028-11-18",
+          "proximo_pago_fecha": "2028-11-19",
           "proximo_pago_monto": "$ 702.70 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-11-18",
+              "fecha": "2028-11-19",
               "renta": 702.695,
               "amort": 0.0,
               "total": 702.695
             },
             {
-              "fecha": "2030-10-14",
+              "fecha": "2030-10-15",
               "renta": 702.695,
               "amort": 0.0,
               "total": 702.695
             },
             {
-              "fecha": "2032-09-07",
+              "fecha": "2032-09-08",
               "renta": 702.695,
               "amort": 0.0,
               "total": 702.695
             },
             {
-              "fecha": "2034-08-03",
+              "fecha": "2034-08-04",
               "renta": 702.695,
               "amort": 0.0,
               "total": 702.695
             },
             {
-              "fecha": "2036-06-27",
+              "fecha": "2036-06-28",
               "renta": 702.695,
               "amort": 0.0,
               "total": 702.695
             },
             {
-              "fecha": "2038-05-23",
+              "fecha": "2038-05-24",
               "renta": 702.695,
               "amort": 0.0,
               "total": 702.695
             },
             {
-              "fecha": "2040-04-16",
+              "fecha": "2040-04-17",
               "renta": 702.695,
               "amort": 0.0,
               "total": 702.695
             },
             {
-              "fecha": "2042-03-12",
+              "fecha": "2042-03-13",
               "renta": 702.695,
               "amort": 0.0,
               "total": 702.695
             },
             {
-              "fecha": "2044-02-04",
+              "fecha": "2044-02-05",
               "renta": 702.695,
               "amort": 0.0,
               "total": 702.695
             },
             {
-              "fecha": "2045-12-30",
+              "fecha": "2045-12-31",
               "renta": 702.695,
               "amort": 100.0,
               "total": 802.695
             }
           ],
           "subtitulo": "Bono CER - vto. 12/2045",
-          "var_1d": 0.0,
-          "var_1m": 6.28,
-          "var_12m": 14.2,
-          "var_ytd": 8.7
+          "var_1d": 1.99,
+          "var_1m": 3.25,
+          "var_12m": 18.31,
+          "var_ytd": 11.75
         },
         {
           "id": "BONO_S30N6",
@@ -6341,29 +6341,29 @@
           "dias_vto": 720,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-06-23",
+          "proximo_pago_fecha": "2027-06-24",
           "proximo_pago_monto": "$ 31.37 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-23",
+              "fecha": "2027-06-24",
               "renta": 31.37,
               "amort": 0.0,
               "total": 31.37
             },
             {
-              "fecha": "2027-12-20",
+              "fecha": "2027-12-21",
               "renta": 31.37,
               "amort": 0.0,
               "total": 31.37
             },
             {
-              "fecha": "2028-06-17",
+              "fecha": "2028-06-18",
               "renta": 31.37,
               "amort": 0.0,
               "total": 31.37
             },
             {
-              "fecha": "2028-12-14",
+              "fecha": "2028-12-15",
               "renta": 31.37,
               "amort": 100.0,
               "total": 131.37
@@ -6372,7 +6372,7 @@
           "subtitulo": "LECAPs & Tasa Fija • Ley Argentina",
           "var_1d": 0.0,
           "var_1m": 0.14,
-          "var_12m": 29.32,
+          "var_12m": 28.52,
           "var_ytd": 29.68
         },
         {
@@ -6388,9 +6388,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 159.18,
-          "open": 159.18,
-          "high": 159.18,
-          "low": 159.18,
+          "open": 159.17,
+          "high": 160.09,
+          "low": 158.05,
           "paridad_pct": 99.72,
           "valor_tecnico": 159.63,
           "valor_residual_pct": 100.0,
@@ -6404,11 +6404,11 @@
           "dias_vto": 18,
           "fecha_emision": "2025-01-31",
           "fecha_vto": "2027-01-15",
-          "proximo_pago_fecha": "2027-01-12",
+          "proximo_pago_fecha": "2027-01-13",
           "proximo_pago_monto": "$ 161.10 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-01-12",
+              "fecha": "2027-01-13",
               "renta": 61.1,
               "amort": 100.0,
               "total": 161.1
@@ -6416,8 +6416,8 @@
           ],
           "subtitulo": "Bono Tasa Fija ARS - 27.57% - vto. 01/2027",
           "var_1d": 0.0,
-          "var_1m": 2.28,
-          "var_12m": 30.48,
+          "var_1m": 2.38,
+          "var_12m": 30.69,
           "var_ytd": 33.48
         },
         {
@@ -6433,8 +6433,8 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 144.02,
-          "open": 144.02,
-          "high": 144.02,
+          "open": 144.6,
+          "high": 144.7,
           "low": 144.02,
           "paridad_pct": 99.75,
           "valor_tecnico": 144.39,
@@ -6449,20 +6449,20 @@
           "dias_vto": 123,
           "fecha_emision": "2025-10-31",
           "fecha_vto": "2027-04-30",
-          "proximo_pago_fecha": "2027-04-27",
+          "proximo_pago_fecha": "2027-04-28",
           "proximo_pago_monto": "$ 157.34 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-04-27",
+              "fecha": "2027-04-28",
               "renta": 57.34,
               "amort": 100.0,
               "total": 157.34
             }
           ],
           "subtitulo": "Bono Tasa Fija ARS - 35.28% - vto. 04/2027",
-          "var_1d": 0.0,
-          "var_1m": 3.39,
-          "var_12m": 34.47,
+          "var_1d": -0.07,
+          "var_1m": 3.51,
+          "var_12m": 34.16,
           "var_ytd": 35.23
         },
         {
@@ -6478,9 +6478,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 135.85,
-          "open": 135.85,
-          "high": 135.85,
-          "low": 135.85,
+          "open": 136.4,
+          "high": 136.4,
+          "low": 135.5,
           "paridad_pct": 99.48,
           "valor_tecnico": 136.56,
           "valor_residual_pct": 100.0,
@@ -6494,11 +6494,11 @@
           "dias_vto": 154,
           "fecha_emision": "2025-12-15",
           "fecha_vto": "2027-05-31",
-          "proximo_pago_fecha": "2027-05-28",
+          "proximo_pago_fecha": "2027-05-29",
           "proximo_pago_monto": "$ 151.56 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-05-28",
+              "fecha": "2027-05-29",
               "renta": 51.56,
               "amort": 100.0,
               "total": 151.56
@@ -6506,7 +6506,7 @@
           ],
           "subtitulo": "Bono Tasa Fija ARS - 32.92% - vto. 05/2027",
           "var_1d": 0.0,
-          "var_1m": 3.94,
+          "var_1m": 4.06,
           "var_12m": 35.71,
           "var_ytd": 34.57
         },
@@ -6523,9 +6523,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 137.3,
-          "open": 137.3,
-          "high": 137.3,
-          "low": 137.3,
+          "open": 136.4,
+          "high": 137.45,
+          "low": 136.4,
           "paridad_pct": 100.53,
           "valor_tecnico": 136.57,
           "valor_residual_pct": 100.0,
@@ -6539,19 +6539,19 @@
           "dias_vto": 184,
           "fecha_emision": "2026-01-16",
           "fecha_vto": "2027-06-30",
-          "proximo_pago_fecha": "2027-06-27",
+          "proximo_pago_fecha": "2027-06-28",
           "proximo_pago_monto": "$ 156.04 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-27",
+              "fecha": "2027-06-28",
               "renta": 56.04,
               "amort": 100.0,
               "total": 156.04
             }
           ],
           "subtitulo": "Bono Tasa Fija ARS - 35.75% - vto. 06/2027",
-          "var_1d": 0.0,
-          "var_1m": 4.78,
+          "var_1d": 0.62,
+          "var_1m": 4.53,
           "var_12m": 36.28,
           "var_ytd": 36.28
         },
@@ -6568,9 +6568,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 102.55,
-          "open": 102.55,
-          "high": 102.55,
-          "low": 102.55,
+          "open": 102.8,
+          "high": 102.8,
+          "low": 102.45,
           "paridad_pct": 100.25,
           "valor_tecnico": 102.29,
           "valor_residual_pct": 100.0,
@@ -6584,51 +6584,51 @@
           "dias_vto": 1249,
           "fecha_emision": "2025-06-04",
           "fecha_vto": "2030-05-30",
-          "proximo_pago_fecha": "2027-07-21",
+          "proximo_pago_fecha": "2027-07-22",
           "proximo_pago_monto": "$ 14.75 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-21",
+              "fecha": "2027-07-22",
               "renta": 14.75,
               "amort": 0.0,
               "total": 14.75
             },
             {
-              "fecha": "2028-02-14",
+              "fecha": "2028-02-15",
               "renta": 14.75,
               "amort": 0.0,
               "total": 14.75
             },
             {
-              "fecha": "2028-09-09",
+              "fecha": "2028-09-10",
               "renta": 14.75,
               "amort": 0.0,
               "total": 14.75
             },
             {
-              "fecha": "2029-04-05",
+              "fecha": "2029-04-06",
               "renta": 14.75,
               "amort": 0.0,
               "total": 14.75
             },
             {
-              "fecha": "2029-10-30",
+              "fecha": "2029-10-31",
               "renta": 14.75,
               "amort": 0.0,
               "total": 14.75
             },
             {
-              "fecha": "2030-05-27",
+              "fecha": "2030-05-28",
               "renta": 14.75,
               "amort": 100.0,
               "total": 114.75
             }
           ],
           "subtitulo": "Bono Tasa Fija ARS - 29.50% - vto. 05/2030",
-          "var_1d": 0.0,
-          "var_1m": -9.65,
-          "var_12m": -6.56,
-          "var_ytd": -6.56
+          "var_1d": 0.15,
+          "var_1m": 4.31,
+          "var_12m": 21.39,
+          "var_ytd": 22.1
         },
         {
           "id": "BONO_TTD26_TAM",
@@ -6659,29 +6659,29 @@
           "dias_vto": 720,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-06-23",
+          "proximo_pago_fecha": "2027-06-24",
           "proximo_pago_monto": "$ 7.59 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-23",
+              "fecha": "2027-06-24",
               "renta": 7.59,
               "amort": 0.0,
               "total": 7.59
             },
             {
-              "fecha": "2027-12-20",
+              "fecha": "2027-12-21",
               "renta": 7.59,
               "amort": 0.0,
               "total": 7.59
             },
             {
-              "fecha": "2028-06-17",
+              "fecha": "2028-06-18",
               "renta": 7.59,
               "amort": 0.0,
               "total": 7.59
             },
             {
-              "fecha": "2028-12-14",
+              "fecha": "2028-12-15",
               "renta": 7.59,
               "amort": 100.0,
               "total": 107.59
@@ -6689,8 +6689,8 @@
           ],
           "subtitulo": "Bonos TAMAR / Badlar • Ley Argentina",
           "var_1d": 0.0,
-          "var_1m": 1.35,
-          "var_12m": 36.46,
+          "var_1m": 1.33,
+          "var_12m": 35.23,
           "var_ytd": 34.33
         },
         {
@@ -6706,9 +6706,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 131.6,
-          "open": 131.6,
-          "high": 131.6,
-          "low": 131.6,
+          "open": 132.5,
+          "high": 132.5,
+          "low": 130.6,
           "paridad_pct": 99.8,
           "valor_tecnico": 131.86,
           "valor_residual_pct": 100.0,
@@ -6722,19 +6722,19 @@
           "dias_vto": 60,
           "fecha_emision": "2026-02-13",
           "fecha_vto": "2027-02-26",
-          "proximo_pago_fecha": "2027-02-23",
+          "proximo_pago_fecha": "2027-02-24",
           "proximo_pago_monto": "$ 109.43 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-02-23",
+              "fecha": "2027-02-24",
               "renta": 9.432,
               "amort": 100.0,
               "total": 109.433
             }
           ],
           "subtitulo": "Bono TAMAR - vto. 02/2027",
-          "var_1d": 0.0,
-          "var_1m": 2.3,
+          "var_1d": -0.33,
+          "var_1m": 2.45,
           "var_12m": 27.77,
           "var_ytd": 27.77
         },
@@ -6751,9 +6751,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 116.9,
-          "open": 116.9,
-          "high": 116.9,
-          "low": 116.9,
+          "open": 116.95,
+          "high": 116.95,
+          "low": 116.85,
           "paridad_pct": 99.81,
           "valor_tecnico": 117.12,
           "valor_residual_pct": 100.0,
@@ -6767,21 +6767,21 @@
           "dias_vto": 214,
           "fecha_emision": "2026-06-30",
           "fecha_vto": "2027-07-30",
-          "proximo_pago_fecha": "2027-07-27",
+          "proximo_pago_fecha": "2027-07-28",
           "proximo_pago_monto": "$ 109.38 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-27",
+              "fecha": "2027-07-28",
               "renta": 9.38,
               "amort": 100.0,
               "total": 109.38
             }
           ],
           "subtitulo": "Bono TAMAR - vto. 07/2027",
-          "var_1d": 0.0,
-          "var_1m": 3.45,
-          "var_12m": 15.23,
-          "var_ytd": 15.23
+          "var_1d": 0.34,
+          "var_1m": 3.63,
+          "var_12m": 14.95,
+          "var_ytd": 14.95
         },
         {
           "id": "BONO_TMG27",
@@ -6796,9 +6796,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 126.15,
-          "open": 126.15,
-          "high": 126.15,
-          "low": 126.15,
+          "open": 127.0,
+          "high": 127.0,
+          "low": 125.95,
           "paridad_pct": 98.75,
           "valor_tecnico": 127.74,
           "valor_residual_pct": 100.0,
@@ -6812,19 +6812,19 @@
           "dias_vto": 246,
           "fecha_emision": "2026-03-31",
           "fecha_vto": "2027-08-31",
-          "proximo_pago_fecha": "2027-08-28",
+          "proximo_pago_fecha": "2027-08-29",
           "proximo_pago_monto": "$ 113.20 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-28",
+              "fecha": "2027-08-29",
               "renta": 13.2,
               "amort": 100.0,
               "total": 113.2
             }
           ],
           "subtitulo": "Bono TAMAR - vto. 08/2027",
-          "var_1d": 0.0,
-          "var_1m": 3.49,
+          "var_1d": 0.12,
+          "var_1m": 3.4,
           "var_12m": 26.15,
           "var_ytd": 26.15
         },
@@ -6841,8 +6841,8 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 118.1,
-          "open": 118.1,
-          "high": 118.1,
+          "open": 118.5,
+          "high": 118.5,
           "low": 118.1,
           "paridad_pct": 91.6,
           "valor_tecnico": 128.93,
@@ -6857,25 +6857,25 @@
           "dias_vto": 424,
           "fecha_emision": "2026-04-15",
           "fecha_vto": "2028-02-25",
-          "proximo_pago_fecha": "2027-07-25",
+          "proximo_pago_fecha": "2027-07-26",
           "proximo_pago_monto": "$ 19.15 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-25",
+              "fecha": "2027-07-26",
               "renta": 19.15,
               "amort": 0.0,
               "total": 19.15
             },
             {
-              "fecha": "2028-02-22",
+              "fecha": "2028-02-23",
               "renta": 19.15,
               "amort": 100.0,
               "total": 119.15
             }
           ],
           "subtitulo": "Bono TAMAR - vto. 02/2028",
-          "var_1d": 0.0,
-          "var_1m": 3.6,
+          "var_1d": -0.76,
+          "var_1m": 3.32,
           "var_12m": 13.01,
           "var_ytd": 13.01
         },
@@ -6892,8 +6892,8 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 101.5,
-          "open": 101.5,
-          "high": 101.5,
+          "open": 101.65,
+          "high": 101.95,
           "low": 101.5,
           "paridad_pct": 98.88,
           "valor_tecnico": 102.65,
@@ -6908,27 +6908,27 @@
           "dias_vto": 421,
           "fecha_emision": "2018-02-22",
           "fecha_vto": "2028-02-22",
-          "proximo_pago_fecha": "2027-07-23",
+          "proximo_pago_fecha": "2027-07-24",
           "proximo_pago_monto": "$ 1.69 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-23",
+              "fecha": "2027-07-24",
               "renta": 1.692,
               "amort": 0.0,
               "total": 1.692
             },
             {
-              "fecha": "2028-02-19",
+              "fecha": "2028-02-20",
               "renta": 1.692,
               "amort": 100.0,
               "total": 101.692
             }
           ],
           "subtitulo": "Bono BADLAR - vto. 02/2028",
-          "var_1d": 0.0,
-          "var_1m": 2.89,
-          "var_12m": -7.73,
-          "var_ytd": -10.18
+          "var_1d": -0.44,
+          "var_1m": 3.57,
+          "var_12m": 20.35,
+          "var_ytd": 18.8
         },
         {
           "id": "BONO_TMG28",
@@ -6943,9 +6943,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 112.6,
-          "open": 112.6,
-          "high": 112.6,
-          "low": 112.6,
+          "open": 113.65,
+          "high": 113.7,
+          "low": 111.5,
           "paridad_pct": 86.49,
           "valor_tecnico": 130.19,
           "valor_residual_pct": 100.0,
@@ -6959,33 +6959,33 @@
           "dias_vto": 612,
           "fecha_emision": "2026-04-30",
           "fecha_vto": "2028-08-31",
-          "proximo_pago_fecha": "2027-07-17",
+          "proximo_pago_fecha": "2027-07-18",
           "proximo_pago_monto": "$ 26.64 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-17",
+              "fecha": "2027-07-18",
               "renta": 26.637,
               "amort": 0.0,
               "total": 26.637
             },
             {
-              "fecha": "2028-02-06",
+              "fecha": "2028-02-07",
               "renta": 26.637,
               "amort": 0.0,
               "total": 26.637
             },
             {
-              "fecha": "2028-08-28",
+              "fecha": "2028-08-29",
               "renta": 26.637,
               "amort": 100.0,
               "total": 126.638
             }
           ],
           "subtitulo": "Bono TAMAR - vto. 08/2028",
-          "var_1d": 0.0,
-          "var_1m": 4.74,
-          "var_12m": 12.04,
-          "var_ytd": 12.04
+          "var_1d": 0.27,
+          "var_1m": 4.11,
+          "var_12m": 11.93,
+          "var_ytd": 11.93
         },
         {
           "id": "BONO_TXMJ8",
@@ -7000,9 +7000,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 107.5,
-          "open": 107.5,
+          "open": 107.45,
           "high": 107.5,
-          "low": 107.5,
+          "low": 106.3,
           "paridad_pct": 87.47,
           "valor_tecnico": 122.89,
           "valor_residual_pct": 100.0,
@@ -7016,33 +7016,33 @@
           "dias_vto": 550,
           "fecha_emision": "2026-05-15",
           "fecha_vto": "2028-06-30",
-          "proximo_pago_fecha": "2027-06-26",
+          "proximo_pago_fecha": "2027-06-27",
           "proximo_pago_monto": "$ 39.27 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-26",
+              "fecha": "2027-06-27",
               "renta": 39.27,
               "amort": 0.0,
               "total": 39.27
             },
             {
-              "fecha": "2027-12-26",
+              "fecha": "2027-12-27",
               "renta": 39.27,
               "amort": 0.0,
               "total": 39.27
             },
             {
-              "fecha": "2028-06-27",
+              "fecha": "2028-06-28",
               "renta": 39.27,
               "amort": 100.0,
               "total": 139.27
             }
           ],
           "subtitulo": "Bono ARS - vto. 06/2028",
-          "var_1d": 0.0,
-          "var_1m": 4.93,
-          "var_12m": 16.35,
-          "var_ytd": 16.35
+          "var_1d": 0.51,
+          "var_1m": 4.47,
+          "var_12m": 16.4,
+          "var_ytd": 16.4
         },
         {
           "id": "BONO_TXMD8",
@@ -7057,9 +7057,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 99.1,
-          "open": 99.1,
-          "high": 99.1,
-          "low": 99.1,
+          "open": 99.37,
+          "high": 99.38,
+          "low": 98.01,
           "paridad_pct": 81.58,
           "valor_tecnico": 121.48,
           "valor_residual_pct": 100.0,
@@ -7073,33 +7073,33 @@
           "dias_vto": 718,
           "fecha_emision": "2026-06-12",
           "fecha_vto": "2028-12-15",
-          "proximo_pago_fecha": "2027-08-21",
+          "proximo_pago_fecha": "2027-08-22",
           "proximo_pago_monto": "$ 49.48 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-21",
+              "fecha": "2027-08-22",
               "renta": 49.48,
               "amort": 0.0,
               "total": 49.48
             },
             {
-              "fecha": "2028-04-16",
+              "fecha": "2028-04-17",
               "renta": 49.48,
               "amort": 0.0,
               "total": 49.48
             },
             {
-              "fecha": "2028-12-12",
+              "fecha": "2028-12-13",
               "renta": 49.48,
               "amort": 100.0,
               "total": 149.48
             }
           ],
           "subtitulo": "Bono ARS - vto. 12/2028",
-          "var_1d": 0.0,
-          "var_1m": 4.81,
-          "var_12m": 10.42,
-          "var_ytd": 10.42
+          "var_1d": 0.1,
+          "var_1m": 4.37,
+          "var_12m": 10.48,
+          "var_ytd": 10.48
         },
         {
           "id": "BONO_TXMJ9",
@@ -7114,9 +7114,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 98.55,
-          "open": 98.55,
-          "high": 98.55,
-          "low": 98.55,
+          "open": 98.52,
+          "high": 98.6,
+          "low": 97.13,
           "paridad_pct": 79.2,
           "valor_tecnico": 124.44,
           "valor_residual_pct": 100.0,
@@ -7130,45 +7130,45 @@
           "dias_vto": 914,
           "fecha_emision": "2026-04-30",
           "fecha_vto": "2029-06-29",
-          "proximo_pago_fecha": "2027-06-25",
+          "proximo_pago_fecha": "2027-06-26",
           "proximo_pago_monto": "$ 58.48 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-25",
+              "fecha": "2027-06-26",
               "renta": 58.475,
               "amort": 0.0,
               "total": 58.475
             },
             {
-              "fecha": "2027-12-25",
+              "fecha": "2027-12-26",
               "renta": 58.475,
               "amort": 0.0,
               "total": 58.475
             },
             {
-              "fecha": "2028-06-25",
+              "fecha": "2028-06-26",
               "renta": 58.475,
               "amort": 0.0,
               "total": 58.475
             },
             {
-              "fecha": "2028-12-25",
+              "fecha": "2028-12-26",
               "renta": 58.475,
               "amort": 0.0,
               "total": 58.475
             },
             {
-              "fecha": "2029-06-26",
+              "fecha": "2029-06-27",
               "renta": 58.475,
               "amort": 100.0,
               "total": 158.475
             }
           ],
           "subtitulo": "Bono Dual - vto. 06/2029",
-          "var_1d": 0.0,
-          "var_1m": 6.25,
-          "var_12m": 17.81,
-          "var_ytd": 17.81
+          "var_1d": 0.46,
+          "var_1m": 6.63,
+          "var_12m": 17.88,
+          "var_ytd": 17.88
         },
         {
           "id": "BONO_TXMD9",
@@ -7183,9 +7183,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 93.5,
-          "open": 93.5,
+          "open": 93.25,
           "high": 93.5,
-          "low": 93.5,
+          "low": 92.56,
           "paridad_pct": 74.66,
           "valor_tecnico": 125.24,
           "valor_residual_pct": 100.0,
@@ -7199,49 +7199,49 @@
           "dias_vto": 1082,
           "fecha_emision": "2026-06-12",
           "fecha_vto": "2029-12-14",
-          "proximo_pago_fecha": "2027-06-23",
+          "proximo_pago_fecha": "2027-06-24",
           "proximo_pago_monto": "$ 81.25 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-23",
+              "fecha": "2027-06-24",
               "renta": 81.245,
               "amort": 0.0,
               "total": 81.245
             },
             {
-              "fecha": "2027-12-20",
+              "fecha": "2027-12-21",
               "renta": 81.245,
               "amort": 0.0,
               "total": 81.245
             },
             {
-              "fecha": "2028-06-18",
+              "fecha": "2028-06-19",
               "renta": 81.245,
               "amort": 0.0,
               "total": 81.245
             },
             {
-              "fecha": "2028-12-15",
+              "fecha": "2028-12-16",
               "renta": 81.245,
               "amort": 0.0,
               "total": 81.245
             },
             {
-              "fecha": "2029-06-13",
+              "fecha": "2029-06-14",
               "renta": 81.245,
               "amort": 0.0,
               "total": 81.245
             },
             {
-              "fecha": "2029-12-11",
+              "fecha": "2029-12-12",
               "renta": 81.245,
               "amort": 100.0,
               "total": 181.245
             }
           ],
           "subtitulo": "Bono ARS - vto. 12/2029",
-          "var_1d": 0.0,
-          "var_1m": 8.72,
+          "var_1d": 0.7,
+          "var_1m": 8.41,
           "var_12m": 12.31,
           "var_ytd": 12.31
         },
@@ -7258,9 +7258,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 90.28,
-          "open": 90.28,
-          "high": 90.28,
-          "low": 90.28,
+          "open": 91.35,
+          "high": 91.35,
+          "low": 90.2,
           "paridad_pct": 70.76,
           "valor_tecnico": 127.58,
           "valor_residual_pct": 100.0,
@@ -7274,55 +7274,55 @@
           "dias_vto": 1278,
           "fecha_emision": "2026-06-12",
           "fecha_vto": "2030-06-28",
-          "proximo_pago_fecha": "2027-06-25",
+          "proximo_pago_fecha": "2027-06-26",
           "proximo_pago_monto": "$ 102.44 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-25",
+              "fecha": "2027-06-26",
               "renta": 102.445,
               "amort": 0.0,
               "total": 102.445
             },
             {
-              "fecha": "2027-12-25",
+              "fecha": "2027-12-26",
               "renta": 102.445,
               "amort": 0.0,
               "total": 102.445
             },
             {
-              "fecha": "2028-06-24",
+              "fecha": "2028-06-25",
               "renta": 102.445,
               "amort": 0.0,
               "total": 102.445
             },
             {
-              "fecha": "2028-12-24",
+              "fecha": "2028-12-25",
               "renta": 102.445,
               "amort": 0.0,
               "total": 102.445
             },
             {
-              "fecha": "2029-06-24",
+              "fecha": "2029-06-25",
               "renta": 102.445,
               "amort": 0.0,
               "total": 102.445
             },
             {
-              "fecha": "2029-12-24",
+              "fecha": "2029-12-25",
               "renta": 102.445,
               "amort": 0.0,
               "total": 102.445
             },
             {
-              "fecha": "2030-06-25",
+              "fecha": "2030-06-26",
               "renta": 102.445,
               "amort": 100.0,
               "total": 202.445
             }
           ],
           "subtitulo": "Bono ARS - vto. 06/2030",
-          "var_1d": 0.0,
-          "var_1m": 9.17,
+          "var_1d": -0.24,
+          "var_1m": 8.25,
           "var_12m": 13.42,
           "var_ytd": 13.42
         },
@@ -7339,9 +7339,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 161000.0,
-          "open": 161000.0,
+          "open": 159300.0,
           "high": 161000.0,
-          "low": 161000.0,
+          "low": 159200.0,
           "paridad_pct": 98.9,
           "valor_tecnico": 100.0,
           "valor_residual_pct": 100.0,
@@ -7355,19 +7355,19 @@
           "dias_vto": 93,
           "fecha_emision": "2026-05-29",
           "fecha_vto": "2027-03-31",
-          "proximo_pago_fecha": "2027-03-28",
+          "proximo_pago_fecha": "2027-03-29",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-03-28",
+              "fecha": "2027-03-29",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
             }
           ],
           "subtitulo": "Bono DL (sin cupón) - vto. 03/2027",
-          "var_1d": 0.0,
-          "var_1m": 1.64,
+          "var_1d": 0.34,
+          "var_1m": 2.16,
           "var_12m": 18.56,
           "var_ytd": 18.56
         },
@@ -7384,9 +7384,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 160900.0,
-          "open": 160900.0,
-          "high": 160900.0,
-          "low": 160900.0,
+          "open": 0.0,
+          "high": 0.0,
+          "low": 0.0,
           "paridad_pct": 98.84,
           "valor_tecnico": 100.0,
           "valor_residual_pct": 100.0,
@@ -7400,19 +7400,19 @@
           "dias_vto": 133,
           "fecha_emision": "2026-07-17",
           "fecha_vto": "2027-05-10",
-          "proximo_pago_fecha": "2027-05-07",
+          "proximo_pago_fecha": "2027-05-08",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-05-07",
+              "fecha": "2027-05-08",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
             }
           ],
           "subtitulo": "Bono DL (sin cupón) - vto. 05/2027",
-          "var_1d": -0.06,
-          "var_1m": 9.75,
+          "var_1d": 0.0,
+          "var_1m": 0.56,
           "var_12m": 9.75,
           "var_ytd": 9.75
         },
@@ -7429,9 +7429,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 160490.0,
-          "open": 160490.0,
-          "high": 160490.0,
-          "low": 160490.0,
+          "open": 161100.0,
+          "high": 161100.0,
+          "low": 159500.0,
           "paridad_pct": 98.59,
           "valor_tecnico": 100.0,
           "valor_residual_pct": 100.0,
@@ -7445,19 +7445,19 @@
           "dias_vto": 184,
           "fecha_emision": "2026-02-27",
           "fecha_vto": "2027-06-30",
-          "proximo_pago_fecha": "2027-06-27",
+          "proximo_pago_fecha": "2027-06-28",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-27",
+              "fecha": "2027-06-28",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
             }
           ],
           "subtitulo": "Bono DL (sin cupón) - vto. 06/2027",
-          "var_1d": 0.0,
-          "var_1m": 2.03,
+          "var_1d": 0.29,
+          "var_1m": 1.26,
           "var_12m": 18.88,
           "var_ytd": 18.88
         },
@@ -7474,9 +7474,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 135400.0,
-          "open": 135400.0,
-          "high": 135400.0,
-          "low": 135400.0,
+          "open": 135990.0,
+          "high": 135990.0,
+          "low": 134000.0,
           "paridad_pct": 83.17,
           "valor_tecnico": 100.0,
           "valor_residual_pct": 100.0,
@@ -7490,31 +7490,31 @@
           "dias_vto": 550,
           "fecha_emision": "2026-02-27",
           "fecha_vto": "2028-06-30",
-          "proximo_pago_fecha": "2027-06-26",
+          "proximo_pago_fecha": "2027-06-27",
           "proximo_pago_monto": "$ 0.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-26",
+              "fecha": "2027-06-27",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2027-12-26",
+              "fecha": "2027-12-27",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-06-27",
+              "fecha": "2028-06-28",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
             }
           ],
           "subtitulo": "Bono DL (sin cupón) - vto. 06/2028",
-          "var_1d": 0.0,
-          "var_1m": 3.44,
+          "var_1d": 0.89,
+          "var_1m": 3.28,
           "var_12m": 12.83,
           "var_ytd": 12.83
         },
@@ -7547,31 +7547,31 @@
           "dias_vto": 718,
           "fecha_emision": "2026-06-12",
           "fecha_vto": "2028-12-15",
-          "proximo_pago_fecha": "2027-08-21",
+          "proximo_pago_fecha": "2027-08-22",
           "proximo_pago_monto": "$ 0.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-21",
+              "fecha": "2027-08-22",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-04-16",
+              "fecha": "2028-04-17",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-12-12",
+              "fecha": "2028-12-13",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
             }
           ],
           "subtitulo": "Bono DL (sin cupón) - vto. 12/2028",
-          "var_1d": 0.0,
-          "var_1m": 4.15,
+          "var_1d": 0.16,
+          "var_1m": 3.51,
           "var_12m": 4.94,
           "var_ytd": 4.94
         },
@@ -7588,9 +7588,9 @@
           "moneda_pago": "USD (Hard / Cable)",
           "moneda": "USD",
           "precio": 105.0,
-          "open": 105.0,
+          "open": 104.95,
           "high": 105.0,
-          "low": 105.0,
+          "low": 104.95,
           "paridad_pct": 104.16,
           "valor_tecnico": 100.81,
           "valor_residual_pct": 100.0,
@@ -7604,21 +7604,21 @@
           "dias_vto": 308,
           "fecha_emision": "2024-01-05",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-10-29",
+          "proximo_pago_fecha": "2027-10-30",
           "proximo_pago_monto": "US$ 101.25 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-29",
+              "fecha": "2027-10-30",
               "renta": 1.25,
               "amort": 100.0,
               "total": 101.25
             }
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2027",
-          "var_1d": 0.0,
-          "var_1m": 2.04,
-          "var_12m": 4.74,
-          "var_ytd": 5.0
+          "var_1d": 0.38,
+          "var_1m": 2.74,
+          "var_12m": 9.81,
+          "var_ytd": 10.25
         },
         {
           "id": "BONO_BPB7D",
@@ -7633,9 +7633,9 @@
           "moneda_pago": "USD (Hard / Cable)",
           "moneda": "USD",
           "precio": 104.9,
-          "open": 104.9,
+          "open": 104.1,
           "high": 104.9,
-          "low": 104.9,
+          "low": 104.1,
           "paridad_pct": 104.06,
           "valor_tecnico": 100.81,
           "valor_residual_pct": 100.0,
@@ -7649,21 +7649,21 @@
           "dias_vto": 308,
           "fecha_emision": "2024-01-05",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-10-29",
+          "proximo_pago_fecha": "2027-10-30",
           "proximo_pago_monto": "US$ 101.25 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-29",
+              "fecha": "2027-10-30",
               "renta": 1.25,
               "amort": 100.0,
               "total": 101.25
             }
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2027",
-          "var_1d": 0.0,
-          "var_1m": 1.89,
-          "var_12m": 6.14,
-          "var_ytd": 5.83
+          "var_1d": 0.29,
+          "var_1m": 3.1,
+          "var_12m": 11.36,
+          "var_ytd": 11.11
         },
         {
           "id": "BONO_BPC7D",
@@ -7678,9 +7678,9 @@
           "moneda_pago": "USD (Hard / Cable)",
           "moneda": "USD",
           "precio": 104.9,
-          "open": 104.9,
-          "high": 104.9,
-          "low": 104.9,
+          "open": 104.65,
+          "high": 104.95,
+          "low": 104.6,
           "paridad_pct": 104.06,
           "valor_tecnico": 100.81,
           "valor_residual_pct": 100.0,
@@ -7694,21 +7694,21 @@
           "dias_vto": 308,
           "fecha_emision": "2024-01-05",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-10-29",
+          "proximo_pago_fecha": "2027-10-30",
           "proximo_pago_monto": "US$ 101.25 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-29",
+              "fecha": "2027-10-30",
               "renta": 1.25,
               "amort": 100.0,
               "total": 101.25
             }
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2027",
-          "var_1d": 0.0,
-          "var_1m": 1.84,
-          "var_12m": 7.96,
-          "var_ytd": 6.24
+          "var_1d": 0.14,
+          "var_1m": 2.79,
+          "var_12m": 13.63,
+          "var_ytd": 11.54
         },
         {
           "id": "BONO_BPD7D",
@@ -7723,9 +7723,9 @@
           "moneda_pago": "USD (Hard / Cable)",
           "moneda": "USD",
           "precio": 104.7,
-          "open": 104.7,
-          "high": 104.7,
-          "low": 104.7,
+          "open": 104.65,
+          "high": 104.95,
+          "low": 104.65,
           "paridad_pct": 103.86,
           "valor_tecnico": 100.81,
           "valor_residual_pct": 100.0,
@@ -7739,21 +7739,21 @@
           "dias_vto": 308,
           "fecha_emision": "2024-01-05",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-10-29",
+          "proximo_pago_fecha": "2027-10-30",
           "proximo_pago_monto": "US$ 101.25 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-29",
+              "fecha": "2027-10-30",
               "renta": 1.25,
               "amort": 100.0,
               "total": 101.25
             }
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2027",
-          "var_1d": 0.0,
-          "var_1m": 1.75,
-          "var_12m": 8.22,
-          "var_ytd": 6.17
+          "var_1d": -0.24,
+          "var_1m": 2.85,
+          "var_12m": 13.85,
+          "var_ytd": 11.45
         },
         {
           "id": "BONO_BPA8D",
@@ -7768,9 +7768,9 @@
           "moneda_pago": "USD (Hard / Cable)",
           "moneda": "USD",
           "precio": 95.5,
-          "open": 95.5,
-          "high": 95.5,
-          "low": 95.5,
+          "open": 92.5,
+          "high": 96.5,
+          "low": 92.5,
           "paridad_pct": 95.04,
           "valor_tecnico": 100.48,
           "valor_residual_pct": 100.0,
@@ -7784,32 +7784,32 @@
           "dias_vto": 673,
           "fecha_emision": "2025-06-24",
           "fecha_vto": "2028-10-31",
-          "proximo_pago_fecha": "2027-08-06",
+          "proximo_pago_fecha": "2027-08-07",
           "proximo_pago_monto": "US$ 0.75 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-06",
+              "fecha": "2027-08-07",
               "renta": 0.75,
               "amort": 0.0,
               "total": 0.75
             },
             {
-              "fecha": "2028-03-17",
+              "fecha": "2028-03-18",
               "renta": 0.75,
               "amort": 0.0,
               "total": 0.75
             },
             {
-              "fecha": "2028-10-28",
+              "fecha": "2028-10-29",
               "renta": 0.75,
               "amort": 100.0,
               "total": 100.75
             }
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2028",
-          "var_1d": 0.0,
-          "var_1m": 18.05,
-          "var_12m": 13.35,
+          "var_1d": 5.58,
+          "var_1m": 12.22,
+          "var_12m": 13.83,
           "var_ytd": 8.96
         },
         {
@@ -7825,9 +7825,9 @@
           "moneda_pago": "USD (Hard / Cable)",
           "moneda": "USD",
           "precio": 88.0,
-          "open": 88.0,
+          "open": 87.23,
           "high": 88.0,
-          "low": 88.0,
+          "low": 87.22,
           "paridad_pct": 87.58,
           "valor_tecnico": 100.48,
           "valor_residual_pct": 100.0,
@@ -7841,33 +7841,33 @@
           "dias_vto": 673,
           "fecha_emision": "2025-06-24",
           "fecha_vto": "2028-10-31",
-          "proximo_pago_fecha": "2027-08-06",
+          "proximo_pago_fecha": "2027-08-07",
           "proximo_pago_monto": "US$ 0.75 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-06",
+              "fecha": "2027-08-07",
               "renta": 0.75,
               "amort": 0.0,
               "total": 0.75
             },
             {
-              "fecha": "2028-03-17",
+              "fecha": "2028-03-18",
               "renta": 0.75,
               "amort": 0.0,
               "total": 0.75
             },
             {
-              "fecha": "2028-10-28",
+              "fecha": "2028-10-29",
               "renta": 0.75,
               "amort": 100.0,
               "total": 100.75
             }
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2028",
-          "var_1d": 0.0,
-          "var_1m": 11.39,
-          "var_12m": 5.64,
-          "var_ytd": 1.5
+          "var_1d": 1.03,
+          "var_1m": 10.69,
+          "var_12m": 8.71,
+          "var_ytd": 4.95
         },
         {
           "id": "BONO_BPOA7",
@@ -7882,8 +7882,8 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 173980.0,
-          "open": 173980.0,
-          "high": 173980.0,
+          "open": 174650.0,
+          "high": 174650.0,
           "low": 173980.0,
           "paridad_pct": 103.67,
           "valor_tecnico": 100.81,
@@ -7898,21 +7898,21 @@
           "dias_vto": 308,
           "fecha_emision": "2024-01-05",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-10-29",
+          "proximo_pago_fecha": "2027-10-30",
           "proximo_pago_monto": "$ 101.25 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-29",
+              "fecha": "2027-10-30",
               "renta": 1.25,
               "amort": 100.0,
               "total": 101.25
             }
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2027",
-          "var_1d": 0.0,
-          "var_1m": 1.05,
-          "var_12m": 16.32,
-          "var_ytd": 18.1
+          "var_1d": 0.1,
+          "var_1m": 1.71,
+          "var_12m": 23.83,
+          "var_ytd": 24.02
         },
         {
           "id": "BONO_BPOB7",
@@ -7927,9 +7927,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 174550.0,
-          "open": 174550.0,
-          "high": 174550.0,
-          "low": 174550.0,
+          "open": 172550.0,
+          "high": 174820.0,
+          "low": 172550.0,
           "paridad_pct": 104.01,
           "valor_tecnico": 100.81,
           "valor_residual_pct": 100.0,
@@ -7943,21 +7943,21 @@
           "dias_vto": 308,
           "fecha_emision": "2024-01-05",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-10-29",
+          "proximo_pago_fecha": "2027-10-30",
           "proximo_pago_monto": "$ 101.25 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-29",
+              "fecha": "2027-10-30",
               "renta": 1.25,
               "amort": 100.0,
               "total": 101.25
             }
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2027",
-          "var_1d": 0.0,
-          "var_1m": 1.78,
-          "var_12m": 17.23,
-          "var_ytd": 18.74
+          "var_1d": 0.2,
+          "var_1m": 1.19,
+          "var_12m": 25.68,
+          "var_ytd": 24.67
         },
         {
           "id": "BONO_BPOC7",
@@ -7972,9 +7972,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 174350.0,
-          "open": 174350.0,
-          "high": 174350.0,
-          "low": 174350.0,
+          "open": 173130.0,
+          "high": 174450.0,
+          "low": 173090.0,
           "paridad_pct": 103.89,
           "valor_tecnico": 100.81,
           "valor_residual_pct": 100.0,
@@ -7988,21 +7988,21 @@
           "dias_vto": 308,
           "fecha_emision": "2024-01-05",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-10-29",
+          "proximo_pago_fecha": "2027-10-30",
           "proximo_pago_monto": "$ 101.25 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-29",
+              "fecha": "2027-10-30",
               "renta": 1.25,
               "amort": 100.0,
               "total": 101.25
             }
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2027",
-          "var_1d": 0.0,
-          "var_1m": 1.21,
-          "var_12m": 20.43,
-          "var_ytd": 19.66
+          "var_1d": 0.39,
+          "var_1m": 1.63,
+          "var_12m": 27.3,
+          "var_ytd": 25.64
         },
         {
           "id": "BONO_BPOD7",
@@ -8017,9 +8017,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 174590.0,
-          "open": 174590.0,
-          "high": 174590.0,
-          "low": 174590.0,
+          "open": 174990.0,
+          "high": 174990.0,
+          "low": 173370.0,
           "paridad_pct": 104.03,
           "valor_tecnico": 100.81,
           "valor_residual_pct": 100.0,
@@ -8033,21 +8033,21 @@
           "dias_vto": 308,
           "fecha_emision": "2024-01-05",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-10-29",
+          "proximo_pago_fecha": "2027-10-30",
           "proximo_pago_monto": "$ 101.25 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-29",
+              "fecha": "2027-10-30",
               "renta": 1.25,
               "amort": 100.0,
               "total": 101.25
             }
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2027",
-          "var_1d": 0.0,
-          "var_1m": 1.51,
-          "var_12m": 20.99,
-          "var_ytd": 19.58
+          "var_1d": 0.22,
+          "var_1m": 0.92,
+          "var_12m": 28.02,
+          "var_ytd": 25.53
         },
         {
           "id": "BONO_BPOA8",
@@ -8062,9 +8062,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 160750.0,
-          "open": 160750.0,
-          "high": 160750.0,
-          "low": 160750.0,
+          "open": 151870.0,
+          "high": 160880.0,
+          "low": 151870.0,
           "paridad_pct": 96.09,
           "valor_tecnico": 100.48,
           "valor_residual_pct": 100.0,
@@ -8078,33 +8078,33 @@
           "dias_vto": 673,
           "fecha_emision": "2025-06-24",
           "fecha_vto": "2028-10-31",
-          "proximo_pago_fecha": "2027-08-06",
+          "proximo_pago_fecha": "2027-08-07",
           "proximo_pago_monto": "$ 0.75 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-06",
+              "fecha": "2027-08-07",
               "renta": 0.75,
               "amort": 0.0,
               "total": 0.75
             },
             {
-              "fecha": "2028-03-17",
+              "fecha": "2028-03-18",
               "renta": 0.75,
               "amort": 0.0,
               "total": 0.75
             },
             {
-              "fecha": "2028-10-28",
+              "fecha": "2028-10-29",
               "renta": 0.75,
               "amort": 100.0,
               "total": 100.75
             }
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2028",
-          "var_1d": 0.0,
-          "var_1m": 17.0,
-          "var_12m": 23.37,
-          "var_ytd": 24.09
+          "var_1d": 7.17,
+          "var_1m": 16.91,
+          "var_12m": 30.31,
+          "var_ytd": 28.31
         },
         {
           "id": "BONO_BPOB8",
@@ -8119,9 +8119,9 @@
           "moneda_pago": "ARS",
           "moneda": "ARS",
           "precio": 145180.0,
-          "open": 145180.0,
-          "high": 145180.0,
-          "low": 145180.0,
+          "open": 144530.0,
+          "high": 145700.0,
+          "low": 144530.0,
           "paridad_pct": 86.79,
           "valor_tecnico": 100.48,
           "valor_residual_pct": 100.0,
@@ -8135,33 +8135,33 @@
           "dias_vto": 673,
           "fecha_emision": "2025-06-24",
           "fecha_vto": "2028-10-31",
-          "proximo_pago_fecha": "2027-08-06",
+          "proximo_pago_fecha": "2027-08-07",
           "proximo_pago_monto": "$ 0.75 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-06",
+              "fecha": "2027-08-07",
               "renta": 0.75,
               "amort": 0.0,
               "total": 0.75
             },
             {
-              "fecha": "2028-03-17",
+              "fecha": "2028-03-18",
               "renta": 0.75,
               "amort": 0.0,
               "total": 0.75
             },
             {
-              "fecha": "2028-10-28",
+              "fecha": "2028-10-29",
               "renta": 0.75,
               "amort": 100.0,
               "total": 100.75
             }
           ],
           "subtitulo": "BOPREAL USD - vto. 10/2028",
-          "var_1d": 0.0,
-          "var_1m": 9.65,
-          "var_12m": 14.77,
-          "var_ytd": 12.99
+          "var_1d": 0.41,
+          "var_1m": 7.15,
+          "var_12m": 21.05,
+          "var_ytd": 16.82
         }
       ]
     },
@@ -8181,9 +8181,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 101.6,
-          "open": 101.6,
+          "open": 101.25,
           "high": 101.6,
-          "low": 101.6,
+          "low": 101.25,
           "tir": -0.03,
           "duration": 0.03,
           "paridad_pct": 100.26,
@@ -8195,9 +8195,9 @@
           "fecha_vto": "2027-01-08",
           "dias_vto": 11,
           "dias_cupon": 11,
-          "intereses_corridos": 0.7,
+          "intereses_corridos": 0.71,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.7,
+          "valor_tecnico": 100.71,
           "cashflow": [
             {
               "fecha": "2027-01-08",
@@ -8218,9 +8218,9 @@
           ],
           "proximo_pago_fecha": "2027-01-08",
           "proximo_pago_monto": "100.756%",
-          "var_1d": 0.0,
-          "var_1m": -0.15,
-          "var_12m": 2.31,
+          "var_1d": -0.15,
+          "var_1m": 0.69,
+          "var_12m": 2.1,
           "var_ytd": 1.6
         },
         {
@@ -8272,10 +8272,10 @@
           ],
           "proximo_pago_fecha": "2027-05-20",
           "proximo_pago_monto": "100.812%",
-          "var_1d": 0.0,
-          "var_1m": -0.29,
-          "var_12m": -0.15,
-          "var_ytd": -1.49
+          "var_1d": 0.15,
+          "var_1m": -0.15,
+          "var_12m": 14.88,
+          "var_ytd": 13.56
         },
         {
           "id": "ON_PN38D",
@@ -8289,9 +8289,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 109.2,
-          "open": 109.2,
-          "high": 109.2,
-          "low": 109.2,
+          "open": 108.0,
+          "high": 109.35,
+          "low": 108.0,
           "tir": -0.04,
           "duration": 0.62,
           "paridad_pct": 106.56,
@@ -8303,9 +8303,9 @@
           "fecha_vto": "2027-08-11",
           "dias_vto": 226,
           "dias_cupon": 45,
-          "intereses_corridos": 1.22,
+          "intereses_corridos": 1.23,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 101.22,
+          "valor_tecnico": 101.23,
           "cashflow": [
             {
               "fecha": "2027-02-11",
@@ -8340,9 +8340,9 @@
           ],
           "proximo_pago_fecha": "2027-02-11",
           "proximo_pago_monto": "1.638%",
-          "var_1d": 0.0,
-          "var_1m": 0.41,
-          "var_12m": 5.51,
+          "var_1d": 0.55,
+          "var_1m": -0.68,
+          "var_12m": 6.33,
           "var_ytd": 5.0
         },
         {
@@ -8357,9 +8357,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 170000.0,
-          "open": 170000.0,
-          "high": 170000.0,
-          "low": 170000.0,
+          "open": 0.0,
+          "high": 0.0,
+          "low": 0.0,
           "tir": 3.82,
           "duration": 0.72,
           "paridad_pct": 100.85,
@@ -8371,9 +8371,9 @@
           "fecha_vto": "2027-09-27",
           "dias_vto": 273,
           "dias_cupon": 91,
-          "intereses_corridos": 0.6,
+          "intereses_corridos": 0.61,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.6,
+          "valor_tecnico": 100.61,
           "cashflow": [
             {
               "fecha": "2027-03-27",
@@ -8409,9 +8409,9 @@
           "proximo_pago_fecha": "2027-03-27",
           "proximo_pago_monto": "1.232%",
           "var_1d": 0.0,
-          "var_1m": 2.27,
-          "var_12m": 15.88,
-          "var_ytd": 15.65
+          "var_1m": -1.86,
+          "var_12m": 18.88,
+          "var_ytd": 21.3
         },
         {
           "id": "ON_TTCBD",
@@ -8439,9 +8439,9 @@
           "fecha_vto": "2027-10-16",
           "dias_vto": 294,
           "dias_cupon": 109,
-          "intereses_corridos": 0.62,
+          "intereses_corridos": 0.63,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.62,
+          "valor_tecnico": 100.63,
           "cashflow": [
             {
               "fecha": "2027-04-16",
@@ -8476,10 +8476,10 @@
           ],
           "proximo_pago_fecha": "2027-04-16",
           "proximo_pago_monto": "1.621%",
-          "var_1d": 0.0,
-          "var_1m": 0.92,
-          "var_12m": 2.46,
-          "var_ytd": 1.96
+          "var_1d": 0.53,
+          "var_1m": 1.56,
+          "var_12m": 8.56,
+          "var_ytd": 8.5
         },
         {
           "id": "ON_PLC3D",
@@ -8493,9 +8493,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 105.05,
-          "open": 105.05,
-          "high": 105.05,
-          "low": 105.05,
+          "open": 105.85,
+          "high": 105.9,
+          "low": 99.91,
           "tir": 5.72,
           "duration": 1.23,
           "paridad_pct": 101.99,
@@ -8507,9 +8507,9 @@
           "fecha_vto": "2028-04-30",
           "dias_vto": 489,
           "dias_cupon": 35,
-          "intereses_corridos": 0.58,
+          "intereses_corridos": 0.59,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.58,
+          "valor_tecnico": 100.59,
           "cashflow": [
             {
               "fecha": "2027-04-28",
@@ -8558,9 +8558,9 @@
           ],
           "proximo_pago_fecha": "2027-04-28",
           "proximo_pago_monto": "1.827%",
-          "var_1d": 0.0,
-          "var_1m": 0.53,
-          "var_12m": 6.0,
+          "var_1d": -0.52,
+          "var_1m": 0.77,
+          "var_12m": 5.71,
           "var_ytd": 4.06
         },
         {
@@ -8589,9 +8589,9 @@
           "fecha_vto": "2028-06-17",
           "dias_vto": 540,
           "dias_cupon": 79,
-          "intereses_corridos": 0.04,
+          "intereses_corridos": 0.05,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.04,
+          "valor_tecnico": 100.05,
           "cashflow": [
             {
               "fecha": "2027-06-17",
@@ -8640,10 +8640,10 @@
           ],
           "proximo_pago_fecha": "2027-06-17",
           "proximo_pago_monto": "0.955%",
-          "var_1d": 0.0,
-          "var_1m": 8.35,
-          "var_12m": 51.04,
-          "var_ytd": 16.33
+          "var_1d": 1.35,
+          "var_1m": 4.91,
+          "var_12m": 25.32,
+          "var_ytd": 25.62
         },
         {
           "id": "ON_CS48D",
@@ -8671,9 +8671,9 @@
           "fecha_vto": "2028-07-11",
           "dias_vto": 561,
           "dias_cupon": 14,
-          "intereses_corridos": 1.85,
+          "intereses_corridos": 1.86,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 101.85,
+          "valor_tecnico": 101.86,
           "cashflow": [
             {
               "fecha": "2027-01-11",
@@ -8737,8 +8737,8 @@
           "proximo_pago_fecha": "2027-01-11",
           "proximo_pago_monto": "2.016%",
           "var_1d": 0.0,
-          "var_1m": 1.48,
-          "var_12m": 3.73,
+          "var_1m": 1.38,
+          "var_12m": 4.21,
           "var_ytd": 4.56
         },
         {
@@ -8755,7 +8755,7 @@
           "precio": 109.4,
           "open": 109.4,
           "high": 109.4,
-          "low": 109.4,
+          "low": 108.55,
           "tir": 3.07,
           "duration": 1.49,
           "paridad_pct": 106.36,
@@ -8767,9 +8767,9 @@
           "fecha_vto": "2028-08-06",
           "dias_vto": 588,
           "dias_cupon": 42,
-          "intereses_corridos": 1.41,
+          "intereses_corridos": 1.42,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 101.41,
+          "valor_tecnico": 101.42,
           "cashflow": [
             {
               "fecha": "2027-02-06",
@@ -8833,9 +8833,9 @@
           "proximo_pago_fecha": "2027-02-06",
           "proximo_pago_monto": "1.827%",
           "var_1d": 0.0,
-          "var_1m": 0.97,
-          "var_12m": 8.96,
-          "var_ytd": 8.24
+          "var_1m": -1.0,
+          "var_12m": 12.78,
+          "var_ytd": 12.03
         },
         {
           "id": "ON_VSCPD",
@@ -8849,8 +8849,8 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 107.05,
-          "open": 107.05,
-          "high": 107.05,
+          "open": 107.1,
+          "high": 107.3,
           "low": 107.05,
           "tir": 4.21,
           "duration": 1.49,
@@ -8863,9 +8863,9 @@
           "fecha_vto": "2029-05-03",
           "dias_vto": 857,
           "dias_cupon": 126,
-          "intereses_corridos": 0.57,
+          "intereses_corridos": 0.58,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.57,
+          "valor_tecnico": 100.58,
           "cashflow": [
             {
               "fecha": "2027-05-03",
@@ -8942,10 +8942,10 @@
           ],
           "proximo_pago_fecha": "2027-05-03",
           "proximo_pago_monto": "1.984%",
-          "var_1d": 0.0,
-          "var_1m": 1.04,
-          "var_12m": 1.61,
-          "var_ytd": 0.9
+          "var_1d": 0.14,
+          "var_1m": -0.14,
+          "var_12m": 10.67,
+          "var_ytd": 9.0
         },
         {
           "id": "ON_YM40D",
@@ -8961,7 +8961,7 @@
           "precio": 105.0,
           "open": 105.0,
           "high": 105.0,
-          "low": 105.0,
+          "low": 104.0,
           "tir": 4.84,
           "duration": 1.56,
           "paridad_pct": 104.36,
@@ -9038,10 +9038,10 @@
           ],
           "proximo_pago_fecha": "2027-02-28",
           "proximo_pago_monto": "0.945%",
-          "var_1d": 0.0,
-          "var_1m": -0.24,
-          "var_12m": 3.4,
-          "var_ytd": 0.48
+          "var_1d": 0.24,
+          "var_1m": 0.44,
+          "var_12m": 11.19,
+          "var_ytd": 7.95
         },
         {
           "id": "ON_CS47D",
@@ -9055,9 +9055,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 103.75,
-          "open": 103.75,
-          "high": 103.75,
-          "low": 103.75,
+          "open": 104.05,
+          "high": 104.15,
+          "low": 103.0,
           "tir": 5.42,
           "duration": 1.74,
           "paridad_pct": 102.9,
@@ -9069,9 +9069,9 @@
           "fecha_vto": "2028-11-15",
           "dias_vto": 688,
           "dias_cupon": 140,
-          "intereses_corridos": 0.38,
+          "intereses_corridos": 0.39,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.38,
+          "valor_tecnico": 100.39,
           "cashflow": [
             {
               "fecha": "2027-05-15",
@@ -9134,10 +9134,10 @@
           ],
           "proximo_pago_fecha": "2027-05-15",
           "proximo_pago_monto": "1.736%",
-          "var_1d": 0.0,
+          "var_1d": 0.19,
           "var_1m": 2.72,
-          "var_12m": 3.23,
-          "var_ytd": 1.72
+          "var_12m": 10.74,
+          "var_ytd": 8.83
         },
         {
           "id": "ON_MCC1D",
@@ -9151,8 +9151,8 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 103.45,
-          "open": 103.45,
-          "high": 103.45,
+          "open": 103.55,
+          "high": 103.55,
           "low": 103.45,
           "tir": 7.47,
           "duration": 1.95,
@@ -9165,9 +9165,9 @@
           "fecha_vto": "2029-03-10",
           "dias_vto": 805,
           "dias_cupon": 72,
-          "intereses_corridos": 1.14,
+          "intereses_corridos": 1.15,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 101.14,
+          "valor_tecnico": 101.15,
           "cashflow": [
             {
               "fecha": "2027-03-10",
@@ -9244,9 +9244,9 @@
           ],
           "proximo_pago_fecha": "2027-03-10",
           "proximo_pago_monto": "1.959%",
-          "var_1d": 0.0,
-          "var_1m": 3.81,
-          "var_12m": 5.56,
+          "var_1d": 0.44,
+          "var_1m": 4.71,
+          "var_12m": 3.46,
           "var_ytd": 1.42
         },
         {
@@ -9261,9 +9261,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 105.8,
-          "open": 105.8,
-          "high": 105.8,
-          "low": 105.8,
+          "open": 105.7,
+          "high": 105.9,
+          "low": 105.7,
           "tir": 6.24,
           "duration": 2.34,
           "paridad_pct": 103.19,
@@ -9275,9 +9275,9 @@
           "fecha_vto": "2029-08-27",
           "dias_vto": 973,
           "dias_cupon": 63,
-          "intereses_corridos": 1.24,
+          "intereses_corridos": 1.25,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 101.24,
+          "valor_tecnico": 101.25,
           "cashflow": [
             {
               "fecha": "2027-02-27",
@@ -9368,10 +9368,10 @@
           ],
           "proximo_pago_fecha": "2027-02-27",
           "proximo_pago_monto": "1.890%",
-          "var_1d": 0.0,
-          "var_1m": 1.2,
-          "var_12m": 1.54,
-          "var_ytd": -0.05
+          "var_1d": 0.28,
+          "var_1m": 0.57,
+          "var_12m": 10.16,
+          "var_ytd": 7.25
         },
         {
           "id": "ON_PN35D",
@@ -9385,9 +9385,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 104.75,
-          "open": 104.75,
+          "open": 104.7,
           "high": 104.75,
-          "low": 104.75,
+          "low": 104.3,
           "tir": 5.89,
           "duration": 2.44,
           "paridad_pct": 102.93,
@@ -9399,9 +9399,9 @@
           "fecha_vto": "2029-09-27",
           "dias_vto": 1004,
           "dias_cupon": 91,
-          "intereses_corridos": 0.85,
+          "intereses_corridos": 0.86,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.85,
+          "valor_tecnico": 100.86,
           "cashflow": [
             {
               "fecha": "2027-03-27",
@@ -9492,10 +9492,10 @@
           ],
           "proximo_pago_fecha": "2027-03-27",
           "proximo_pago_monto": "1.736%",
-          "var_1d": 0.0,
-          "var_1m": 0.87,
-          "var_12m": 2.7,
-          "var_ytd": 2.1
+          "var_1d": 0.38,
+          "var_1m": 0.38,
+          "var_12m": 10.18,
+          "var_ytd": 9.1
         },
         {
           "id": "ON_TTC9O",
@@ -9509,9 +9509,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 170860.0,
-          "open": 170860.0,
+          "open": 170300.0,
           "high": 170860.0,
-          "low": 170860.0,
+          "low": 170300.0,
           "tir": 6.34,
           "duration": 2.51,
           "paridad_pct": 101.4,
@@ -9523,9 +9523,9 @@
           "fecha_vto": "2029-10-24",
           "dias_vto": 1031,
           "dias_cupon": 119,
-          "intereses_corridos": 0.58,
+          "intereses_corridos": 0.59,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.58,
+          "valor_tecnico": 100.59,
           "cashflow": [
             {
               "fecha": "2027-04-24",
@@ -9616,10 +9616,10 @@
           ],
           "proximo_pago_fecha": "2027-04-24",
           "proximo_pago_monto": "1.695%",
-          "var_1d": 0.0,
-          "var_1m": -2.37,
-          "var_12m": 16.47,
-          "var_ytd": 11.38
+          "var_1d": 0.25,
+          "var_1m": -2.71,
+          "var_12m": 22.34,
+          "var_ytd": 18.75
         },
         {
           "id": "ON_PLC2O",
@@ -9633,9 +9633,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 173150.0,
-          "open": 173150.0,
+          "open": 172500.0,
           "high": 173150.0,
-          "low": 173150.0,
+          "low": 172500.0,
           "tir": 6.62,
           "duration": 2.69,
           "paridad_pct": 102.7,
@@ -9647,9 +9647,9 @@
           "fecha_vto": "2030-01-27",
           "dias_vto": 1126,
           "dias_cupon": 120,
-          "intereses_corridos": 1.55,
+          "intereses_corridos": 1.56,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 101.55,
+          "valor_tecnico": 101.56,
           "cashflow": [
             {
               "fecha": "2027-01-27",
@@ -9754,10 +9754,10 @@
           ],
           "proximo_pago_fecha": "2027-01-27",
           "proximo_pago_monto": "1.870%",
-          "var_1d": 0.0,
-          "var_1m": -1.48,
-          "var_12m": 12.51,
-          "var_ytd": 9.6
+          "var_1d": 1.28,
+          "var_1m": -1.97,
+          "var_12m": 26.32,
+          "var_ytd": 19.77
         },
         {
           "id": "ON_VSCUD",
@@ -9771,9 +9771,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 106.5,
-          "open": 106.5,
+          "open": 106.45,
           "high": 106.5,
-          "low": 106.5,
+          "low": 104.8,
           "tir": 6.13,
           "duration": 2.76,
           "paridad_pct": 104.1,
@@ -9785,9 +9785,9 @@
           "fecha_vto": "2030-03-07",
           "dias_vto": 1165,
           "dias_cupon": 70,
-          "intereses_corridos": 1.11,
+          "intereses_corridos": 1.12,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 101.11,
+          "valor_tecnico": 101.12,
           "cashflow": [
             {
               "fecha": "2027-03-07",
@@ -9892,10 +9892,10 @@
           ],
           "proximo_pago_fecha": "2027-03-07",
           "proximo_pago_monto": "1.860%",
-          "var_1d": 0.0,
-          "var_1m": 0.57,
-          "var_12m": 1.91,
-          "var_ytd": 2.11
+          "var_1d": 0.57,
+          "var_1m": 2.45,
+          "var_12m": 10.41,
+          "var_ytd": 8.87
         },
         {
           "id": "ON_VSCRD",
@@ -9909,8 +9909,8 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 106.0,
-          "open": 106.0,
-          "high": 106.0,
+          "open": 106.15,
+          "high": 106.6,
           "low": 106.0,
           "tir": 6.44,
           "duration": 3.21,
@@ -9923,9 +9923,9 @@
           "fecha_vto": "2031-10-10",
           "dias_vto": 1747,
           "dias_cupon": 105,
-          "intereses_corridos": 0.79,
+          "intereses_corridos": 0.8,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.79,
+          "valor_tecnico": 100.8,
           "cashflow": [
             {
               "fecha": "2027-04-10",
@@ -10072,10 +10072,10 @@
           ],
           "proximo_pago_fecha": "2027-04-10",
           "proximo_pago_monto": "1.907%",
-          "var_1d": 0.0,
-          "var_1m": 1.92,
-          "var_12m": 2.51,
-          "var_ytd": 0.14
+          "var_1d": -0.19,
+          "var_1m": 2.12,
+          "var_12m": 9.22,
+          "var_ytd": 7.82
         },
         {
           "id": "ON_TTCDD",
@@ -10089,9 +10089,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 106.5,
-          "open": 106.5,
-          "high": 106.5,
-          "low": 106.5,
+          "open": 0.0,
+          "high": 0.0,
+          "low": 0.0,
           "tir": 6.13,
           "duration": 3.29,
           "paridad_pct": 105.27,
@@ -10103,9 +10103,9 @@
           "fecha_vto": "2030-11-03",
           "dias_vto": 1407,
           "dias_cupon": 126,
-          "intereses_corridos": 0.54,
+          "intereses_corridos": 0.55,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.54,
+          "valor_tecnico": 100.55,
           "cashflow": [
             {
               "fecha": "2027-05-03",
@@ -10226,8 +10226,8 @@
           "proximo_pago_monto": "1.906%",
           "var_1d": 0.0,
           "var_1m": 3.45,
-          "var_12m": 3.45,
-          "var_ytd": 2.5
+          "var_12m": 11.81,
+          "var_ytd": 10.41
         },
         {
           "id": "ON_YMCXD",
@@ -10241,9 +10241,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 110.45,
-          "open": 110.45,
+          "open": 109.95,
           "high": 110.45,
-          "low": 110.45,
+          "low": 109.25,
           "tir": 6.63,
           "duration": 3.36,
           "paridad_pct": 107.65,
@@ -10255,9 +10255,9 @@
           "fecha_vto": "2031-09-11",
           "dias_vto": 1718,
           "dias_cupon": 73,
-          "intereses_corridos": 1.26,
+          "intereses_corridos": 1.27,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 101.26,
+          "valor_tecnico": 101.27,
           "cashflow": [
             {
               "fecha": "2027-03-11",
@@ -10404,10 +10404,10 @@
           ],
           "proximo_pago_fecha": "2027-03-11",
           "proximo_pago_monto": "2.188%",
-          "var_1d": 0.0,
-          "var_1m": 3.27,
-          "var_12m": 3.03,
-          "var_ytd": 1.14
+          "var_1d": 0.82,
+          "var_1m": 3.66,
+          "var_12m": 11.3,
+          "var_ytd": 9.77
         },
         {
           "id": "ON_TSC3D",
@@ -10435,9 +10435,9 @@
           "fecha_vto": "2031-07-24",
           "dias_vto": 1669,
           "dias_cupon": 28,
-          "intereses_corridos": 1.79,
+          "intereses_corridos": 1.8,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 101.79,
+          "valor_tecnico": 101.8,
           "cashflow": [
             {
               "fecha": "2027-01-24",
@@ -10584,10 +10584,10 @@
           ],
           "proximo_pago_fecha": "2027-01-24",
           "proximo_pago_monto": "2.125%",
-          "var_1d": 0.0,
-          "var_1m": 1.53,
-          "var_12m": 3.54,
-          "var_ytd": 4.21
+          "var_1d": -1.08,
+          "var_1m": 1.48,
+          "var_12m": 8.27,
+          "var_ytd": 8.38
         },
         {
           "id": "ON_MGCMD",
@@ -10601,9 +10601,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 108.6,
-          "open": 108.6,
-          "high": 108.6,
-          "low": 108.6,
+          "open": 0.0,
+          "high": 0.0,
+          "low": 0.0,
           "tir": 6.49,
           "duration": 3.83,
           "paridad_pct": 106.07,
@@ -10615,9 +10615,9 @@
           "fecha_vto": "2031-09-10",
           "dias_vto": 1717,
           "dias_cupon": 72,
-          "intereses_corridos": 1.15,
+          "intereses_corridos": 1.17,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 101.15,
+          "valor_tecnico": 101.17,
           "cashflow": [
             {
               "fecha": "2027-03-10",
@@ -10766,8 +10766,8 @@
           "proximo_pago_monto": "1.988%",
           "var_1d": 0.0,
           "var_1m": 0.93,
-          "var_12m": 1.5,
-          "var_ytd": 0.18
+          "var_12m": 9.33,
+          "var_ytd": 8.03
         },
         {
           "id": "ON_YFCJD",
@@ -10781,8 +10781,8 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 103.05,
-          "open": 103.05,
-          "high": 103.05,
+          "open": 103.95,
+          "high": 104.0,
           "low": 103.05,
           "tir": 7.67,
           "duration": 4.22,
@@ -10795,9 +10795,9 @@
           "fecha_vto": "2032-10-16",
           "dias_vto": 2121,
           "dias_cupon": 109,
-          "intereses_corridos": 0.76,
+          "intereses_corridos": 0.77,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.76,
+          "valor_tecnico": 100.77,
           "cashflow": [
             {
               "fecha": "2027-04-16",
@@ -10972,10 +10972,10 @@
           ],
           "proximo_pago_fecha": "2027-04-16",
           "proximo_pago_monto": "1.969%",
-          "var_1d": 0.0,
-          "var_1m": 4.31,
-          "var_12m": 0.49,
-          "var_ytd": -1.39
+          "var_1d": -0.43,
+          "var_1m": 3.05,
+          "var_12m": 8.29,
+          "var_ytd": 6.42
         },
         {
           "id": "ON_VSCVD",
@@ -10989,9 +10989,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 105.45,
-          "open": 105.45,
+          "open": 105.2,
           "high": 105.45,
-          "low": 105.45,
+          "low": 105.0,
           "tir": 7.49,
           "duration": 4.32,
           "paridad_pct": 105.0,
@@ -11003,9 +11003,9 @@
           "fecha_vto": "2033-06-10",
           "dias_vto": 2356,
           "dias_cupon": 164,
-          "intereses_corridos": 0.17,
+          "intereses_corridos": 0.19,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.17,
+          "valor_tecnico": 100.19,
           "cashflow": [
             {
               "fecha": "2027-06-10",
@@ -11194,10 +11194,10 @@
           ],
           "proximo_pago_fecha": "2027-06-10",
           "proximo_pago_monto": "2.125%",
-          "var_1d": 0.0,
-          "var_1m": -1.26,
-          "var_12m": -4.48,
-          "var_ytd": -0.52
+          "var_1d": 0.29,
+          "var_1m": 2.65,
+          "var_12m": 9.41,
+          "var_ytd": 7.87
         },
         {
           "id": "ON_PLC4O",
@@ -11211,9 +11211,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 181210.0,
-          "open": 181210.0,
+          "open": 180120.0,
           "high": 181210.0,
-          "low": 181210.0,
+          "low": 180120.0,
           "tir": 6.78,
           "duration": 4.33,
           "paridad_pct": 108.13,
@@ -11225,9 +11225,9 @@
           "fecha_vto": "2032-05-30",
           "dias_vto": 1981,
           "dias_cupon": 154,
-          "intereses_corridos": 0.31,
+          "intereses_corridos": 0.33,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.31,
+          "valor_tecnico": 100.33,
           "cashflow": [
             {
               "fecha": "2027-05-28",
@@ -11388,10 +11388,10 @@
           ],
           "proximo_pago_fecha": "2027-05-28",
           "proximo_pago_monto": "2.125%",
-          "var_1d": 0.0,
-          "var_1m": 1.23,
-          "var_12m": 19.18,
-          "var_ytd": 15.76
+          "var_1d": 1.47,
+          "var_1m": 5.72,
+          "var_12m": 29.1,
+          "var_ytd": 25.77
         },
         {
           "id": "ON_YM34D",
@@ -11405,9 +11405,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 108.5,
-          "open": 108.5,
-          "high": 108.5,
-          "low": 108.5,
+          "open": 107.6,
+          "high": 108.7,
+          "low": 107.6,
           "tir": 7.39,
           "duration": 4.63,
           "paridad_pct": 104.64,
@@ -11419,9 +11419,9 @@
           "fecha_vto": "2034-01-17",
           "dias_vto": 2577,
           "dias_cupon": 21,
-          "intereses_corridos": 1.82,
+          "intereses_corridos": 1.83,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 101.82,
+          "valor_tecnico": 101.83,
           "cashflow": [
             {
               "fecha": "2027-01-17",
@@ -11638,10 +11638,10 @@
           ],
           "proximo_pago_fecha": "2027-01-17",
           "proximo_pago_monto": "2.062%",
-          "var_1d": 0.0,
-          "var_1m": 6.06,
-          "var_12m": 5.25,
-          "var_ytd": 2.67
+          "var_1d": 0.18,
+          "var_1m": 5.8,
+          "var_12m": 9.32,
+          "var_ytd": 6.69
         },
         {
           "id": "ON_VSCTD",
@@ -11655,9 +11655,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 100.1,
-          "open": 100.1,
+          "open": 100.0,
           "high": 100.1,
-          "low": 100.1,
+          "low": 99.0,
           "tir": 7.82,
           "duration": 5.85,
           "paridad_pct": 99.72,
@@ -11669,9 +11669,9 @@
           "fecha_vto": "2035-12-10",
           "dias_vto": 3269,
           "dias_cupon": 164,
-          "intereses_corridos": 0.16,
+          "intereses_corridos": 0.17,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.16,
+          "valor_tecnico": 100.17,
           "cashflow": [
             {
               "fecha": "2027-06-10",
@@ -11930,9 +11930,9 @@
           ],
           "proximo_pago_fecha": "2027-06-10",
           "proximo_pago_monto": "1.906%",
-          "var_1d": 0.0,
-          "var_1m": 0.15,
-          "var_12m": -5.92,
+          "var_1d": -0.15,
+          "var_1m": -1.38,
+          "var_12m": -6.88,
           "var_ytd": -2.63
         },
         {
@@ -11948,7 +11948,7 @@
           "moneda": "USD",
           "precio": 102.8,
           "open": 102.8,
-          "high": 102.8,
+          "high": 102.85,
           "low": 102.8,
           "tir": 7.58,
           "duration": 5.86,
@@ -11961,9 +11961,9 @@
           "fecha_vto": "2034-12-16",
           "dias_vto": 2912,
           "dias_cupon": 170,
-          "intereses_corridos": 0.1,
+          "intereses_corridos": 0.11,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.1,
+          "valor_tecnico": 100.11,
           "cashflow": [
             {
               "fecha": "2027-06-16",
@@ -12195,9 +12195,9 @@
           "proximo_pago_fecha": "2027-06-16",
           "proximo_pago_monto": "1.969%",
           "var_1d": 0.0,
-          "var_1m": -0.92,
-          "var_12m": 1.11,
-          "var_ytd": -0.44
+          "var_1m": 2.72,
+          "var_12m": 9.47,
+          "var_ytd": 7.59
         },
         {
           "id": "ON_IRCPD",
@@ -12211,9 +12211,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 103.95,
-          "open": 103.95,
+          "open": 103.45,
           "high": 103.95,
-          "low": 103.95,
+          "low": 103.45,
           "tir": 7.82,
           "duration": 5.87,
           "paridad_pct": 101.96,
@@ -12225,9 +12225,9 @@
           "fecha_vto": "2035-03-31",
           "dias_vto": 3014,
           "dias_cupon": 93,
-          "intereses_corridos": 0.96,
+          "intereses_corridos": 0.98,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.96,
+          "valor_tecnico": 100.98,
           "cashflow": [
             {
               "fecha": "2027-03-28",
@@ -12473,9 +12473,9 @@
           "proximo_pago_fecha": "2027-03-28",
           "proximo_pago_monto": "2.000%",
           "var_1d": 0.0,
-          "var_1m": 4.67,
-          "var_12m": -1.38,
-          "var_ytd": -1.42
+          "var_1m": 3.33,
+          "var_12m": 7.52,
+          "var_ytd": 6.55
         },
         {
           "id": "ON_MGCRD",
@@ -12489,9 +12489,9 @@
           "tipo": "market_asset",
           "moneda": "USD",
           "precio": 100.0,
-          "open": 100.0,
+          "open": 99.9,
           "high": 100.0,
-          "low": 100.0,
+          "low": 99.9,
           "tir": 8.03,
           "duration": 7.17,
           "paridad_pct": 99.06,
@@ -12503,9 +12503,9 @@
           "fecha_vto": "2037-11-14",
           "dias_vto": 3976,
           "dias_cupon": 137,
-          "intereses_corridos": 0.44,
+          "intereses_corridos": 0.45,
           "valor_residual_pct": 100.0,
-          "valor_tecnico": 100.44,
+          "valor_tecnico": 100.45,
           "cashflow": [
             {
               "fecha": "2027-05-14",
@@ -12820,10 +12820,10 @@
           ],
           "proximo_pago_fecha": "2027-05-14",
           "proximo_pago_monto": "1.938%",
-          "var_1d": 0.0,
-          "var_1m": 5.17,
-          "var_12m": -0.4,
-          "var_ytd": -2.72
+          "var_1d": 0.06,
+          "var_1m": 4.4,
+          "var_12m": 7.22,
+          "var_ytd": 5.19
         }
       ]
     },
@@ -14803,7 +14803,7 @@
           "high": 1355.0,
           "low": 1302.0,
           "moneda": "ARS",
-          "cap_bursatil": 1158527713280,
+          "cap_bursatil": null,
           "ma50": 1278.86,
           "ma200": 1771.95,
           "var_1d": -0.08,
@@ -14888,19 +14888,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 50005.02,
-          "open": 46998.7852,
-          "high": 49911.2188,
-          "low": 46879.4414,
+          "precio": 49487.12,
+          "open": 49857.8828,
+          "high": 50038.7812,
+          "low": 49481.9727,
           "moneda": "USD",
-          "cap_bursatil": 1005978189824,
-          "ma50": 57126.34,
-          "ma200": 68511.58,
-          "var_1d": 0.98,
-          "var_1m": -6.77,
-          "var_12m": -34.55,
+          "cap_bursatil": 997287133184,
+          "ma50": 56597.45,
+          "ma200": 68443.62,
+          "var_1d": 0.3,
+          "var_1m": 9.13,
+          "var_12m": -35.82,
           "subtitulo": "Criptomoneda Líder / Reserva Digital",
-          "var_ytd": -42.86
+          "var_ytd": -43.45
         },
         {
           "id": "CRYPTO_ETH",
@@ -14909,19 +14909,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 1590.42,
-          "open": 1524.1122,
-          "high": 1601.1719,
-          "low": 1520.3707,
+          "precio": 1570.73,
+          "open": 1587.8922,
+          "high": 1592.502,
+          "low": 1570.9507,
           "moneda": "USD",
-          "cap_bursatil": 194532442112,
-          "ma50": 1675.64,
-          "ma200": 2035.75,
-          "var_1d": 1.4,
-          "var_1m": -3.16,
-          "var_12m": -33.58,
+          "cap_bursatil": 192278790144,
+          "ma50": 1662.36,
+          "ma200": 2035.15,
+          "var_1d": 0.43,
+          "var_1m": 11.21,
+          "var_12m": -35.12,
           "subtitulo": "Contratos Inteligentes / Web3",
-          "var_ytd": -46.4
+          "var_ytd": -47.06
         },
         {
           "id": "CRYPTO_SOL",
@@ -14930,19 +14930,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 61.41,
-          "open": 59.1451,
-          "high": 62.0381,
-          "low": 58.8108,
+          "precio": 60.54,
+          "open": 61.3615,
+          "high": 61.4633,
+          "low": 60.5554,
           "moneda": "USD",
-          "cap_bursatil": 36633677824,
-          "ma50": 68.35,
-          "ma200": 84.99,
-          "var_1d": -0.03,
-          "var_1m": -10.96,
-          "var_12m": -31.17,
+          "cap_bursatil": 36144951296,
+          "ma50": 67.78,
+          "ma200": 84.96,
+          "var_1d": -1.48,
+          "var_1m": 5.14,
+          "var_12m": -31.88,
           "subtitulo": "Blockchain de Alta Velocidad",
-          "var_ytd": -50.67
+          "var_ytd": -51.37
         },
         {
           "id": "CRYPTO_BNB",
@@ -14951,19 +14951,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 466.89,
-          "open": 453.5086,
-          "high": 470.5579,
-          "low": 451.8904,
+          "precio": 463.52,
+          "open": 467.6403,
+          "high": 467.7705,
+          "low": 463.4212,
           "moneda": "USD",
-          "cap_bursatil": 61417029632,
-          "ma50": 533.63,
-          "ma200": 629.22,
-          "var_1d": 0.46,
-          "var_1m": -10.81,
-          "var_12m": -27.09,
+          "cap_bursatil": 60967481344,
+          "ma50": 529.14,
+          "ma200": 628.53,
+          "var_1d": -0.46,
+          "var_1m": 8.08,
+          "var_12m": -27.96,
           "subtitulo": "Ecosistema BNB Chain",
-          "var_ytd": -45.92
+          "var_ytd": -46.31
         },
         {
           "id": "CRYPTO_XRP",
@@ -14972,19 +14972,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.8188,
-          "open": 0.7746,
-          "high": 0.8228,
-          "low": 0.7716,
+          "precio": 0.8089,
+          "open": 0.8189,
+          "high": 0.8193,
+          "low": 0.8102,
           "moneda": "USD",
-          "cap_bursatil": 52187074560,
-          "ma50": 0.9,
+          "cap_bursatil": 51648327680,
+          "ma50": 0.89,
           "ma200": 1.16,
-          "var_1d": 0.36,
-          "var_1m": -4.53,
-          "var_12m": -44.09,
+          "var_1d": -0.17,
+          "var_1m": 10.17,
+          "var_12m": -45.23,
           "subtitulo": "Pagos y Liquidaciones",
-          "var_ytd": -55.5
+          "var_ytd": -56.04
         },
         {
           "id": "CRYPTO_ADA",
@@ -14993,19 +14993,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.1307,
-          "open": 0.1273,
-          "high": 0.1339,
-          "low": 0.1268,
+          "precio": 0.1292,
+          "open": 0.1307,
+          "high": 0.131,
+          "low": 0.1294,
           "moneda": "USD",
-          "cap_bursatil": 4819540480,
+          "cap_bursatil": 4771368448,
           "ma50": 0.14,
           "ma200": 0.18,
-          "var_1d": -0.19,
-          "var_1m": -6.95,
-          "var_12m": -49.38,
+          "var_1d": -1.48,
+          "var_1m": 6.78,
+          "var_12m": -50.1,
           "subtitulo": "Blockchain Proof of Stake",
-          "var_ytd": -60.73
+          "var_ytd": -61.18
         },
         {
           "id": "CRYPTO_DOGE",
@@ -15014,19 +15014,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.0502,
-          "open": 0.0497,
-          "high": 0.0514,
-          "low": 0.0491,
+          "precio": 0.0497,
+          "open": 0.0503,
+          "high": 0.0503,
+          "low": 0.0497,
           "moneda": "USD",
-          "cap_bursatil": 7902064640,
-          "ma50": 0.06,
+          "cap_bursatil": 7820399104,
+          "ma50": 0.05,
           "ma200": 0.07,
-          "var_1d": -0.12,
-          "var_1m": -11.15,
-          "var_12m": -49.4,
+          "var_1d": -0.78,
+          "var_1m": 5.97,
+          "var_12m": -50.05,
           "subtitulo": "Moneda Digital Memética",
-          "var_ytd": -57.2
+          "var_ytd": -57.63
         },
         {
           "id": "CRYPTO_USDT",
@@ -15036,16 +15036,16 @@
           "subtipo": "",
           "tipo": "market_asset",
           "precio": 0.9992,
-          "open": 0.9988,
-          "high": 1.0002,
-          "low": 0.9985,
+          "open": 0.9992,
+          "high": 0.9994,
+          "low": 0.9991,
           "moneda": "USD",
-          "cap_bursatil": 169778806784,
+          "cap_bursatil": 169770844160,
           "ma50": 1.0,
           "ma200": 1.0,
           "var_1d": -0.02,
-          "var_1m": 0.11,
-          "var_12m": -0.07,
+          "var_1m": 0.0,
+          "var_12m": -0.11,
           "subtitulo": "Stablecoin Dólar",
           "var_ytd": 0.08
         }
