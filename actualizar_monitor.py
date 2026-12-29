@@ -265,7 +265,7 @@ def fetch_dolar():
                     'venta': venta,
                     'moneda': 'ARS',
                     'fecha_actualizacion': item.get('fechaActualizacion', NOW_STR),
-                    'var_1d': var_1d_on if var_1d_on is not None else vars_dict['var_1d'],
+                    'var_1d': vars_dict['var_1d'],
                     'var_1m': vars_dict['var_1m'],
                     'var_12m': vars_dict['var_12m'],
                 })
@@ -370,7 +370,7 @@ def fetch_tasas_locales():
             'tem': tem,
             'precio': tna_val,
             'moneda': '%',
-            'var_1d': var_1d_on if var_1d_on is not None else vars_dict['var_1d'],
+            'var_1d': vars_dict['var_1d'],
             'var_1m': vars_dict['var_1m'],
             'var_12m': vars_dict['var_12m'],
             'subtitulo': subtitulo
