@@ -6,11 +6,11 @@
         "symbol": "AL29D",
         "nombre": "Bonar 2029 USD (AL29D)",
         "emisor": "República Argentina",
-        "tir": 10.78,
+        "tir": 10.66,
         "duration": 1.14,
         "dias_vto": 923,
-        "precio": 53.8,
-        "paridad": 89.24,
+        "precio": 53.87,
+        "paridad": 89.36,
         "cupon": 1.0,
         "ley": "Argentina"
       },
@@ -19,11 +19,11 @@
         "symbol": "GD29D",
         "nombre": "Global 2029 USD (GD29D)",
         "emisor": "República Argentina",
-        "tir": 9.43,
-        "duration": 1.15,
+        "tir": 9.21,
+        "duration": 1.16,
         "dias_vto": 923,
-        "precio": 54.6,
-        "paridad": 90.57,
+        "precio": 54.73,
+        "paridad": 90.79,
         "cupon": 1.0,
         "ley": "Nueva York"
       },
@@ -32,11 +32,11 @@
         "symbol": "AL30D",
         "nombre": "Bonar 2030 USD (AL30D)",
         "emisor": "República Argentina",
-        "tir": 13.56,
+        "tir": 13.6,
         "duration": 1.5,
         "dias_vto": 1288,
-        "precio": 53.19,
-        "paridad": 82.81,
+        "precio": 53.16,
+        "paridad": 82.77,
         "cupon": 0.75,
         "ley": "Argentina"
       },
@@ -45,11 +45,11 @@
         "symbol": "GD30D",
         "nombre": "Global 2030 USD (GD30D)",
         "emisor": "República Argentina",
-        "tir": 11.11,
-        "duration": 1.55,
+        "tir": 11.42,
+        "duration": 1.54,
         "dias_vto": 1288,
-        "precio": 55.1,
-        "paridad": 85.79,
+        "precio": 54.85,
+        "paridad": 85.4,
         "cupon": 0.75,
         "ley": "Nueva York"
       },
@@ -58,11 +58,11 @@
         "symbol": "AE38D",
         "nombre": "Bonar 2038 USD (AE38D)",
         "emisor": "República Argentina",
-        "tir": 13.82,
-        "duration": 3.78,
+        "tir": 13.96,
+        "duration": 3.76,
         "dias_vto": 4030,
-        "precio": 71.94,
-        "paridad": 70.27,
+        "precio": 71.58,
+        "paridad": 69.92,
         "cupon": 4.25,
         "ley": "Argentina"
       },
@@ -71,11 +71,11 @@
         "symbol": "GD38D",
         "nombre": "Global 2038 USD (GD38D)",
         "emisor": "República Argentina",
-        "tir": 11.69,
-        "duration": 3.97,
+        "tir": 11.88,
+        "duration": 3.95,
         "dias_vto": 4030,
-        "precio": 77.77,
-        "paridad": 75.97,
+        "precio": 77.2,
+        "paridad": 75.41,
         "cupon": 4.25,
         "ley": "Nueva York"
       },
@@ -84,11 +84,11 @@
         "symbol": "AL35D",
         "nombre": "Bonar 2035 USD (AL35D)",
         "emisor": "República Argentina",
-        "tir": 13.13,
-        "duration": 4.7,
+        "tir": 13.17,
+        "duration": 4.69,
         "dias_vto": 3114,
-        "precio": 69.0,
-        "paridad": 67.67,
+        "precio": 68.88,
+        "paridad": 67.56,
         "cupon": 3.62,
         "ley": "Argentina"
       },
@@ -97,11 +97,11 @@
         "symbol": "GD35D",
         "nombre": "Global 2035 USD (GD35D)",
         "emisor": "República Argentina",
-        "tir": 11.98,
-        "duration": 4.77,
+        "tir": 12.16,
+        "duration": 4.76,
         "dias_vto": 3114,
-        "precio": 72.64,
-        "paridad": 71.24,
+        "precio": 72.06,
+        "paridad": 70.68,
         "cupon": 3.62,
         "ley": "Nueva York"
       },
@@ -110,11 +110,11 @@
         "symbol": "AL41D",
         "nombre": "Bonar 2041 USD (AL41D)",
         "emisor": "República Argentina",
-        "tir": 12.49,
-        "duration": 5.0,
+        "tir": 12.82,
+        "duration": 4.95,
         "dias_vto": 5306,
-        "precio": 65.8,
-        "paridad": 64.72,
+        "precio": 64.79,
+        "paridad": 63.73,
         "cupon": 3.5,
         "ley": "Argentina"
       },
@@ -123,11 +123,11 @@
         "symbol": "GD41D",
         "nombre": "Global 2041 USD (GD41D)",
         "emisor": "República Argentina",
-        "tir": 11.65,
-        "duration": 5.12,
+        "tir": 11.81,
+        "duration": 5.09,
         "dias_vto": 5306,
-        "precio": 68.49,
-        "paridad": 67.37,
+        "precio": 67.97,
+        "paridad": 66.86,
         "cupon": 3.5,
         "ley": "Nueva York"
       },
@@ -136,11 +136,11 @@
         "symbol": "GD46D",
         "nombre": "Global 2046 USD (GD46D)",
         "emisor": "República Argentina",
-        "tir": 11.06,
-        "duration": 5.5,
+        "tir": 11.24,
+        "duration": 5.46,
         "dias_vto": 7132,
-        "precio": 63.95,
-        "paridad": 68.99,
+        "precio": 63.37,
+        "paridad": 68.37,
         "cupon": 3.5,
         "ley": "Nueva York"
       }
@@ -148,167 +148,167 @@
     "regresion": [
       {
         "x": 1.14,
-        "y": 10.73
+        "y": 10.68
       },
       {
         "x": 1.25,
-        "y": 10.98
+        "y": 10.95
       },
       {
         "x": 1.36,
-        "y": 11.22
+        "y": 11.21
       },
       {
-        "x": 1.48,
-        "y": 11.44
+        "x": 1.47,
+        "y": 11.45
       },
       {
-        "x": 1.59,
-        "y": 11.66
+        "x": 1.58,
+        "y": 11.68
       },
       {
-        "x": 1.7,
-        "y": 11.85
+        "x": 1.69,
+        "y": 11.89
       },
       {
-        "x": 1.81,
-        "y": 12.04
+        "x": 1.8,
+        "y": 12.1
       },
       {
         "x": 1.92,
-        "y": 12.21
-      },
-      {
-        "x": 2.03,
-        "y": 12.37
-      },
-      {
-        "x": 2.15,
-        "y": 12.52
-      },
-      {
-        "x": 2.26,
-        "y": 12.66
-      },
-      {
-        "x": 2.37,
-        "y": 12.78
-      },
-      {
-        "x": 2.48,
-        "y": 12.89
-      },
-      {
-        "x": 2.59,
-        "y": 12.99
-      },
-      {
-        "x": 2.71,
-        "y": 13.07
-      },
-      {
-        "x": 2.82,
-        "y": 13.15
-      },
-      {
-        "x": 2.93,
-        "y": 13.2
-      },
-      {
-        "x": 3.04,
-        "y": 13.25
-      },
-      {
-        "x": 3.15,
-        "y": 13.29
-      },
-      {
-        "x": 3.26,
-        "y": 13.31
-      },
-      {
-        "x": 3.38,
-        "y": 13.32
-      },
-      {
-        "x": 3.49,
-        "y": 13.31
-      },
-      {
-        "x": 3.6,
-        "y": 13.3
-      },
-      {
-        "x": 3.71,
-        "y": 13.27
-      },
-      {
-        "x": 3.82,
-        "y": 13.23
-      },
-      {
-        "x": 3.93,
-        "y": 13.17
-      },
-      {
-        "x": 4.05,
-        "y": 13.1
-      },
-      {
-        "x": 4.16,
-        "y": 13.02
-      },
-      {
-        "x": 4.27,
-        "y": 12.93
-      },
-      {
-        "x": 4.38,
-        "y": 12.83
-      },
-      {
-        "x": 4.49,
-        "y": 12.71
-      },
-      {
-        "x": 4.61,
-        "y": 12.58
-      },
-      {
-        "x": 4.72,
-        "y": 12.44
-      },
-      {
-        "x": 4.83,
         "y": 12.28
       },
       {
-        "x": 4.94,
-        "y": 12.11
+        "x": 2.03,
+        "y": 12.46
       },
       {
-        "x": 5.05,
-        "y": 11.93
+        "x": 2.14,
+        "y": 12.62
       },
       {
-        "x": 5.16,
-        "y": 11.74
+        "x": 2.25,
+        "y": 12.77
       },
       {
-        "x": 5.28,
-        "y": 11.53
+        "x": 2.36,
+        "y": 12.9
       },
       {
-        "x": 5.39,
-        "y": 11.31
+        "x": 2.47,
+        "y": 13.03
       },
       {
-        "x": 5.5,
-        "y": 11.08
+        "x": 2.58,
+        "y": 13.13
+      },
+      {
+        "x": 2.69,
+        "y": 13.23
+      },
+      {
+        "x": 2.8,
+        "y": 13.31
+      },
+      {
+        "x": 2.91,
+        "y": 13.38
+      },
+      {
+        "x": 3.02,
+        "y": 13.43
+      },
+      {
+        "x": 3.13,
+        "y": 13.47
+      },
+      {
+        "x": 3.24,
+        "y": 13.5
+      },
+      {
+        "x": 3.36,
+        "y": 13.51
+      },
+      {
+        "x": 3.47,
+        "y": 13.51
+      },
+      {
+        "x": 3.58,
+        "y": 13.5
+      },
+      {
+        "x": 3.69,
+        "y": 13.48
+      },
+      {
+        "x": 3.8,
+        "y": 13.44
+      },
+      {
+        "x": 3.91,
+        "y": 13.38
+      },
+      {
+        "x": 4.02,
+        "y": 13.32
+      },
+      {
+        "x": 4.13,
+        "y": 13.24
+      },
+      {
+        "x": 4.24,
+        "y": 13.14
+      },
+      {
+        "x": 4.35,
+        "y": 13.04
+      },
+      {
+        "x": 4.46,
+        "y": 12.92
+      },
+      {
+        "x": 4.57,
+        "y": 12.78
+      },
+      {
+        "x": 4.68,
+        "y": 12.64
+      },
+      {
+        "x": 4.8,
+        "y": 12.48
+      },
+      {
+        "x": 4.91,
+        "y": 12.3
+      },
+      {
+        "x": 5.02,
+        "y": 12.12
+      },
+      {
+        "x": 5.13,
+        "y": 11.91
+      },
+      {
+        "x": 5.24,
+        "y": 11.7
+      },
+      {
+        "x": 5.35,
+        "y": 11.47
+      },
+      {
+        "x": 5.46,
+        "y": 11.23
       }
     ],
     "modelo_seleccionado": "Cuadrática",
-    "r2_score": 0.4394
+    "r2_score": 0.475
   },
   "bonos_cer": {
     "puntos": [
@@ -330,11 +330,11 @@
         "symbol": "TZXA7",
         "nombre": "Boncer Cero Cupón Abr-2027 (TZXA7)",
         "emisor": "República Argentina",
-        "tir": 6.94,
+        "tir": 6.7,
         "duration": 0.31,
         "dias_vto": 121,
-        "precio": 133.4,
-        "paridad": 97.8,
+        "precio": 133.5,
+        "paridad": 97.87,
         "cupon": 0.0,
         "ley": "Argentina"
       },
@@ -343,11 +343,11 @@
         "symbol": "TZXY7",
         "nombre": "Boncer Cero Cupón May-2027 (TZXY7)",
         "emisor": "República Argentina",
-        "tir": 7.29,
+        "tir": 7.09,
         "duration": 0.39,
         "dias_vto": 152,
-        "precio": 130.9,
-        "paridad": 97.11,
+        "precio": 131.0,
+        "paridad": 97.19,
         "cupon": 0.0,
         "ley": "Argentina"
       },
@@ -356,11 +356,11 @@
         "symbol": "TZX27",
         "nombre": "Boncer Cero Cupón Jun-2027 (TZX27)",
         "emisor": "República Argentina",
-        "tir": 6.56,
+        "tir": 6.96,
         "duration": 0.47,
         "dias_vto": 182,
-        "precio": 429.9,
-        "paridad": 96.88,
+        "precio": 429.1,
+        "paridad": 96.7,
         "cupon": 0.0,
         "ley": "Argentina"
       },
@@ -369,11 +369,11 @@
         "symbol": "TZXS7",
         "nombre": "Boncer Cero Cupón Sep-2027 (TZXS7)",
         "emisor": "República Argentina",
-        "tir": 8.09,
+        "tir": 8.28,
         "duration": 0.69,
         "dias_vto": 274,
-        "precio": 116.0,
-        "paridad": 94.33,
+        "precio": 115.85,
+        "paridad": 94.2,
         "cupon": 0.0,
         "ley": "Argentina"
       },
@@ -382,11 +382,11 @@
         "symbol": "TZXO7",
         "nombre": "Boncer Cero Cupón Oct-2027 (TZXO7)",
         "emisor": "República Argentina",
-        "tir": 8.68,
+        "tir": 8.74,
         "duration": 0.76,
         "dias_vto": 303,
-        "precio": 104.85,
-        "paridad": 93.33,
+        "precio": 104.8,
+        "paridad": 93.28,
         "cupon": 0.0,
         "ley": "Argentina"
       },
@@ -395,11 +395,11 @@
         "symbol": "TZXD7",
         "nombre": "Boncer Cero Cupón Dic-2027 (TZXD7)",
         "emisor": "República Argentina",
-        "tir": 10.81,
-        "duration": 0.87,
+        "tir": 11.03,
+        "duration": 0.86,
         "dias_vto": 350,
-        "precio": 297.3,
-        "paridad": 90.62,
+        "precio": 296.75,
+        "paridad": 90.46,
         "cupon": 0.0,
         "ley": "Argentina"
       },
@@ -408,11 +408,11 @@
         "symbol": "TX28",
         "nombre": "Boncer 2028 (TX28)",
         "emisor": "República Argentina",
-        "tir": 10.17,
-        "duration": 1.02,
+        "tir": 11.56,
+        "duration": 1.01,
         "dias_vto": 680,
-        "precio": 1460.0,
-        "paridad": 92.24,
+        "precio": 1440.5,
+        "paridad": 91.01,
         "cupon": 2.25,
         "ley": "Argentina"
       },
@@ -434,11 +434,11 @@
         "symbol": "TZX28",
         "nombre": "Boncer Cero Cupón Jun-2028 (TZX28)",
         "emisor": "República Argentina",
-        "tir": 12.27,
-        "duration": 1.34,
+        "tir": 12.4,
+        "duration": 1.33,
         "dias_vto": 548,
-        "precio": 373.0,
-        "paridad": 84.06,
+        "precio": 372.35,
+        "paridad": 83.91,
         "cupon": 0.0,
         "ley": "Argentina"
       },
@@ -447,11 +447,11 @@
         "symbol": "TZXS8",
         "nombre": "Boncer Cero Cupón Sep-2028 (TZXS8)",
         "emisor": "República Argentina",
-        "tir": 12.11,
+        "tir": 12.33,
         "duration": 1.56,
         "dias_vto": 639,
-        "precio": 100.7,
-        "paridad": 81.88,
+        "precio": 100.35,
+        "paridad": 81.6,
         "cupon": 0.0,
         "ley": "Argentina"
       },
@@ -473,11 +473,11 @@
         "symbol": "TZXM9",
         "nombre": "Boncer Cero Cupón Mar-2029 (TZXM9)",
         "emisor": "República Argentina",
-        "tir": 11.18,
+        "tir": 10.87,
         "duration": 2.02,
         "dias_vto": 819,
-        "precio": 96.99,
-        "paridad": 78.87,
+        "precio": 97.58,
+        "paridad": 79.35,
         "cupon": 0.0,
         "ley": "Argentina"
       },
@@ -486,11 +486,11 @@
         "symbol": "TX31",
         "nombre": "Boncer 2031 (TX31)",
         "emisor": "República Argentina",
-        "tir": 13.96,
-        "duration": 2.2,
+        "tir": 14.13,
+        "duration": 2.19,
         "dias_vto": 1797,
-        "precio": 1464.0,
-        "paridad": 77.08,
+        "precio": 1459.0,
+        "paridad": 76.81,
         "cupon": 2.5,
         "ley": "Argentina"
       },
@@ -499,11 +499,11 @@
         "symbol": "DICP",
         "nombre": "Discount en Pesos CER (DICP)",
         "emisor": "República Argentina",
-        "tir": 12.85,
-        "duration": 2.58,
+        "tir": 12.9,
+        "duration": 2.57,
         "dias_vto": 2560,
-        "precio": 49890.0,
-        "paridad": 83.29,
+        "precio": 49825.0,
+        "paridad": 83.18,
         "cupon": 5.83,
         "ley": "Argentina"
       },
@@ -512,11 +512,11 @@
         "symbol": "PARP",
         "nombre": "Par en Pesos CER (PARP)",
         "emisor": "República Argentina",
-        "tir": 13.08,
+        "tir": 13.01,
         "duration": 5.6,
         "dias_vto": 4384,
-        "precio": 32205.0,
-        "paridad": 52.47,
+        "precio": 32320.0,
+        "paridad": 52.66,
         "cupon": 3.11,
         "ley": "Argentina"
       },
@@ -525,11 +525,11 @@
         "symbol": "CUAP",
         "nombre": "Cuasipar en Pesos CER (CUAP)",
         "emisor": "República Argentina",
-        "tir": 11.44,
-        "duration": 8.62,
+        "tir": 11.25,
+        "duration": 8.67,
         "dias_vto": 6943,
-        "precio": 40000.0,
-        "paridad": 46.37,
+        "precio": 40600.0,
+        "paridad": 47.07,
         "cupon": 3.31,
         "ley": "Argentina"
       }
@@ -537,167 +537,167 @@
     "regresion": [
       {
         "x": 0.23,
-        "y": 7.58
+        "y": 7.75
       },
       {
         "x": 0.45,
-        "y": 8.24
+        "y": 8.41
       },
       {
         "x": 0.66,
-        "y": 8.87
+        "y": 9.04
       },
       {
         "x": 0.88,
-        "y": 9.48
+        "y": 9.64
       },
       {
-        "x": 1.09,
-        "y": 10.05
+        "x": 1.1,
+        "y": 10.21
       },
       {
         "x": 1.31,
-        "y": 10.59
+        "y": 10.74
       },
       {
-        "x": 1.52,
-        "y": 11.1
+        "x": 1.53,
+        "y": 11.25
       },
       {
         "x": 1.74,
-        "y": 11.58
+        "y": 11.72
       },
       {
-        "x": 1.95,
-        "y": 12.03
+        "x": 1.96,
+        "y": 12.17
       },
       {
-        "x": 2.17,
-        "y": 12.45
+        "x": 2.18,
+        "y": 12.58
       },
       {
-        "x": 2.38,
-        "y": 12.84
+        "x": 2.39,
+        "y": 12.96
       },
       {
-        "x": 2.6,
-        "y": 13.19
+        "x": 2.61,
+        "y": 13.31
       },
       {
-        "x": 2.81,
-        "y": 13.52
+        "x": 2.83,
+        "y": 13.63
       },
       {
-        "x": 3.03,
-        "y": 13.81
+        "x": 3.04,
+        "y": 13.92
       },
       {
-        "x": 3.24,
-        "y": 14.08
+        "x": 3.26,
+        "y": 14.17
       },
       {
-        "x": 3.46,
-        "y": 14.31
+        "x": 3.48,
+        "y": 14.4
       },
       {
-        "x": 3.67,
-        "y": 14.52
+        "x": 3.69,
+        "y": 14.59
       },
       {
-        "x": 3.89,
-        "y": 14.69
+        "x": 3.91,
+        "y": 14.76
       },
       {
-        "x": 4.1,
-        "y": 14.83
+        "x": 4.13,
+        "y": 14.89
       },
       {
-        "x": 4.32,
-        "y": 14.95
+        "x": 4.34,
+        "y": 14.99
       },
       {
-        "x": 4.53,
-        "y": 15.03
+        "x": 4.56,
+        "y": 15.07
       },
       {
-        "x": 4.75,
-        "y": 15.08
+        "x": 4.77,
+        "y": 15.11
       },
       {
-        "x": 4.96,
-        "y": 15.1
+        "x": 4.99,
+        "y": 15.11
       },
       {
-        "x": 5.18,
+        "x": 5.21,
         "y": 15.09
       },
       {
-        "x": 5.39,
+        "x": 5.42,
         "y": 15.04
       },
       {
-        "x": 5.61,
-        "y": 14.97
+        "x": 5.64,
+        "y": 14.95
       },
       {
-        "x": 5.82,
-        "y": 14.87
+        "x": 5.86,
+        "y": 14.84
       },
       {
-        "x": 6.04,
-        "y": 14.74
+        "x": 6.07,
+        "y": 14.69
       },
       {
-        "x": 6.25,
-        "y": 14.57
+        "x": 6.29,
+        "y": 14.52
       },
       {
-        "x": 6.47,
-        "y": 14.38
+        "x": 6.51,
+        "y": 14.31
       },
       {
-        "x": 6.68,
-        "y": 14.15
+        "x": 6.72,
+        "y": 14.07
       },
       {
-        "x": 6.9,
-        "y": 13.89
+        "x": 6.94,
+        "y": 13.8
       },
       {
-        "x": 7.11,
-        "y": 13.61
+        "x": 7.16,
+        "y": 13.5
       },
       {
-        "x": 7.33,
-        "y": 13.29
+        "x": 7.37,
+        "y": 13.17
       },
       {
-        "x": 7.54,
-        "y": 12.94
+        "x": 7.59,
+        "y": 12.8
       },
       {
-        "x": 7.76,
-        "y": 12.56
+        "x": 7.8,
+        "y": 12.41
       },
       {
-        "x": 7.97,
-        "y": 12.15
+        "x": 8.02,
+        "y": 11.98
       },
       {
-        "x": 8.19,
-        "y": 11.71
+        "x": 8.24,
+        "y": 11.53
       },
       {
-        "x": 8.4,
-        "y": 11.24
+        "x": 8.45,
+        "y": 11.04
       },
       {
-        "x": 8.62,
-        "y": 10.74
+        "x": 8.67,
+        "y": 10.52
       }
     ],
     "modelo_seleccionado": "Cuadrática",
-    "r2_score": 0.7622
+    "r2_score": 0.7137
   },
   "lecaps": {
     "puntos": [
@@ -706,11 +706,11 @@
         "symbol": "T15E7",
         "nombre": "BONCAP Vto. 15/01/2027 (T15E7)",
         "emisor": "República Argentina",
-        "tir": 30.65,
+        "tir": 29.29,
         "duration": 0.03,
         "dias_vto": 16,
-        "precio": 159.23,
-        "paridad": 99.64,
+        "precio": 159.3,
+        "paridad": 99.68,
         "cupon": 27.57,
         "ley": "Argentina"
       },
@@ -719,11 +719,11 @@
         "symbol": "T30A7",
         "nombre": "BONCAP Vto. 30/04/2027 (T30A7)",
         "emisor": "República Argentina",
-        "tir": 30.04,
-        "duration": 0.25,
+        "tir": 29.59,
+        "duration": 0.26,
         "dias_vto": 121,
-        "precio": 144.22,
-        "paridad": 99.74,
+        "precio": 144.38,
+        "paridad": 99.85,
         "cupon": 35.28,
         "ley": "Argentina"
       },
@@ -732,11 +732,11 @@
         "symbol": "T31Y7",
         "nombre": "BONCAP Vto. 31/05/2027 (T31Y7)",
         "emisor": "República Argentina",
-        "tir": 29.49,
+        "tir": 29.26,
         "duration": 0.32,
         "dias_vto": 152,
-        "precio": 136.1,
-        "paridad": 99.52,
+        "precio": 136.2,
+        "paridad": 99.59,
         "cupon": 32.92,
         "ley": "Argentina"
       },
@@ -745,11 +745,11 @@
         "symbol": "T30J7",
         "nombre": "BONCAP Vto. 30/06/2027 (T30J7)",
         "emisor": "República Argentina",
-        "tir": 30.39,
+        "tir": 29.68,
         "duration": 0.38,
         "dias_vto": 182,
-        "precio": 136.7,
-        "paridad": 99.94,
+        "precio": 137.07,
+        "paridad": 100.21,
         "cupon": 35.75,
         "ley": "Argentina"
       },
@@ -758,11 +758,11 @@
         "symbol": "TY30P",
         "nombre": "Bono Tasa Fija Mayo 2030 (TY30P)",
         "emisor": "República Argentina",
-        "tir": 31.6,
-        "duration": 2.0,
+        "tir": 31.54,
+        "duration": 2.01,
         "dias_vto": 1247,
-        "precio": 102.5,
-        "paridad": 100.04,
+        "precio": 102.6,
+        "paridad": 100.14,
         "cupon": 29.5,
         "ley": "Argentina"
       }
@@ -770,167 +770,167 @@
     "regresion": [
       {
         "x": 16.0,
-        "y": 30.54
+        "y": 29.29
       },
       {
         "x": 47.56,
-        "y": 30.4
+        "y": 29.34
       },
       {
         "x": 79.13,
-        "y": 30.27
+        "y": 29.39
       },
       {
         "x": 110.69,
-        "y": 30.15
+        "y": 29.44
       },
       {
         "x": 142.26,
-        "y": 30.04
-      },
-      {
-        "x": 173.82,
-        "y": 29.93
-      },
-      {
-        "x": 205.38,
-        "y": 29.84
-      },
-      {
-        "x": 236.95,
-        "y": 29.75
-      },
-      {
-        "x": 268.51,
-        "y": 29.67
-      },
-      {
-        "x": 300.08,
-        "y": 29.6
-      },
-      {
-        "x": 331.64,
-        "y": 29.54
-      },
-      {
-        "x": 363.21,
         "y": 29.49
       },
       {
-        "x": 394.77,
-        "y": 29.45
+        "x": 173.82,
+        "y": 29.54
       },
       {
-        "x": 426.33,
-        "y": 29.41
+        "x": 205.38,
+        "y": 29.6
       },
       {
-        "x": 457.9,
-        "y": 29.39
+        "x": 236.95,
+        "y": 29.65
       },
       {
-        "x": 489.46,
-        "y": 29.37
+        "x": 268.51,
+        "y": 29.7
       },
       {
-        "x": 521.03,
-        "y": 29.36
+        "x": 300.08,
+        "y": 29.75
       },
       {
-        "x": 552.59,
-        "y": 29.37
+        "x": 331.64,
+        "y": 29.81
       },
       {
-        "x": 584.15,
-        "y": 29.37
-      },
-      {
-        "x": 615.72,
-        "y": 29.39
-      },
-      {
-        "x": 647.28,
-        "y": 29.42
-      },
-      {
-        "x": 678.85,
-        "y": 29.46
-      },
-      {
-        "x": 710.41,
-        "y": 29.5
-      },
-      {
-        "x": 741.97,
-        "y": 29.55
-      },
-      {
-        "x": 773.54,
-        "y": 29.62
-      },
-      {
-        "x": 805.1,
-        "y": 29.69
-      },
-      {
-        "x": 836.67,
-        "y": 29.77
-      },
-      {
-        "x": 868.23,
+        "x": 363.21,
         "y": 29.86
       },
       {
-        "x": 899.79,
-        "y": 29.95
+        "x": 394.77,
+        "y": 29.91
       },
       {
-        "x": 931.36,
-        "y": 30.06
+        "x": 426.33,
+        "y": 29.97
       },
       {
-        "x": 962.92,
-        "y": 30.17
+        "x": 457.9,
+        "y": 30.02
       },
       {
-        "x": 994.49,
+        "x": 489.46,
+        "y": 30.08
+      },
+      {
+        "x": 521.03,
+        "y": 30.13
+      },
+      {
+        "x": 552.59,
+        "y": 30.19
+      },
+      {
+        "x": 584.15,
+        "y": 30.25
+      },
+      {
+        "x": 615.72,
         "y": 30.3
       },
       {
-        "x": 1026.05,
-        "y": 30.43
+        "x": 647.28,
+        "y": 30.36
       },
       {
-        "x": 1057.62,
-        "y": 30.57
+        "x": 678.85,
+        "y": 30.42
       },
       {
-        "x": 1089.18,
+        "x": 710.41,
+        "y": 30.48
+      },
+      {
+        "x": 741.97,
+        "y": 30.54
+      },
+      {
+        "x": 773.54,
+        "y": 30.6
+      },
+      {
+        "x": 805.1,
+        "y": 30.66
+      },
+      {
+        "x": 836.67,
         "y": 30.72
       },
       {
+        "x": 868.23,
+        "y": 30.78
+      },
+      {
+        "x": 899.79,
+        "y": 30.84
+      },
+      {
+        "x": 931.36,
+        "y": 30.9
+      },
+      {
+        "x": 962.92,
+        "y": 30.96
+      },
+      {
+        "x": 994.49,
+        "y": 31.02
+      },
+      {
+        "x": 1026.05,
+        "y": 31.09
+      },
+      {
+        "x": 1057.62,
+        "y": 31.15
+      },
+      {
+        "x": 1089.18,
+        "y": 31.21
+      },
+      {
         "x": 1120.74,
-        "y": 30.88
+        "y": 31.28
       },
       {
         "x": 1152.31,
-        "y": 31.05
+        "y": 31.34
       },
       {
         "x": 1183.87,
-        "y": 31.22
-      },
-      {
-        "x": 1215.44,
         "y": 31.41
       },
       {
+        "x": 1215.44,
+        "y": 31.47
+      },
+      {
         "x": 1247.0,
-        "y": 31.6
+        "y": 31.54
       }
     ],
     "modelo_seleccionado": "Cuadrática",
-    "r2_score": 0.7905
+    "r2_score": 0.9739
   },
   "tamar_badlar": {
     "puntos": [
@@ -939,11 +939,11 @@
         "symbol": "TMF27",
         "nombre": "Bono TAMAR Feb-2027 (TMF27)",
         "emisor": "República Argentina",
-        "tir": 30.4,
+        "tir": 29.65,
         "duration": 0.12,
         "dias_vto": 58,
-        "precio": 132.03,
-        "paridad": 99.98,
+        "precio": 132.15,
+        "paridad": 100.07,
         "cupon": 30.95,
         "ley": "Argentina"
       },
@@ -952,11 +952,11 @@
         "symbol": "TML27",
         "nombre": "Bono TAMAR Jul-2027 (TML27)",
         "emisor": "República Argentina",
-        "tir": 32.78,
+        "tir": 32.68,
         "duration": 0.44,
         "dias_vto": 212,
-        "precio": 116.6,
-        "paridad": 99.41,
+        "precio": 116.65,
+        "paridad": 99.45,
         "cupon": 32.39,
         "ley": "Argentina"
       },
@@ -965,11 +965,11 @@
         "symbol": "TMG27",
         "nombre": "Bono TAMAR Ago-2027 (TMG27)",
         "emisor": "República Argentina",
-        "tir": 33.37,
+        "tir": 33.13,
         "duration": 0.5,
         "dias_vto": 244,
-        "precio": 126.0,
-        "paridad": 98.5,
+        "precio": 126.15,
+        "paridad": 98.61,
         "cupon": 32.31,
         "ley": "Argentina"
       },
@@ -978,11 +978,11 @@
         "symbol": "TMF28",
         "nombre": "Bono TAMAR Feb-2028 (TMF28)",
         "emisor": "República Argentina",
-        "tir": 41.57,
+        "tir": 40.13,
         "duration": 0.82,
         "dias_vto": 422,
-        "precio": 118.1,
-        "paridad": 91.47,
+        "precio": 119.5,
+        "paridad": 92.55,
         "cupon": 39.03,
         "ley": "Argentina"
       },
@@ -991,11 +991,11 @@
         "symbol": "BDC28",
         "nombre": "Ciudad de Bs As Badlar 2028 (BDC28)",
         "emisor": "República Argentina",
-        "tir": 34.16,
-        "duration": 0.92,
+        "tir": 30.86,
+        "duration": 0.93,
         "dias_vto": 419,
-        "precio": 99.3,
-        "paridad": 96.61,
+        "precio": 101.8,
+        "paridad": 99.04,
         "cupon": 28.78,
         "ley": "CABA"
       },
@@ -1004,11 +1004,11 @@
         "symbol": "TXMJ8",
         "nombre": "Bono Dual TAMAR/CER Jun-2028 (TXMJ8)",
         "emisor": "República Argentina",
-        "tir": 40.56,
-        "duration": 1.07,
+        "tir": 40.91,
+        "duration": 1.06,
         "dias_vto": 548,
-        "precio": 107.05,
-        "paridad": 86.99,
+        "precio": 106.65,
+        "paridad": 86.67,
         "cupon": 38.53,
         "ley": "Argentina"
       },
@@ -1017,11 +1017,11 @@
         "symbol": "TMG28",
         "nombre": "Bono TAMAR Ago-2028 (TMG28)",
         "emisor": "República Argentina",
-        "tir": 44.13,
+        "tir": 44.05,
         "duration": 1.16,
         "dias_vto": 610,
-        "precio": 112.1,
-        "paridad": 85.97,
+        "precio": 112.2,
+        "paridad": 86.05,
         "cupon": 39.61,
         "ley": "Argentina"
       },
@@ -1030,11 +1030,11 @@
         "symbol": "TXMD8",
         "nombre": "Bono Dual TAMAR/CER Dic-2028 (TXMD8)",
         "emisor": "República Argentina",
-        "tir": 42.83,
+        "tir": 42.87,
         "duration": 1.37,
         "dias_vto": 716,
-        "precio": 98.85,
-        "paridad": 81.26,
+        "precio": 98.8,
+        "paridad": 81.22,
         "cupon": 39.17,
         "ley": "Argentina"
       },
@@ -1043,11 +1043,11 @@
         "symbol": "TXMJ9",
         "nombre": "Bono Dual TAMAR/CER Jun-2029 (TXMJ9)",
         "emisor": "República Argentina",
-        "tir": 37.43,
-        "duration": 1.82,
+        "tir": 37.76,
+        "duration": 1.81,
         "dias_vto": 912,
-        "precio": 97.98,
-        "paridad": 78.65,
+        "precio": 97.4,
+        "paridad": 78.18,
         "cupon": 35.27,
         "ley": "Argentina"
       },
@@ -1056,11 +1056,11 @@
         "symbol": "TXMD9",
         "nombre": "Bono Dual TAMAR/CER Dic-2029 (TXMD9)",
         "emisor": "República Argentina",
-        "tir": 42.2,
+        "tir": 42.46,
         "duration": 2.08,
         "dias_vto": 1080,
-        "precio": 92.55,
-        "paridad": 73.79,
+        "precio": 92.06,
+        "paridad": 73.4,
         "cupon": 40.07,
         "ley": "Argentina"
       },
@@ -1069,11 +1069,11 @@
         "symbol": "TXMJ0",
         "nombre": "Bono Dual TAMAR/CER Jun-2030 (TXMJ0)",
         "emisor": "República Argentina",
-        "tir": 41.71,
-        "duration": 2.47,
+        "tir": 41.86,
+        "duration": 2.46,
         "dias_vto": 1276,
-        "precio": 90.05,
-        "paridad": 70.47,
+        "precio": 89.7,
+        "paridad": 70.2,
         "cupon": 40.02,
         "ley": "Argentina"
       }
@@ -1081,167 +1081,167 @@
     "regresion": [
       {
         "x": 0.12,
-        "y": 29.79
+        "y": 29.08
       },
       {
         "x": 0.18,
-        "y": 30.66
+        "y": 29.92
       },
       {
         "x": 0.24,
-        "y": 31.49
+        "y": 30.74
       },
       {
         "x": 0.3,
-        "y": 32.29
+        "y": 31.53
       },
       {
         "x": 0.36,
-        "y": 33.06
+        "y": 32.3
       },
       {
         "x": 0.42,
-        "y": 33.79
+        "y": 33.03
       },
       {
         "x": 0.48,
-        "y": 34.5
+        "y": 33.73
       },
       {
         "x": 0.54,
-        "y": 35.18
+        "y": 34.41
       },
       {
         "x": 0.6,
-        "y": 35.82
+        "y": 35.06
       },
       {
         "x": 0.66,
-        "y": 36.44
+        "y": 35.68
       },
       {
         "x": 0.72,
-        "y": 37.02
+        "y": 36.27
       },
       {
         "x": 0.78,
-        "y": 37.57
+        "y": 36.83
       },
       {
         "x": 0.84,
-        "y": 38.09
+        "y": 37.37
       },
       {
         "x": 0.9,
-        "y": 38.58
+        "y": 37.87
       },
       {
         "x": 0.96,
-        "y": 39.04
+        "y": 38.35
       },
       {
         "x": 1.02,
-        "y": 39.47
+        "y": 38.8
       },
       {
         "x": 1.08,
-        "y": 39.87
+        "y": 39.22
       },
       {
         "x": 1.14,
-        "y": 40.23
+        "y": 39.61
       },
       {
         "x": 1.2,
-        "y": 40.57
+        "y": 39.97
       },
       {
         "x": 1.26,
-        "y": 40.87
+        "y": 40.31
       },
       {
-        "x": 1.33,
+        "x": 1.32,
+        "y": 40.61
+      },
+      {
+        "x": 1.38,
+        "y": 40.89
+      },
+      {
+        "x": 1.44,
         "y": 41.14
       },
       {
-        "x": 1.39,
-        "y": 41.39
+        "x": 1.5,
+        "y": 41.36
       },
       {
-        "x": 1.45,
-        "y": 41.6
+        "x": 1.56,
+        "y": 41.55
       },
       {
-        "x": 1.51,
-        "y": 41.78
+        "x": 1.62,
+        "y": 41.72
       },
       {
-        "x": 1.57,
-        "y": 41.93
+        "x": 1.68,
+        "y": 41.85
       },
       {
-        "x": 1.63,
+        "x": 1.74,
+        "y": 41.96
+      },
+      {
+        "x": 1.8,
         "y": 42.04
       },
       {
-        "x": 1.69,
-        "y": 42.13
+        "x": 1.86,
+        "y": 42.09
       },
       {
-        "x": 1.75,
-        "y": 42.19
+        "x": 1.92,
+        "y": 42.11
       },
       {
-        "x": 1.81,
-        "y": 42.21
-      },
-      {
-        "x": 1.87,
-        "y": 42.2
-      },
-      {
-        "x": 1.93,
-        "y": 42.17
-      },
-      {
-        "x": 1.99,
+        "x": 1.98,
         "y": 42.1
       },
       {
-        "x": 2.05,
+        "x": 2.04,
+        "y": 42.06
+      },
+      {
+        "x": 2.1,
         "y": 42.0
       },
       {
-        "x": 2.11,
-        "y": 41.87
+        "x": 2.16,
+        "y": 41.91
       },
       {
-        "x": 2.17,
-        "y": 41.71
+        "x": 2.22,
+        "y": 41.79
       },
       {
-        "x": 2.23,
-        "y": 41.51
+        "x": 2.28,
+        "y": 41.64
       },
       {
-        "x": 2.29,
-        "y": 41.29
+        "x": 2.34,
+        "y": 41.46
       },
       {
-        "x": 2.35,
-        "y": 41.03
+        "x": 2.4,
+        "y": 41.25
       },
       {
-        "x": 2.41,
-        "y": 40.75
-      },
-      {
-        "x": 2.47,
-        "y": 40.43
+        "x": 2.46,
+        "y": 41.02
       }
     ],
     "modelo_seleccionado": "Cuadrática",
-    "r2_score": 0.6562
+    "r2_score": 0.6153
   },
   "dolar_linked": {
     "puntos": [
@@ -1250,11 +1250,11 @@
         "symbol": "D31M7",
         "nombre": "Bono Dólar Linked Mar-2027 (D31M7)",
         "emisor": "República Argentina",
-        "tir": 5.69,
+        "tir": 5.4,
         "duration": 0.24,
         "dias_vto": 91,
-        "precio": 160690.0,
-        "paridad": 98.63,
+        "precio": 160800.0,
+        "paridad": 98.7,
         "cupon": 0.0,
         "ley": "Argentina"
       },
@@ -1276,11 +1276,11 @@
         "symbol": "TZV27",
         "nombre": "Bono Dólar Linked Jun-2027 (TZV27)",
         "emisor": "República Argentina",
-        "tir": 3.7,
+        "tir": 4.94,
         "duration": 0.48,
         "dias_vto": 182,
-        "precio": 160000.0,
-        "paridad": 98.21,
+        "precio": 159050.0,
+        "paridad": 97.62,
         "cupon": 0.0,
         "ley": "Argentina"
       },
@@ -1289,11 +1289,11 @@
         "symbol": "TZV28",
         "nombre": "Bono Dólar Linked Jun-2028 (TZV28)",
         "emisor": "República Argentina",
-        "tir": 13.52,
+        "tir": 13.92,
         "duration": 1.32,
         "dias_vto": 548,
-        "precio": 134700.0,
-        "paridad": 82.68,
+        "precio": 134000.0,
+        "paridad": 82.25,
         "cupon": 0.0,
         "ley": "Argentina"
       },
@@ -1302,11 +1302,11 @@
         "symbol": "TZVD8",
         "nombre": "Bono Dólar Linked Dic-2028 (TZVD8)",
         "emisor": "República Argentina",
-        "tir": 14.02,
-        "duration": 1.72,
+        "tir": 14.47,
+        "duration": 1.71,
         "dias_vto": 716,
-        "precio": 125990.0,
-        "paridad": 77.33,
+        "precio": 125020.0,
+        "paridad": 76.74,
         "cupon": 0.0,
         "ley": "Argentina"
       }
@@ -1314,193 +1314,180 @@
     "regresion": [
       {
         "x": 0.24,
-        "y": 3.67
+        "y": 3.68
       },
       {
         "x": 0.28,
-        "y": 3.97
+        "y": 4.06
       },
       {
         "x": 0.32,
-        "y": 4.26
+        "y": 4.43
       },
       {
         "x": 0.35,
-        "y": 4.56
+        "y": 4.8
       },
       {
         "x": 0.39,
-        "y": 4.86
+        "y": 5.17
       },
       {
         "x": 0.43,
-        "y": 5.15
+        "y": 5.53
       },
       {
         "x": 0.47,
-        "y": 5.45
+        "y": 5.88
       },
       {
-        "x": 0.51,
-        "y": 5.74
+        "x": 0.5,
+        "y": 6.24
       },
       {
         "x": 0.54,
-        "y": 6.03
+        "y": 6.58
       },
       {
         "x": 0.58,
-        "y": 6.33
+        "y": 6.93
       },
       {
         "x": 0.62,
-        "y": 6.62
+        "y": 7.26
       },
       {
-        "x": 0.66,
-        "y": 6.91
+        "x": 0.65,
+        "y": 7.6
       },
       {
-        "x": 0.7,
-        "y": 7.2
+        "x": 0.69,
+        "y": 7.93
       },
       {
         "x": 0.73,
-        "y": 7.49
+        "y": 8.25
       },
       {
         "x": 0.77,
-        "y": 7.78
+        "y": 8.57
       },
       {
         "x": 0.81,
-        "y": 8.07
+        "y": 8.88
       },
       {
-        "x": 0.85,
-        "y": 8.36
+        "x": 0.84,
+        "y": 9.2
       },
       {
-        "x": 0.89,
-        "y": 8.65
+        "x": 0.88,
+        "y": 9.5
       },
       {
         "x": 0.92,
-        "y": 8.94
-      },
-      {
-        "x": 0.96,
-        "y": 9.22
-      },
-      {
-        "x": 1.0,
-        "y": 9.51
-      },
-      {
-        "x": 1.04,
         "y": 9.8
       },
       {
+        "x": 0.96,
+        "y": 10.1
+      },
+      {
+        "x": 0.99,
+        "y": 10.39
+      },
+      {
+        "x": 1.03,
+        "y": 10.68
+      },
+      {
         "x": 1.07,
-        "y": 10.08
+        "y": 10.96
       },
       {
         "x": 1.11,
-        "y": 10.37
+        "y": 11.24
       },
       {
-        "x": 1.15,
-        "y": 10.65
+        "x": 1.14,
+        "y": 11.52
       },
       {
-        "x": 1.19,
-        "y": 10.93
-      },
-      {
-        "x": 1.23,
-        "y": 11.21
-      },
-      {
-        "x": 1.26,
-        "y": 11.5
-      },
-      {
-        "x": 1.3,
+        "x": 1.18,
         "y": 11.78
       },
       {
-        "x": 1.34,
-        "y": 12.06
+        "x": 1.22,
+        "y": 12.05
       },
       {
-        "x": 1.38,
-        "y": 12.34
+        "x": 1.26,
+        "y": 12.31
       },
       {
-        "x": 1.42,
-        "y": 12.62
+        "x": 1.3,
+        "y": 12.57
+      },
+      {
+        "x": 1.33,
+        "y": 12.82
+      },
+      {
+        "x": 1.37,
+        "y": 13.06
+      },
+      {
+        "x": 1.41,
+        "y": 13.31
       },
       {
         "x": 1.45,
-        "y": 12.89
+        "y": 13.54
       },
       {
-        "x": 1.49,
-        "y": 13.17
+        "x": 1.48,
+        "y": 13.78
       },
       {
-        "x": 1.53,
-        "y": 13.45
-      },
-      {
-        "x": 1.57,
-        "y": 13.73
-      },
-      {
-        "x": 1.61,
+        "x": 1.52,
         "y": 14.0
       },
       {
-        "x": 1.64,
-        "y": 14.28
+        "x": 1.56,
+        "y": 14.23
       },
       {
-        "x": 1.68,
-        "y": 14.55
+        "x": 1.6,
+        "y": 14.45
       },
       {
-        "x": 1.72,
-        "y": 14.83
+        "x": 1.63,
+        "y": 14.66
+      },
+      {
+        "x": 1.67,
+        "y": 14.87
+      },
+      {
+        "x": 1.71,
+        "y": 15.08
       }
     ],
     "modelo_seleccionado": "Cuadrática",
-    "r2_score": 0.8938
+    "r2_score": 0.9337
   },
   "bopreal": {
     "puntos": [
-      {
-        "id": "BONO_BPC7D",
-        "symbol": "BPC7D",
-        "nombre": "BOPREAL Serie 1 Strip C 2027 USD (BPC7D)",
-        "emisor": "República Argentina",
-        "tir": -0.82,
-        "duration": 0.58,
-        "dias_vto": 306,
-        "precio": 104.25,
-        "paridad": 103.39,
-        "cupon": 5.0,
-        "ley": "Argentina"
-      },
       {
         "id": "BONO_BPA7D",
         "symbol": "BPA7D",
         "nombre": "BOPREAL Serie 1 Strip A 2027 USD (BPA7D)",
         "emisor": "República Argentina",
-        "tir": -1.23,
+        "tir": -1.31,
         "duration": 0.59,
         "dias_vto": 306,
-        "precio": 104.5,
-        "paridad": 103.64,
+        "precio": 104.55,
+        "paridad": 103.69,
         "cupon": 5.0,
         "ley": "Argentina"
       },
@@ -1509,18 +1496,18 @@
         "symbol": "BPB7D",
         "nombre": "BOPREAL Serie 1 Strip B 2027 USD (BPB7D)",
         "emisor": "República Argentina",
-        "tir": -1.07,
+        "tir": -1.31,
         "duration": 0.59,
         "dias_vto": 306,
-        "precio": 104.4,
-        "paridad": 103.54,
+        "precio": 104.55,
+        "paridad": 103.69,
         "cupon": 5.0,
         "ley": "Argentina"
       },
       {
-        "id": "BONO_BPD7D",
-        "symbol": "BPD7D",
-        "nombre": "BOPREAL Serie 1 Strip D 2027 USD (BPD7D)",
+        "id": "BONO_BPC7D",
+        "symbol": "BPC7D",
+        "nombre": "BOPREAL Serie 1 Strip C 2027 USD (BPC7D)",
         "emisor": "República Argentina",
         "tir": -1.23,
         "duration": 0.59,
@@ -1531,15 +1518,28 @@
         "ley": "Argentina"
       },
       {
+        "id": "BONO_BPD7D",
+        "symbol": "BPD7D",
+        "nombre": "BOPREAL Serie 1 Strip D 2027 USD (BPD7D)",
+        "emisor": "República Argentina",
+        "tir": -1.47,
+        "duration": 0.59,
+        "dias_vto": 306,
+        "precio": 104.65,
+        "paridad": 103.79,
+        "cupon": 5.0,
+        "ley": "Argentina"
+      },
+      {
         "id": "BONO_BPB8D",
         "symbol": "BPB8D",
         "nombre": "BOPREAL Serie 1 Strip B 2028 USD (BPB8D)",
         "emisor": "República Argentina",
-        "tir": 10.95,
+        "tir": 9.94,
         "duration": 1.7,
         "dias_vto": 671,
-        "precio": 88.0,
-        "paridad": 87.56,
+        "precio": 89.45,
+        "paridad": 89.0,
         "cupon": 5.0,
         "ley": "Argentina"
       },
@@ -1548,11 +1548,11 @@
         "symbol": "BPA8D",
         "nombre": "BOPREAL Serie 1 Strip A 2028 USD (BPA8D)",
         "emisor": "República Argentina",
-        "tir": 8.57,
-        "duration": 1.72,
+        "tir": 8.69,
+        "duration": 1.71,
         "dias_vto": 671,
-        "precio": 91.48,
-        "paridad": 91.02,
+        "precio": 91.3,
+        "paridad": 90.85,
         "cupon": 5.0,
         "ley": "Argentina"
       }
@@ -1560,111 +1560,83 @@
     "regresion": [
       {
         "x": 1.7,
-        "y": 10.95
+        "y": 9.94
       },
       {
         "x": 1.7,
-        "y": 10.89
-      },
-      {
-        "x": 1.7,
-        "y": 10.83
-      },
-      {
-        "x": 1.7,
-        "y": 10.77
-      },
-      {
-        "x": 1.7,
-        "y": 10.71
-      },
-      {
-        "x": 1.7,
-        "y": 10.64
-      },
-      {
-        "x": 1.7,
-        "y": 10.58
-      },
-      {
-        "x": 1.7,
-        "y": 10.52
-      },
-      {
-        "x": 1.7,
-        "y": 10.46
-      },
-      {
-        "x": 1.7,
-        "y": 10.4
-      },
-      {
-        "x": 1.71,
-        "y": 10.34
-      },
-      {
-        "x": 1.71,
-        "y": 10.28
-      },
-      {
-        "x": 1.71,
-        "y": 10.22
-      },
-      {
-        "x": 1.71,
-        "y": 10.16
-      },
-      {
-        "x": 1.71,
-        "y": 10.1
-      },
-      {
-        "x": 1.71,
-        "y": 10.03
-      },
-      {
-        "x": 1.71,
-        "y": 9.97
-      },
-      {
-        "x": 1.71,
         "y": 9.91
       },
       {
-        "x": 1.71,
-        "y": 9.85
+        "x": 1.7,
+        "y": 9.88
       },
       {
-        "x": 1.71,
-        "y": 9.79
+        "x": 1.7,
+        "y": 9.84
       },
       {
-        "x": 1.71,
-        "y": 9.73
+        "x": 1.7,
+        "y": 9.81
       },
       {
-        "x": 1.71,
-        "y": 9.67
+        "x": 1.7,
+        "y": 9.78
       },
       {
-        "x": 1.71,
-        "y": 9.61
+        "x": 1.7,
+        "y": 9.75
       },
       {
-        "x": 1.71,
-        "y": 9.55
+        "x": 1.7,
+        "y": 9.72
       },
       {
-        "x": 1.71,
+        "x": 1.7,
+        "y": 9.68
+      },
+      {
+        "x": 1.7,
+        "y": 9.65
+      },
+      {
+        "x": 1.7,
+        "y": 9.62
+      },
+      {
+        "x": 1.7,
+        "y": 9.59
+      },
+      {
+        "x": 1.7,
+        "y": 9.56
+      },
+      {
+        "x": 1.7,
+        "y": 9.52
+      },
+      {
+        "x": 1.7,
         "y": 9.49
       },
       {
-        "x": 1.71,
-        "y": 9.42
+        "x": 1.7,
+        "y": 9.46
       },
       {
-        "x": 1.71,
+        "x": 1.7,
+        "y": 9.43
+      },
+      {
+        "x": 1.7,
+        "y": 9.4
+      },
+      {
+        "x": 1.7,
         "y": 9.36
+      },
+      {
+        "x": 1.7,
+        "y": 9.33
       },
       {
         "x": 1.71,
@@ -1672,51 +1644,79 @@
       },
       {
         "x": 1.71,
-        "y": 9.24
+        "y": 9.27
       },
       {
         "x": 1.71,
-        "y": 9.18
+        "y": 9.23
       },
       {
-        "x": 1.72,
-        "y": 9.12
+        "x": 1.71,
+        "y": 9.2
       },
       {
-        "x": 1.72,
-        "y": 9.06
+        "x": 1.71,
+        "y": 9.17
       },
       {
-        "x": 1.72,
-        "y": 9.0
+        "x": 1.71,
+        "y": 9.14
       },
       {
-        "x": 1.72,
-        "y": 8.94
+        "x": 1.71,
+        "y": 9.11
       },
       {
-        "x": 1.72,
+        "x": 1.71,
+        "y": 9.07
+      },
+      {
+        "x": 1.71,
+        "y": 9.04
+      },
+      {
+        "x": 1.71,
+        "y": 9.01
+      },
+      {
+        "x": 1.71,
+        "y": 8.98
+      },
+      {
+        "x": 1.71,
+        "y": 8.95
+      },
+      {
+        "x": 1.71,
+        "y": 8.91
+      },
+      {
+        "x": 1.71,
         "y": 8.88
       },
       {
-        "x": 1.72,
-        "y": 8.81
+        "x": 1.71,
+        "y": 8.85
       },
       {
-        "x": 1.72,
+        "x": 1.71,
+        "y": 8.82
+      },
+      {
+        "x": 1.71,
+        "y": 8.79
+      },
+      {
+        "x": 1.71,
         "y": 8.75
       },
       {
-        "x": 1.72,
+        "x": 1.71,
+        "y": 8.72
+      },
+      {
+        "x": 1.71,
         "y": 8.69
-      },
-      {
-        "x": 1.72,
-        "y": 8.63
-      },
-      {
-        "x": 1.72,
-        "y": 8.57
       }
     ],
     "modelo_seleccionado": "Lineal",
@@ -1729,11 +1729,11 @@
         "symbol": "YM41D",
         "nombre": "YPF S.A. 2029 (YM41D)",
         "emisor": "YPF S.A.",
-        "tir": -1.49,
+        "tir": 0.49,
         "duration": 0.02,
         "dias_vto": 9,
-        "precio": 101.55,
-        "paridad": 100.18,
+        "precio": 101.5,
+        "paridad": 100.13,
         "cupon": 8.0,
         "ley": "Argentina"
       },
@@ -1742,11 +1742,11 @@
         "symbol": "YFCMD",
         "nombre": "YPF Energía Eléctrica 2027 (YFCMD)",
         "emisor": "YPF Energía Eléctrica",
-        "tir": 2.45,
+        "tir": 2.71,
         "duration": 0.38,
         "dias_vto": 141,
-        "precio": 102.3,
-        "paridad": 101.57,
+        "precio": 102.2,
+        "paridad": 101.47,
         "cupon": 6.5,
         "ley": "Argentina"
       },
@@ -1755,11 +1755,11 @@
         "symbol": "PN38D",
         "nombre": "PAE 2027 Clase 38 (PN38D)",
         "emisor": "Pan American Energy (PAE)",
-        "tir": -4.39,
+        "tir": -3.8,
         "duration": 0.61,
         "dias_vto": 224,
-        "precio": 109.4,
-        "paridad": 106.72,
+        "precio": 109.0,
+        "paridad": 106.33,
         "cupon": 6.55,
         "ley": "Argentina"
       },
@@ -1768,11 +1768,11 @@
         "symbol": "PN34D",
         "nombre": "PAE 2027 Clase 34 (PN34D)",
         "emisor": "Pan American Energy (PAE)",
-        "tir": 2.9,
-        "duration": 0.72,
+        "tir": 4.64,
+        "duration": 0.71,
         "dias_vto": 271,
-        "precio": 102.8,
-        "paridad": 101.5,
+        "precio": 101.55,
+        "paridad": 100.27,
         "cupon": 6.75,
         "ley": "Argentina"
       },
@@ -1781,11 +1781,11 @@
         "symbol": "TTCBD",
         "nombre": "Tecpetrol 2027 (TTCBD)",
         "emisor": "Tecpetrol (Techint)",
-        "tir": 3.2,
+        "tir": 3.52,
         "duration": 0.77,
         "dias_vto": 292,
-        "precio": 103.9,
-        "paridad": 102.53,
+        "precio": 103.65,
+        "paridad": 102.28,
         "cupon": 6.5,
         "ley": "Argentina"
       },
@@ -1794,11 +1794,11 @@
         "symbol": "PLC3D",
         "nombre": "Pluspetrol 2028 (PLC3D)",
         "emisor": "Pluspetrol",
-        "tir": 5.39,
-        "duration": 1.22,
+        "tir": 5.15,
+        "duration": 1.23,
         "dias_vto": 487,
-        "precio": 105.5,
-        "paridad": 102.39,
+        "precio": 105.8,
+        "paridad": 102.68,
         "cupon": 7.3,
         "ley": "Argentina"
       },
@@ -1807,11 +1807,11 @@
         "symbol": "CACBD",
         "nombre": "Capex 2028 (CACBD)",
         "emisor": "Capex",
-        "tir": 7.27,
-        "duration": 1.38,
+        "tir": 8.04,
+        "duration": 1.37,
         "dias_vto": 538,
-        "precio": 101.15,
-        "paridad": 100.87,
+        "precio": 100.15,
+        "paridad": 99.87,
         "cupon": 8.28,
         "ley": "Argentina"
       },
@@ -1820,11 +1820,11 @@
         "symbol": "CS48D",
         "nombre": "Cresud 2028 Clase 48 (CS48D)",
         "emisor": "Cresud",
-        "tir": 6.17,
+        "tir": 6.06,
         "duration": 1.38,
         "dias_vto": 559,
-        "precio": 106.55,
-        "paridad": 102.68,
+        "precio": 106.7,
+        "paridad": 102.82,
         "cupon": 8.0,
         "ley": "Argentina"
       },
@@ -1833,11 +1833,11 @@
         "symbol": "MGCQD",
         "nombre": "Pampa Energía 2028 (MGCQD)",
         "emisor": "Pampa Energía",
-        "tir": 3.36,
+        "tir": 3.49,
         "duration": 1.48,
         "dias_vto": 586,
-        "precio": 108.95,
-        "paridad": 105.88,
+        "precio": 108.75,
+        "paridad": 105.69,
         "cupon": 7.3,
         "ley": "Argentina"
       },
@@ -1846,11 +1846,11 @@
         "symbol": "VSCPD",
         "nombre": "Vista Energy 2029 (VSCPD)",
         "emisor": "Vista Energy",
-        "tir": 4.71,
+        "tir": 4.49,
         "duration": 1.48,
         "dias_vto": 855,
-        "precio": 106.3,
-        "paridad": 104.99,
+        "precio": 106.65,
+        "paridad": 105.33,
         "cupon": 8.0,
         "ley": "Argentina"
       },
@@ -1859,11 +1859,11 @@
         "symbol": "YM40D",
         "nombre": "YPF S.A. 2028 (YM40D)",
         "emisor": "YPF S.A.",
-        "tir": 5.02,
+        "tir": 4.76,
         "duration": 1.55,
         "dias_vto": 607,
-        "precio": 104.75,
-        "paridad": 104.07,
+        "precio": 105.15,
+        "paridad": 104.46,
         "cupon": 7.5,
         "ley": "Argentina"
       },
@@ -1872,11 +1872,11 @@
         "symbol": "CS47D",
         "nombre": "Cresud 2028 (CS47D)",
         "emisor": "Cresud",
-        "tir": 5.32,
+        "tir": 5.64,
         "duration": 1.73,
         "dias_vto": 686,
-        "precio": 103.95,
-        "paridad": 103.06,
+        "precio": 103.4,
+        "paridad": 102.52,
         "cupon": 7.05,
         "ley": "Argentina"
       },
@@ -1885,11 +1885,11 @@
         "symbol": "MCC1D",
         "nombre": "Pecom 2029 (MCC1D)",
         "emisor": "Pecom Servicios Energía",
-        "tir": 7.88,
+        "tir": 7.83,
         "duration": 1.94,
         "dias_vto": 803,
-        "precio": 102.7,
-        "paridad": 100.29,
+        "precio": 102.8,
+        "paridad": 100.39,
         "cupon": 7.95,
         "ley": "Argentina"
       },
@@ -1898,11 +1898,11 @@
         "symbol": "PN41D",
         "nombre": "PAE 2029 Clase 41 (PN41D)",
         "emisor": "Pan American Energy (PAE)",
-        "tir": 6.24,
+        "tir": 6.28,
         "duration": 2.33,
         "dias_vto": 971,
-        "precio": 105.85,
-        "paridad": 103.2,
+        "precio": 105.75,
+        "paridad": 103.1,
         "cupon": 7.55,
         "ley": "Argentina"
       },
@@ -1911,11 +1911,11 @@
         "symbol": "PN35D",
         "nombre": "PAE 2028 Clase 35 (PN35D)",
         "emisor": "Pan American Energy (PAE)",
-        "tir": 5.97,
+        "tir": 6.05,
         "duration": 2.43,
         "dias_vto": 1002,
-        "precio": 104.6,
-        "paridad": 102.75,
+        "precio": 104.4,
+        "paridad": 102.55,
         "cupon": 7.15,
         "ley": "Argentina"
       },
@@ -1924,11 +1924,11 @@
         "symbol": "TTC9D",
         "nombre": "Tecpetrol 2029 (TTC9D)",
         "emisor": "Tecpetrol (Techint)",
-        "tir": 6.45,
+        "tir": 6.39,
         "duration": 2.5,
         "dias_vto": 1029,
-        "precio": 102.4,
-        "paridad": 101.14,
+        "precio": 102.55,
+        "paridad": 101.29,
         "cupon": 6.25,
         "ley": "Argentina"
       },
@@ -1937,11 +1937,11 @@
         "symbol": "PLC2D",
         "nombre": "Pluspetrol 2027 (PLC2D)",
         "emisor": "Pluspetrol",
-        "tir": 6.75,
+        "tir": 6.82,
         "duration": 2.68,
         "dias_vto": 1124,
-        "precio": 103.7,
-        "paridad": 102.35,
+        "precio": 103.5,
+        "paridad": 102.16,
         "cupon": 6.8,
         "ley": "Argentina"
       },
@@ -1950,11 +1950,11 @@
         "symbol": "VSCUD",
         "nombre": "Vista Energy 2030 (VSCUD)",
         "emisor": "Vista Energy",
-        "tir": 6.28,
+        "tir": 6.23,
         "duration": 2.75,
         "dias_vto": 1163,
-        "precio": 106.1,
-        "paridad": 103.67,
+        "precio": 106.25,
+        "paridad": 103.82,
         "cupon": 7.45,
         "ley": "Argentina"
       },
@@ -1963,11 +1963,11 @@
         "symbol": "VSCRD",
         "nombre": "Vista Energy 2031 (VSCRD)",
         "emisor": "Vista Energy",
-        "tir": 6.18,
+        "tir": 6.3,
         "duration": 3.21,
         "dias_vto": 1745,
-        "precio": 106.9,
-        "paridad": 105.12,
+        "precio": 106.5,
+        "paridad": 104.72,
         "cupon": 7.68,
         "ley": "Argentina"
       },
@@ -1976,11 +1976,11 @@
         "symbol": "TTCDD",
         "nombre": "Tecpetrol 2030 (TTCDD)",
         "emisor": "Tecpetrol (Techint)",
-        "tir": 6.35,
+        "tir": 6.39,
         "duration": 3.28,
         "dias_vto": 1405,
-        "precio": 105.8,
-        "paridad": 104.54,
+        "precio": 105.65,
+        "paridad": 104.39,
         "cupon": 7.62,
         "ley": "Nueva York"
       },
@@ -1989,11 +1989,11 @@
         "symbol": "YMCXD",
         "nombre": "YPF S.A. 2031 (YMCXD)",
         "emisor": "YPF S.A.",
-        "tir": 6.53,
+        "tir": 6.46,
         "duration": 3.36,
         "dias_vto": 1716,
-        "precio": 110.85,
-        "paridad": 107.99,
+        "precio": 111.1,
+        "paridad": 108.23,
         "cupon": 8.75,
         "ley": "Nueva York"
       },
@@ -2002,11 +2002,11 @@
         "symbol": "TSC3D",
         "nombre": "TGS 2031 (TSC3D)",
         "emisor": "Transportadora de Gas del Sur (TGS)",
-        "tir": 6.4,
+        "tir": 6.35,
         "duration": 3.67,
         "dias_vto": 1667,
-        "precio": 112.3,
-        "paridad": 108.31,
+        "precio": 112.5,
+        "paridad": 108.5,
         "cupon": 8.5,
         "ley": "Nueva York"
       },
@@ -2015,11 +2015,11 @@
         "symbol": "MGCMD",
         "nombre": "Pampa Energía 2031 (MGCMD)",
         "emisor": "Pampa Energía",
-        "tir": 6.38,
-        "duration": 3.83,
+        "tir": 6.11,
+        "duration": 3.84,
         "dias_vto": 1715,
-        "precio": 109.1,
-        "paridad": 106.51,
+        "precio": 110.2,
+        "paridad": 107.59,
         "cupon": 7.95,
         "ley": "Nueva York"
       },
@@ -2028,11 +2028,11 @@
         "symbol": "YFCJD",
         "nombre": "YPF Energía Eléctrica 2032 (YFCJD)",
         "emisor": "YPF Energía Eléctrica",
-        "tir": 7.46,
-        "duration": 4.22,
+        "tir": 7.61,
+        "duration": 4.21,
         "dias_vto": 2119,
-        "precio": 103.95,
-        "paridad": 102.29,
+        "precio": 103.35,
+        "paridad": 101.7,
         "cupon": 7.88,
         "ley": "Nueva York"
       },
@@ -2041,11 +2041,11 @@
         "symbol": "PLC4D",
         "nombre": "Pluspetrol 2032 (PLC4D)",
         "emisor": "Pluspetrol",
-        "tir": 7.2,
+        "tir": 7.26,
         "duration": 4.3,
         "dias_vto": 1979,
-        "precio": 107.0,
-        "paridad": 106.25,
+        "precio": 106.75,
+        "paridad": 106.0,
         "cupon": 7.75,
         "ley": "Nueva York"
       },
@@ -2054,11 +2054,11 @@
         "symbol": "VSCVD",
         "nombre": "Vista Energy 2033 (VSCVD)",
         "emisor": "Vista Energy",
-        "tir": 7.55,
+        "tir": 7.54,
         "duration": 4.31,
         "dias_vto": 2354,
-        "precio": 105.25,
-        "paridad": 104.76,
+        "precio": 105.3,
+        "paridad": 104.81,
         "cupon": 7.87,
         "ley": "Nueva York"
       },
@@ -2067,11 +2067,11 @@
         "symbol": "YM34D",
         "nombre": "YPF S.A. 2034 (YM34D)",
         "emisor": "YPF S.A.",
-        "tir": 7.49,
+        "tir": 7.42,
         "duration": 4.62,
         "dias_vto": 2575,
-        "precio": 108.05,
-        "paridad": 104.16,
+        "precio": 108.4,
+        "paridad": 104.5,
         "cupon": 8.25,
         "ley": "Nueva York"
       },
@@ -2080,11 +2080,11 @@
         "symbol": "VSCTD",
         "nombre": "Vista Energy 2035 (VSCTD)",
         "emisor": "Vista Energy",
-        "tir": 7.8,
+        "tir": 7.84,
         "duration": 5.84,
         "dias_vto": 3267,
-        "precio": 100.25,
-        "paridad": 99.83,
+        "precio": 100.0,
+        "paridad": 99.58,
         "cupon": 7.62,
         "ley": "Nueva York"
       },
@@ -2093,11 +2093,11 @@
         "symbol": "MGCOD",
         "nombre": "Pampa Energía 2034 (MGCOD)",
         "emisor": "Pampa Energía",
-        "tir": 7.41,
-        "duration": 5.87,
+        "tir": 7.52,
+        "duration": 5.86,
         "dias_vto": 2910,
-        "precio": 103.85,
-        "paridad": 103.53,
+        "precio": 103.2,
+        "paridad": 102.88,
         "cupon": 7.88,
         "ley": "Nueva York"
       },
@@ -2106,11 +2106,11 @@
         "symbol": "IRCPD",
         "nombre": "IRSA 2035 (IRCPD)",
         "emisor": "IRSA",
-        "tir": 7.73,
-        "duration": 5.88,
+        "tir": 7.6,
+        "duration": 5.89,
         "dias_vto": 3012,
-        "precio": 104.5,
-        "paridad": 102.45,
+        "precio": 105.3,
+        "paridad": 103.24,
         "cupon": 8.0,
         "ley": "Nueva York"
       },
@@ -2119,178 +2119,178 @@
         "symbol": "MGCRD",
         "nombre": "Pampa Energía 2037 (MGCRD)",
         "emisor": "Pampa Energía",
-        "tir": 7.99,
+        "tir": 7.98,
         "duration": 7.17,
         "dias_vto": 3974,
-        "precio": 100.3,
-        "paridad": 99.32,
+        "precio": 100.4,
+        "paridad": 99.42,
         "cupon": 7.75,
         "ley": "Nueva York"
       }
     ],
     "regresion": [
       {
-        "x": 0.38,
-        "y": 3.44
+        "x": 0.02,
+        "y": 2.64
       },
       {
-        "x": 0.55,
-        "y": 3.71
+        "x": 0.2,
+        "y": 2.98
       },
       {
-        "x": 0.73,
-        "y": 3.98
+        "x": 0.39,
+        "y": 3.3
       },
       {
-        "x": 0.9,
-        "y": 4.23
+        "x": 0.57,
+        "y": 3.62
       },
       {
-        "x": 1.08,
-        "y": 4.48
+        "x": 0.75,
+        "y": 3.92
       },
       {
-        "x": 1.25,
-        "y": 4.71
+        "x": 0.94,
+        "y": 4.21
       },
       {
-        "x": 1.42,
-        "y": 4.94
+        "x": 1.12,
+        "y": 4.49
       },
       {
-        "x": 1.6,
-        "y": 5.16
+        "x": 1.3,
+        "y": 4.76
       },
       {
-        "x": 1.77,
-        "y": 5.37
+        "x": 1.49,
+        "y": 5.01
       },
       {
-        "x": 1.95,
-        "y": 5.57
+        "x": 1.67,
+        "y": 5.26
       },
       {
-        "x": 2.12,
-        "y": 5.76
+        "x": 1.85,
+        "y": 5.49
       },
       {
-        "x": 2.3,
-        "y": 5.94
+        "x": 2.04,
+        "y": 5.71
       },
       {
-        "x": 2.47,
+        "x": 2.22,
+        "y": 5.92
+      },
+      {
+        "x": 2.4,
         "y": 6.12
       },
       {
-        "x": 2.64,
-        "y": 6.28
+        "x": 2.59,
+        "y": 6.31
       },
       {
-        "x": 2.82,
-        "y": 6.44
+        "x": 2.77,
+        "y": 6.48
       },
       {
-        "x": 2.99,
-        "y": 6.59
+        "x": 2.95,
+        "y": 6.65
       },
       {
-        "x": 3.17,
-        "y": 6.73
+        "x": 3.14,
+        "y": 6.8
       },
       {
-        "x": 3.34,
-        "y": 6.85
+        "x": 3.32,
+        "y": 6.94
       },
       {
-        "x": 3.51,
-        "y": 6.97
+        "x": 3.5,
+        "y": 7.07
       },
       {
         "x": 3.69,
-        "y": 7.09
-      },
-      {
-        "x": 3.86,
         "y": 7.19
       },
       {
-        "x": 4.04,
-        "y": 7.28
+        "x": 3.87,
+        "y": 7.29
       },
       {
-        "x": 4.21,
-        "y": 7.37
+        "x": 4.05,
+        "y": 7.39
       },
       {
-        "x": 4.38,
-        "y": 7.44
+        "x": 4.24,
+        "y": 7.47
       },
       {
-        "x": 4.56,
-        "y": 7.51
+        "x": 4.42,
+        "y": 7.54
       },
       {
-        "x": 4.73,
-        "y": 7.57
+        "x": 4.6,
+        "y": 7.6
       },
       {
-        "x": 4.91,
-        "y": 7.62
+        "x": 4.79,
+        "y": 7.65
       },
       {
-        "x": 5.08,
-        "y": 7.66
-      },
-      {
-        "x": 5.25,
+        "x": 4.97,
         "y": 7.69
       },
       {
-        "x": 5.43,
+        "x": 5.15,
         "y": 7.71
       },
       {
-        "x": 5.6,
+        "x": 5.34,
         "y": 7.72
       },
       {
-        "x": 5.78,
+        "x": 5.52,
         "y": 7.73
       },
       {
-        "x": 5.95,
+        "x": 5.7,
         "y": 7.72
       },
       {
-        "x": 6.13,
-        "y": 7.71
+        "x": 5.89,
+        "y": 7.7
       },
       {
-        "x": 6.3,
-        "y": 7.69
-      },
-      {
-        "x": 6.47,
+        "x": 6.07,
         "y": 7.66
       },
       {
-        "x": 6.65,
+        "x": 6.25,
         "y": 7.62
       },
       {
-        "x": 6.82,
-        "y": 7.57
+        "x": 6.44,
+        "y": 7.56
       },
       {
-        "x": 7.0,
-        "y": 7.51
+        "x": 6.62,
+        "y": 7.5
+      },
+      {
+        "x": 6.8,
+        "y": 7.42
+      },
+      {
+        "x": 6.99,
+        "y": 7.33
       },
       {
         "x": 7.17,
-        "y": 7.44
+        "y": 7.22
       }
     ],
     "modelo_seleccionado": "Cuadrática",
-    "r2_score": 0.6803
+    "r2_score": 0.674
   }
 }
