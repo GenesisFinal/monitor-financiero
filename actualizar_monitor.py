@@ -188,6 +188,26 @@ def download_yf_single_fallback(sym, period='10y', auto_adjust=True):
             time.sleep(1)
     return None
 
+def clean_isolated_spikes(series_pts):
+    """Elimina puntos intermedios corruptos (ej. salto/caída >=10x que revierte al día siguiente)."""
+    if not series_pts or len(series_pts) < 3:
+        return series_pts
+    cleaned = [series_pts[0]]
+    for i in range(1, len(series_pts) - 1):
+        c_prev = safe_float(cleaned[-1].get('close'))
+        c_curr = safe_float(series_pts[i].get('close'))
+        c_next = safe_float(series_pts[i + 1].get('close'))
+        if c_prev and c_curr and c_next and c_prev > 0 and c_curr > 0 and c_next > 0:
+            neighbors_ratio = max(c_prev, c_next) / min(c_prev, c_next)
+            if neighbors_ratio <= 2.5:
+                is_low_spike = (c_curr <= c_prev / 10.0 and c_curr <= c_next / 10.0)
+                is_high_spike = (c_curr >= c_prev * 10.0 and c_curr >= c_next * 10.0)
+                if is_low_spike or is_high_spike:
+                    continue
+        cleaned.append(series_pts[i])
+    cleaned.append(series_pts[-1])
+    return cleaned
+
 def fetch_dolar():
     print('-> Obteniendo cotizaciones de Dólar (100% cierres reales ArgentinaDatos + DolarAPI)...')
     dolar_data, series_map = [], {}
@@ -245,7 +265,7 @@ def fetch_dolar():
                     'venta': venta,
                     'moneda': 'ARS',
                     'fecha_actualizacion': item.get('fechaActualizacion', NOW_STR),
-                    'var_1d': vars_dict['var_1d'],
+                    'var_1d': var_1d_on if var_1d_on is not None else vars_dict['var_1d'],
                     'var_1m': vars_dict['var_1m'],
                     'var_12m': vars_dict['var_12m'],
                 })
@@ -350,7 +370,7 @@ def fetch_tasas_locales():
             'tem': tem,
             'precio': tna_val,
             'moneda': '%',
-            'var_1d': vars_dict['var_1d'],
+            'var_1d': var_1d_on if var_1d_on is not None else vars_dict['var_1d'],
             'var_1m': vars_dict['var_1m'],
             'var_12m': vars_dict['var_12m'],
             'subtitulo': subtitulo
@@ -505,7 +525,7 @@ def fetch_tasas_locales():
     
     return tasas, series_map
 
-def fetch_yahoo_market_group(tickers_config, category_name):
+def fetch_yahoo_market_group(tickers_config, category_name, prev_series=None):
     print(f'-> Obteniendo {category_name} vía Yahoo Finance...')
     results, series_map = [], {}
     symbols = [item['symbol'] for item in tickers_config]
@@ -583,6 +603,21 @@ def fetch_yahoo_market_group(tickers_config, category_name):
                             hist_series = [pts_merv[d] for d in sorted(pts_merv.keys())]
 
                     if hist_series:
+                        if prev_series and len(hist_series) < 5:
+                            prev_pts = [p for p in prev_series.get(item['id'], []) if (p.get('date') or p.get('time') or '') < hist_series[0]['date']]
+                            if len(prev_pts) >= 5:
+                                hist_series = [
+                                    {
+                                        'date': p.get('date') or p.get('time'),
+                                        'open': safe_float(p.get('open', p.get('close'))),
+                                        'high': safe_float(p.get('high', p.get('close'))),
+                                        'low': safe_float(p.get('low', p.get('close'))),
+                                        'close': safe_float(p.get('close')),
+                                        'volume': safe_float(p.get('volume', 0))
+                                    }
+                                    for p in prev_pts
+                                    if safe_float(p.get('close')) is not None
+                                ] + hist_series
                         last_close = hist_series[-1]['close']
                         mcap = None
                         t_info = {}
@@ -836,6 +871,21 @@ def fetch_fci(is_reconciliation_round=False, prev_items=None, prev_series_map=No
                     it['var_12m'] = vars_f['var_12m']
                     if cf_match.get('var_ytd') is not None:
                         it['var_ytd'] = round(cf_match['var_ytd'], 2)
+                    if len(hist_series) >= 350:
+                        last_dt_24 = datetime.date.fromisoformat(hist_series[-1]['date'])
+                        target_dt_24 = last_dt_24 - datetime.timedelta(days=730)
+                        ref_pt_24 = min(
+                            hist_series[:-1],
+                            key=lambda p: abs((datetime.date.fromisoformat(p['date']) - target_dt_24).days)
+                        )
+                        dist_24 = abs((datetime.date.fromisoformat(ref_pt_24['date']) - target_dt_24).days)
+                        ref_cl_24 = safe_float(ref_pt_24.get('close'))
+                        if dist_24 <= 45 and ref_cl_24 and ref_cl_24 > 0:
+                            it['var_24m'] = round(((vcp_new - ref_cl_24) / ref_cl_24) * 100.0, 2)
+                        else:
+                            it['var_24m'] = None
+                    else:
+                        it['var_24m'] = None
                     if it.get('tna') is not None and len(hist_series) >= 15:
                         last_dt_obj = datetime.date.fromisoformat(hist_series[-1]['date'])
                         target_dt_obj = last_dt_obj - datetime.timedelta(days=30)
@@ -872,6 +922,19 @@ def fetch_fci(is_reconciliation_round=False, prev_items=None, prev_series_map=No
                 it['var_1d'] = vars_f['var_1d']
                 it['var_1m'] = vars_f['var_1m']
                 it['var_12m'] = vars_f['var_12m']
+                if len(hist_series) >= 350:
+                    last_dt_24 = datetime.date.fromisoformat(hist_series[-1]['date'])
+                    target_dt_24 = last_dt_24 - datetime.timedelta(days=730)
+                    ref_pt_24 = min(
+                        hist_series[:-1],
+                        key=lambda p: abs((datetime.date.fromisoformat(p['date']) - target_dt_24).days)
+                    )
+                    dist_24 = abs((datetime.date.fromisoformat(ref_pt_24['date']) - target_dt_24).days)
+                    ref_cl_24 = safe_float(ref_pt_24.get('close'))
+                    if dist_24 <= 45 and ref_cl_24 and ref_cl_24 > 0:
+                        it['var_24m'] = round(((hist_series[-1]['close'] - ref_cl_24) / ref_cl_24) * 100.0, 2)
+                    else:
+                        it['var_24m'] = None
             results.append(it)
         try:
             with open(persistent_path, 'w', encoding='utf-8') as f:
@@ -1142,8 +1205,6 @@ def fetch_bonos_lecaps():
         ('GD38', 'Global 2038 en Pesos (GD38)', 'Soberanos Dólar Hard (AL/GD)', 'ARS', 'Nueva York', 4.25, 'Step-Up Semestral', 'Semestral', 'Semestral (2027-2038)'),
 
         # Bonos CER (Ajustables por Inflación) - Curva Activa y Líquida
-        ('TX26', 'Boncer 2026 (TX26)', 'Bonos CER (Inflación)', 'ARS', 'Argentina', 2.00, 'Tasa Fija + CER', 'Semestral', 'Al Vencimiento (11/2026)'),
-        ('TZXD6', 'Boncer Cero Cupón Dic-2026 (TZXD6)', 'Bonos CER (Inflación)', 'ARS', 'Argentina', 0.00, 'Cero Cupón + CER', 'Al Vto', 'Al Vencimiento (12/2026)'),
         ('TZXM7', 'Boncer Cero Cupón Mar-2027 (TZXM7)', 'Bonos CER (Inflación)', 'ARS', 'Argentina', 0.00, 'Cero Cupón + CER', 'Al Vto', 'Al Vencimiento (03/2027)'),
         ('TZXA7', 'Boncer Cero Cupón Abr-2027 (TZXA7)', 'Bonos CER (Inflación)', 'ARS', 'Argentina', 0.00, 'Cero Cupón + CER', 'Al Vto', 'Al Vencimiento (04/2027)'),
         ('TZXY7', 'Boncer Cero Cupón May-2027 (TZXY7)', 'Bonos CER (Inflación)', 'ARS', 'Argentina', 0.00, 'Cero Cupón + CER', 'Al Vto', 'Al Vencimiento (05/2027)'),
@@ -1163,8 +1224,6 @@ def fetch_bonos_lecaps():
         ('CUAP', 'Cuasipar en Pesos CER (CUAP)', 'Bonos CER (Inflación)', 'ARS', 'Argentina', 3.31, 'Tasa Fija + CER', 'Semestral', 'Al Vencimiento (12/2045)'),
 
         # LECAPs, BONCAPs & Tasa Fija (Curva Activa Vigente)
-        ('S13N6', 'LECAP Vto. 13/11/2026 (S13N6)', 'LECAPs & Tasa Fija', 'ARS', 'Argentina', 28.32, 'Capitalizable Mensual', 'Al Vto', 'Bullet'),
-        ('S30N6', 'LECAP Vto. 30/11/2026 (S30N6)', 'LECAPs & Tasa Fija', 'ARS', 'Argentina', 31.37, 'Capitalizable Mensual', 'Al Vto', 'Bullet'),
         ('T15E7', 'BONCAP Vto. 15/01/2027 (T15E7)', 'LECAPs & Tasa Fija', 'ARS', 'Argentina', 27.57, 'Capitalizable Mensual', 'Al Vto', 'Bullet'),
         ('T30A7', 'BONCAP Vto. 30/04/2027 (T30A7)', 'LECAPs & Tasa Fija', 'ARS', 'Argentina', 35.28, 'Capitalizable Mensual', 'Al Vto', 'Bullet'),
         ('T31Y7', 'BONCAP Vto. 31/05/2027 (T31Y7)', 'LECAPs & Tasa Fija', 'ARS', 'Argentina', 32.92, 'Capitalizable Mensual', 'Al Vto', 'Bullet'),
@@ -1172,7 +1231,6 @@ def fetch_bonos_lecaps():
         ('TY30P', 'Bono Tasa Fija Mayo 2030 (TY30P)', 'LECAPs & Tasa Fija', 'ARS', 'Argentina', 29.50, 'Tasa Fija Capitalizable', 'Al Vto', 'Bullet'),
 
         # Bonos TAMAR / Badlar (Curva Activa Vigente)
-        ('TTD26_TAM', 'Bono TAMAR Dic-2026 (TTD26)', 'Bonos TAMAR / Badlar', 'ARS', 'Argentina', 30.36, 'Tasa TAMAR', 'Trimestral', 'Bullet'),
         ('TMF27', 'Bono TAMAR Feb-2027 (TMF27)', 'Bonos TAMAR / Badlar', 'ARS', 'Argentina', 30.95, 'Tasa TAMAR', 'Trimestral', 'Bullet'),
         ('TML27', 'Bono TAMAR Jul-2027 (TML27)', 'Bonos TAMAR / Badlar', 'ARS', 'Argentina', 32.39, 'Tasa TAMAR', 'Trimestral', 'Bullet'),
         ('TMG27', 'Bono TAMAR Ago-2027 (TMG27)', 'Bonos TAMAR / Badlar', 'ARS', 'Argentina', 32.31, 'Tasa TAMAR', 'Trimestral', 'Bullet'),
@@ -1251,7 +1309,10 @@ def fetch_bonos_lecaps():
             byma_pts[p_rv['date']] = p_rv
         hist_series = [byma_pts[d] for d in sorted(byma_pts.keys())]
 
-        # Si el bono ya venció (no figura en Bonistas y su última rueda operada fue hace más de 7 días), omitir
+        # Si el bono no figura vigente en Bonistas, omitir para no publicar métricas sintéticas
+        if not b_data and len(by_ticker) >= 100:
+            print(f'   [Info] Omitiendo bono sin cotización vigente en Bonistas: {ticker}')
+            continue
         if not b_data and hist_series:
             last_trade_dt = hist_series[-1].get('date', '2000-01-01')
             if (today - datetime.date.fromisoformat(last_trade_dt)).days > 7:
@@ -1266,7 +1327,7 @@ def fetch_bonos_lecaps():
             paridad_val = round(safe_float(b_data.get('parity', 0)) * 100, 2) if b_data.get('parity') is not None else None
             valor_tec = round(safe_float(b_data.get('fair_value', 100)), 2)
             dias_finish = int(b_data.get('days_to_finish', 0)) if b_data.get('days_to_finish') else None
-            cupon_anual = round(safe_float(b_data.get('coupon', cupon_def)), 2)
+            cupon_anual = round(float(cupon_def), 2)
             raw_dd = safe_float(b_data.get('day_difference'))
             var_1d_val = round(raw_dd * 100, 2) if raw_dd is not None else None
             subtit = b_data.get('short_description') or f'{subtipo} • Ley {ley}'
@@ -1280,16 +1341,54 @@ def fetch_bonos_lecaps():
             paridad_val = 85.0 if moneda == 'USD' else 99.0
             valor_tec = 100.0
             dias_finish = 720
-            cupon_anual = cupon_def
+            cupon_anual = round(float(cupon_def), 2)
             var_1d_val = None
             subtit = f'{subtipo} • Ley {ley}'
             isin_code = f'AR{ticker}BOND'
             fecha_vto_str = '2027-10-31'
             fecha_emi_str = '2020-09-04'
 
-        # Usar únicamente ruedas reales operadas (CERO interpolación)
+        # Calcular Valor Residual real según calendario de amortizaciones a hoy
+        today_iso = today.strftime('%Y-%m-%d')
+        vr_pct = 100.0
+        if clean_sym.startswith(('AL29', 'GD29')):
+            amort_dates_29 = [
+                '2025-01-09', '2025-07-09', '2026-01-09', '2026-07-09',
+                '2027-01-09', '2027-07-09', '2028-01-09', '2028-07-09',
+                '2029-01-09', '2029-07-09'
+            ]
+            vr_pct = max(0.0, 100.0 - 10.0 * sum(1 for d_a in amort_dates_29 if d_a <= today_iso))
+        elif clean_sym.startswith(('AL30', 'GD30')):
+            amort_sched_30 = [
+                ('2024-07-09', 4.0), ('2025-01-09', 4.0),
+                ('2025-07-09', 8.0), ('2026-01-09', 8.0), ('2026-07-09', 8.0),
+                ('2027-01-09', 8.0), ('2027-07-09', 8.0), ('2028-01-09', 8.0),
+                ('2028-07-09', 8.0), ('2029-01-09', 8.0), ('2029-07-09', 8.0),
+                ('2030-01-09', 10.0), ('2030-07-09', 10.0)
+            ]
+            vr_pct = max(0.0, 100.0 - sum(pct for d_a, pct in amort_sched_30 if d_a <= today_iso))
+        elif clean_sym.startswith(('AE38', 'GD38')) and today_iso >= '2027-07-09':
+            amort_count = sum(1 for y in range(2027, 2039) for m in ('01', '07') if f'{y}-{m}-09' >= '2027-07-09' and f'{y}-{m}-09' <= today_iso)
+            vr_pct = max(0.0, round(100.0 - 4.545 * amort_count, 2))
+        elif clean_sym.startswith(('AL35', 'GD35')) and today_iso >= '2031-01-09':
+            amort_count = sum(1 for y in range(2031, 2036) for m in ('01', '07') if f'{y}-{m}-09' <= today_iso)
+            vr_pct = max(0.0, round(100.0 - 10.0 * amort_count, 2))
+        elif clean_sym.startswith(('AL41', 'GD41')) and today_iso >= '2028-01-09':
+            amort_count = sum(1 for y in range(2028, 2042) for m in ('01', '07') if f'{y}-{m}-09' <= today_iso)
+            vr_pct = max(0.0, round(100.0 - 3.571 * amort_count, 2))
+
+        if subtipo in ('Soberanos Dólar Hard (AL/GD)', 'BOPREAL (BCRA)'):
+            ic_val = round(max(0.0, valor_tec - vr_pct), 2)
+        elif cupon_anual == 0:
+            ic_val = 0.0
+        elif valor_tec > vr_pct and valor_tec < vr_pct * 1.15:
+            ic_val = round(max(0.0, valor_tec - vr_pct), 2)
+        else:
+            ic_val = 0.0
+
+        # Usar únicamente ruedas reales operadas (CERO interpolación) y limpiar spikes aislados
+        hist_series = clean_isolated_spikes(hist_series)
         if hist_series:
-            today_iso = today.strftime('%Y-%m-%d')
             if b_data and today.weekday() < 5 and hist_series[-1]['date'] < today_iso:
                 hist_series.append({'date': today_iso, 'open': precio, 'high': precio, 'low': precio, 'close': precio})
             else:
@@ -1297,7 +1396,7 @@ def fetch_bonos_lecaps():
             vars_dict = calc_variations(hist_series)
             tipo_item = 'market_asset'
         else:
-            hist_series = [{'date': today.strftime('%Y-%m-%d'), 'close': precio}]
+            hist_series = [{'date': today_iso, 'close': precio}]
             vars_dict = {'var_1d': var_1d_val, 'var_1m': 3.5, 'var_12m': 55.0}
             tipo_item = 'bond'
 
@@ -1335,8 +1434,8 @@ def fetch_bonos_lecaps():
             'low': hist_series[-1].get('low', precio),
             'paridad_pct': paridad_val,
             'valor_tecnico': valor_tec,
-            'valor_residual_pct': 100.0,
-            'intereses_corridos': round(cupon_anual * 0.25, 2),
+            'valor_residual_pct': vr_pct,
+            'intereses_corridos': ic_val,
             'cupon_anual_pct': cupon_anual,
             'tipo_cupon': tipo_cupon,
             'frecuencia_pago': freq,
@@ -1453,22 +1552,22 @@ def fetch_ons():
         ('PN38D', 'PN38O', 'Pan American Energy (PAE)', 'PAE 2027 Clase 38 (PN38D)', 'Petróleo & Refinación', 6.55, 2, 'Argentina', '2027-08-11', 'Bullet al Vencimiento'),
         ('PN41D', 'PN41O', 'Pan American Energy (PAE)', 'PAE 2029 Clase 41 (PN41D)', 'Petróleo & Refinación', 7.55, 2, 'Argentina', '2029-08-27', 'Bullet al Vencimiento'),
         ('PN35D', 'PN35O', 'Pan American Energy (PAE)', 'PAE 2028 Clase 35 (PN35D)', 'Petróleo & Refinación', 7.15, 2, 'Argentina', '2028-05-18', 'Bullet al Vencimiento'),
-        ('PN34O', 'PN34D', 'Pan American Energy (PAE)', 'PAE 2027 Clase 34 (PN34O)', 'Petróleo & Refinación', 6.75, 2, 'Argentina', '2027-03-12', 'Bullet al Vencimiento'),
+        ('PN34D', 'PN34O', 'Pan American Energy (PAE)', 'PAE 2027 Clase 34 (PN34D)', 'Petróleo & Refinación', 6.75, 2, 'Argentina', '2027-03-12', 'Bullet al Vencimiento'),
         
         # Pluspetrol
         ('PLC3D', 'PLC3O', 'Pluspetrol', 'Pluspetrol 2028 (PLC3D)', 'Gas & Petróleo', 7.30, 2, 'Argentina', '2028-04-30', 'Bullet al Vencimiento'),
-        ('PLC4O', 'PLC4D', 'Pluspetrol', 'Pluspetrol 2032 (PLC4O)', 'Gas & Petróleo', 7.75, 2, 'Nueva York', '2032-05-30', 'Bullet al Vencimiento'),
-        ('PLC2O', 'PLC2D', 'Pluspetrol', 'Pluspetrol 2027 (PLC2O)', 'Gas & Petróleo', 6.80, 2, 'Argentina', '2027-11-20', 'Bullet al Vencimiento'),
+        ('PLC4D', 'PLC4O', 'Pluspetrol', 'Pluspetrol 2032 (PLC4D)', 'Gas & Petróleo', 7.75, 2, 'Nueva York', '2032-05-30', 'Bullet al Vencimiento'),
+        ('PLC2D', 'PLC2O', 'Pluspetrol', 'Pluspetrol 2027 (PLC2D)', 'Gas & Petróleo', 6.80, 2, 'Argentina', '2027-11-20', 'Bullet al Vencimiento'),
         
         # Tecpetrol & Pecom
         ('TTCDD', 'TTCDO', 'Tecpetrol (Techint)', 'Tecpetrol 2030 (TTCDD)', 'Gas No Convencional', 7.62, 2, 'Nueva York', '2030-11-03', 'Bullet al Vencimiento'),
         ('TTCBD', 'TTCBO', 'Tecpetrol (Techint)', 'Tecpetrol 2027 (TTCBD)', 'Gas No Convencional', 6.50, 2, 'Argentina', '2027-10-16', 'Bullet al Vencimiento'),
-        ('TTC9O', 'TTC9D', 'Tecpetrol (Techint)', 'Tecpetrol 2029 (TTC9O)', 'Gas No Convencional', 6.25, 2, 'Argentina', '2029-10-24', 'Bullet al Vencimiento'),
+        ('TTC9D', 'TTC9O', 'Tecpetrol (Techint)', 'Tecpetrol 2029 (TTC9D)', 'Gas No Convencional', 6.25, 2, 'Argentina', '2029-10-24', 'Bullet al Vencimiento'),
         ('MCC1D', 'MCC1O', 'Pecom Servicios Energía', 'Pecom 2029 (MCC1D)', 'Servicios Petroleros', 7.95, 2, 'Argentina', '2029-03-10', 'Bullet al Vencimiento'),
         
         # Utilities: TGS, Capex
         ('TSC3D', 'TSC3O', 'Transportadora de Gas del Sur (TGS)', 'TGS 2031 (TSC3D)', 'Transporte de Gas', 8.50, 2, 'Nueva York', '2031-07-24', 'Bullet al Vencimiento'),
-        ('CACBO', 'CACBD', 'Capex', 'Capex 2028 (CACBO)', 'Energía & Hidrocarburos', 8.28, 2, 'Argentina', '2028-06-04', 'Bullet al Vencimiento'),
+        ('CACBD', 'CACBO', 'Capex', 'Capex 2028 (CACBD)', 'Energía & Hidrocarburos', 8.28, 2, 'Argentina', '2028-06-04', 'Bullet al Vencimiento'),
         
         # Agro & Real Estate: Cresud, IRSA
         ('CS47D', 'CS47O', 'Cresud', 'Cresud 2028 (CS47D)', 'Agroindustria & Tierras', 7.05, 2, 'Argentina', '2028-11-15', 'Bullet al Vencimiento'),
@@ -1497,24 +1596,30 @@ def fetch_ons():
         if paridad == 0.0:
             paridad = round(px, 2)
             
-        cupon_pct = float(b_info.get('coupon') or cupon_nom)
+        cupon_pct = round(float(cupon_nom), 2)
         law_raw = b_info.get('bond_law') or default_law
         law = 'Nueva York' if 'ny' in law_raw.lower() or 'lny' in law_raw.lower() else 'Argentina'
         end_date = b_info.get('end_date') or vto_date
+        moneda_on = 'ARS' if (px > 5000 or (ticker.endswith('O') and ticker not in by_ticker)) else 'USD'
         
         days_finish = int(b_info.get('days_to_finish') or max(1, (datetime.datetime.strptime(end_date, '%Y-%m-%d').date() - TODAY).days))
         days_coupon = int(b_info.get('days_to_coupon') or 180)
         
         cashflow_list, last_coupon_date = generate_on_cashflow_table(end_date, cupon_pct, freq, amort_type)
         
-        if last_coupon_date:
-            days_accrued = max(0, (TODAY - last_coupon_date).days)
+        fv_raw = safe_float(b_info.get('fair_value'))
+        if fv_raw and fv_raw > 0:
+            valor_tecnico = round(fv_raw, 2)
+            valor_residual = 100.0 if fv_raw >= 99.0 else round(math.floor(fv_raw), 1)
+            intereses_corridos = round(max(0.0, valor_tecnico - valor_residual), 2)
         else:
-            days_accrued = max(0, int((365.25 / freq) - days_coupon))
-            
-        intereses_corridos = round(100.0 * (cupon_pct / 100.0) * (days_accrued / 365.0), 2)
-        valor_residual = 100.0
-        valor_tecnico = round(valor_residual + intereses_corridos, 2)
+            if last_coupon_date:
+                days_accrued = max(0, (TODAY - last_coupon_date).days)
+            else:
+                days_accrued = max(0, int((365.25 / freq) - days_coupon))
+            intereses_corridos = round(100.0 * (cupon_pct / 100.0) * (days_accrued / 365.0), 2)
+            valor_residual = 100.0
+            valor_tecnico = round(valor_residual + intereses_corridos, 2)
         
         proximo_pago = cashflow_list[0] if cashflow_list else None
         
@@ -1522,6 +1627,10 @@ def fetch_ons():
         hist_series = fetch_real_on_history_rava(ticker)
         if not hist_series:
             hist_series = fetch_real_on_history_rava(alt_ticker)
+        hist_series = clean_isolated_spikes(hist_series)
+
+        raw_dd_on = safe_float(b_info.get('day_difference'))
+        var_1d_on = round(raw_dd_on * 100, 2) if raw_dd_on is not None else None
             
         if hist_series:
             if b_info and TODAY.weekday() < 5 and hist_series[-1]['date'] < TODAY_STR:
@@ -1535,7 +1644,7 @@ def fetch_ons():
             tipo_item = 'market_asset'
         else:
             hist_series = [{'date': TODAY_STR, 'close': px}]
-            vars_dict = {'var_1d': round(float(b_info.get('day_difference') or 0.0) * 100, 2), 'var_1m': 0.0, 'var_12m': 0.0}
+            vars_dict = {'var_1d': var_1d_on if var_1d_on is not None else 0.0, 'var_1m': 0.0, 'var_12m': 0.0}
             tipo_item = 'fixed_income'
             open_px = px
             high_px = px
@@ -1548,11 +1657,11 @@ def fetch_ons():
             'ticker': ticker,
             'emisor': emisor,
             'nombre': full_name,
-            'subtitulo': f"ON USD Ley {law} • {cupon_pct:.2f}% • vto. {end_date[5:7]}/{end_date[:4]}",
+            'subtitulo': f"ON {moneda_on} Ley {law} • {cupon_pct:.2f}% • vto. {end_date[5:7]}/{end_date[:4]}",
             'categoria': 'Obligaciones Negociables (ONs)',
             'subtipo': sector,
             'tipo': tipo_item,
-            'moneda': 'USD',
+            'moneda': moneda_on,
             'precio': px,
             'open': open_px,
             'high': high_px,
@@ -1575,7 +1684,7 @@ def fetch_ons():
             'flujo_fondos': cashflow_list,
             'proximo_pago_fecha': proximo_pago['fecha'] if proximo_pago else '',
             'proximo_pago_monto': f"{proximo_pago['total']:.3f}%" if proximo_pago else '',
-            'var_1d': vars_dict['var_1d'],
+            'var_1d': var_1d_on if var_1d_on is not None else vars_dict['var_1d'],
             'var_1m': vars_dict['var_1m'],
             'var_12m': vars_dict['var_12m'],
         })
@@ -1741,19 +1850,21 @@ def build_yield_curves(bonos_list, ons_list):
             'ley': b.get('ley', 'Argentina')
         }
         
-        # Clasificar en su curva correspondiente
-        if any(k in sub or k in nom or k in sym for k in categories_keys['soberanos_usd']):
-            raw_buckets['soberanos_usd'].append(pt)
-        elif any(k in sub or k in nom or k in sym for k in categories_keys['bonos_cer']):
+        # Clasificar estrictamente por subtipo (evitando duplicados ARS/USD en curvas USD y Duales en CER)
+        if 'soberano' in sub:
+            if b.get('moneda') == 'USD':
+                raw_buckets['soberanos_usd'].append(pt)
+        elif 'cer' in sub:
             raw_buckets['bonos_cer'].append(pt)
-        elif any(k in sub or k in nom or k in sym for k in categories_keys['lecaps']):
+        elif 'lecap' in sub or 'tasa fija' in sub:
             raw_buckets['lecaps'].append(pt)
-        elif any(k in sub or k in nom or k in sym for k in categories_keys['tamar_badlar']):
+        elif 'tamar' in sub or 'badlar' in sub:
             raw_buckets['tamar_badlar'].append(pt)
-        elif any(k in sub or k in nom or k in sym for k in categories_keys['dolar_linked']):
+        elif 'linked' in sub:
             raw_buckets['dolar_linked'].append(pt)
-        elif any(k in sub or k in nom or k in sym for k in categories_keys['bopreal']):
-            raw_buckets['bopreal'].append(pt)
+        elif 'bopreal' in sub:
+            if b.get('moneda') == 'USD':
+                raw_buckets['bopreal'].append(pt)
             
     for o in ons_list:
         raw_buckets['ons_usd'].append({
@@ -1766,7 +1877,7 @@ def build_yield_curves(bonos_list, ons_list):
             'dias_vto': o.get('dias_vto'),
             'precio': o.get('precio'),
             'paridad': o.get('paridad_pct', 100.0),
-            'cupon': o.get('cupon'),
+            'cupon': o.get('cupon_anual_pct'),
             'ley': o.get('ley', 'Nueva York')
         })
 
@@ -2800,7 +2911,7 @@ def main():
     def process_yahoo_group(cfg, cat_name, sec_key, icon):
         nonlocal stats_skipped, stats_updated
         # Cada pasada consulta activamente las cotizaciones oficiales para capturar los cierres definitivos
-        items, s_map = fetch_yahoo_market_group(cfg, cat_name)
+        items, s_map = fetch_yahoo_market_group(cfg, cat_name, prev_series=prev_series)
         master_dataset['secciones'][sec_key] = {'titulo': cat_name, 'icono': icon, 'items': items}
         all_series.update(s_map)
         stats_updated += len(items)
