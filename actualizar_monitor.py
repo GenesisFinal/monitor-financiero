@@ -1,6 +1,10 @@
 from bs4 import BeautifulSoup
 import os, json, time, math, requests, datetime
 import yfinance as yf
+try:
+    yf.set_tz_cache_location('/tmp/yf_tz_cache')
+except Exception:
+    pass
 import pandas as pd
 import numpy as np
 
@@ -138,6 +142,51 @@ def calc_mas(series):
     ma50 = round(float(np.mean(closes[-50:])), 2) if len(closes) >= 50 else round(float(np.mean(closes)), 2)
     ma200 = round(float(np.mean(closes[-200:])), 2) if len(closes) >= 200 else round(float(np.mean(closes)), 2)
     return ma50, ma200
+
+def sync_series_with_official_quote(hist_series, official_price, t_info=None, is_24_7=False):
+    """Anexa o actualiza la cotización oficial del día sin sobrescribir cierres históricos previos."""
+    if not hist_series or official_price is None:
+        return hist_series
+    t_info = t_info if isinstance(t_info, dict) else {}
+    rmt = t_info.get('regularMarketTime')
+    if isinstance(rmt, (int, float)) and rmt > 0:
+        official_dt = datetime.datetime.fromtimestamp(rmt).strftime('%Y-%m-%d')
+        if official_dt > TODAY_STR:
+            official_dt = TODAY_STR
+    else:
+        official_dt = TODAY_STR if is_24_7 else hist_series[-1]['date']
+
+    px = round(float(official_price), 4)
+    last_dt = hist_series[-1]['date']
+    if official_dt > last_dt:
+        if is_24_7 or datetime.date.fromisoformat(official_dt).weekday() < 5:
+            hist_series.append({
+                'date': official_dt,
+                'time': official_dt,
+                'open': round(safe_float(t_info.get('regularMarketOpen')) or px, 4),
+                'high': round(safe_float(t_info.get('regularMarketDayHigh')) or px, 4),
+                'low': round(safe_float(t_info.get('regularMarketDayLow')) or px, 4),
+                'close': px,
+                'volume': safe_float(t_info.get('regularMarketVolume'), 0)
+            })
+    elif official_dt == last_dt:
+        hist_series[-1]['close'] = px
+    return hist_series
+
+def download_yf_single_fallback(sym, period='10y', auto_adjust=True):
+    """Fallback individual con reintento ante bloqueos transitorios de yfinance."""
+    for attempt in range(2):
+        try:
+            df_fb = yf.Ticker(sym).history(period=period, auto_adjust=auto_adjust)
+            if df_fb is not None and not df_fb.empty and 'Close' in df_fb.columns:
+                df_fb = df_fb.dropna(subset=['Close'])
+                if not df_fb.empty:
+                    return df_fb
+        except Exception:
+            pass
+        if attempt == 0:
+            time.sleep(1)
+    return None
 
 def fetch_dolar():
     print('-> Obteniendo cotizaciones de Dólar (100% cierres reales ArgentinaDatos + DolarAPI)...')
@@ -462,19 +511,26 @@ def fetch_yahoo_market_group(tickers_config, category_name):
     symbols = [item['symbol'] for item in tickers_config]
     try:
         tickers_str = ' '.join(symbols)
-        data = yf.download(tickers_str, period='10y', interval='1d', group_by='ticker', auto_adjust=True, progress=False)
+        data = yf.download(tickers_str, period='10y', interval='1d', group_by='ticker', auto_adjust=True, progress=False, threads=False)
         for item in tickers_config:
             sym = item['symbol']
             try:
-                if len(symbols) == 1: df = data
-                else: df = data[sym] if sym in data.columns.levels[0] else None
-                
-                if df is None or df.empty or 'Close' not in df.columns:
-                    t = yf.Ticker(sym)
-                    df = t.history(period='10y', auto_adjust=True)
-                    
-                if df is not None and not df.empty:
+                if len(symbols) == 1:
+                    df = data
+                elif isinstance(data.columns, pd.MultiIndex) and sym in data.columns.levels[0]:
+                    df = data[sym]
+                else:
+                    df = None
+
+                if df is not None and 'Close' in df.columns:
                     df = df.dropna(subset=['Close'])
+                else:
+                    df = None
+
+                if df is None or df.empty:
+                    df = download_yf_single_fallback(sym, period='10y', auto_adjust=True)
+
+                if df is not None and not df.empty:
                     hist_series = []
                     for idx, row in df.iterrows():
                         dt_str = idx.strftime('%Y-%m-%d')
@@ -486,9 +542,20 @@ def fetch_yahoo_market_group(tickers_config, category_name):
                             'close': safe_float(row['Close']),
                             'volume': safe_float(row.get('Volume', 0))
                         })
+                    is_crypto = item['id'].startswith('CRYPTO_')
                     # Filtrar velas intradía de ruedas futuras no cerradas (ej: Asia al día siguiente)
-                    while hist_series and hist_series[-1]['date'] > TODAY_STR:
-                        hist_series.pop()
+                    if is_crypto:
+                        existing_dates = {p['date'] for p in hist_series if p['date'] <= TODAY_STR}
+                        if hist_series and hist_series[-1]['date'] > TODAY_STR and TODAY_STR not in existing_dates:
+                            hist_series[-1]['date'] = TODAY_STR
+                            while len(hist_series) > 1 and hist_series[-2]['date'] > TODAY_STR:
+                                hist_series.pop(-2)
+                        else:
+                            while hist_series and hist_series[-1]['date'] > TODAY_STR:
+                                hist_series.pop()
+                    else:
+                        while hist_series and hist_series[-1]['date'] > TODAY_STR:
+                            hist_series.pop()
 
                     # Complementar S&P Merval (^MERV) con datos oficiales de BYMA / Rava si Yahoo tiene rezago
                     if sym == '^MERV':
@@ -516,11 +583,7 @@ def fetch_yahoo_market_group(tickers_config, category_name):
                             hist_series = [pts_merv[d] for d in sorted(pts_merv.keys())]
 
                     if hist_series:
-                        last_pt = hist_series[-1]
-                        last_close = last_pt['close']
-                        vars_dict = calc_variations(hist_series)
-                        ma50, ma200 = calc_mas(hist_series)
-                        
+                        last_close = hist_series[-1]['close']
                         mcap = None
                         t_info = {}
                         if sym != '^MERV':
@@ -528,20 +591,24 @@ def fetch_yahoo_market_group(tickers_config, category_name):
                                 t_info = yf.Ticker(sym).info or {}
                                 mcap = t_info.get('marketCap')
                             except Exception: pass
-                        
+
                         official_price = safe_float(t_info.get('regularMarketPrice')) or last_close
+                        if sym != '^MERV':
+                            sync_series_with_official_quote(hist_series, official_price, t_info, is_24_7=is_crypto)
+
+                        last_pt = hist_series[-1]
+                        vars_dict = calc_variations(hist_series)
+                        ma50, ma200 = calc_mas(hist_series)
+
                         official_pct = t_info.get('regularMarketChangePercent')
                         official_prev = safe_float(t_info.get('regularMarketPreviousClose'))
-                        
+
                         if official_pct is not None:
                             var_1d = round(float(official_pct), 2)
                         elif official_prev and official_price:
                             var_1d = round(((official_price - official_prev) / official_prev) * 100, 2)
                         else:
                             var_1d = vars_dict['var_1d']
-                            
-                        # Sincronizar el último precio con la cotización oficial
-                        last_pt['close'] = official_price
                         
                         entry = {
                             'id': item['id'],
@@ -574,7 +641,83 @@ def fetch_yahoo_market_group(tickers_config, category_name):
         print(f'Error downloading {category_name} from Yahoo: {e}')
     return results, series_map
 
+def fetch_cafci_pb_get():
+    """Descarga y parsea la planilla diaria oficial de CAFCI (XLSX via stdlib zipfile/ElementTree)."""
+    import io, re, unicodedata, zipfile
+    import xml.etree.ElementTree as ET
+
+    def _norm(s):
+        s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode('ascii').lower()
+        return re.sub(r'[^a-z0-9]+', ' ', s).strip()
+
+    cafci_exact, cafci_norm = {}, {}
+    try:
+        r_c = requests.get('https://api.pub.cafci.org.ar/pb_get', headers=HEADERS, timeout=25)
+        if r_c.status_code != 200 or len(r_c.content) < 5000:
+            print(f'   [CAFCI pb_get] HTTP {r_c.status_code}, len={len(r_c.content)}')
+            return cafci_exact, cafci_norm
+
+        ns = {'s': 'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
+        dt_pat = re.compile(r'^(\d{2})/(\d{2})/(\d{2})$')
+        with zipfile.ZipFile(io.BytesIO(r_c.content)) as zf:
+            shared = []
+            if 'xl/sharedStrings.xml' in zf.namelist():
+                root_s = ET.fromstring(zf.read('xl/sharedStrings.xml'))
+                for si in root_s.findall('s:si', ns):
+                    shared.append(''.join(t.text or '' for t in si.findall('.//s:t', ns)))
+            root = ET.fromstring(zf.read('xl/worksheets/sheet1.xml'))
+            for row_idx, row in enumerate(root.findall('.//s:sheetData/s:row', ns)):
+                if row_idx < 5:
+                    continue
+                vals = {}
+                for c in row.findall('s:c', ns):
+                    ref = c.attrib.get('r', '')
+                    col = ''.join(ch for ch in ref if ch.isalpha())
+                    if col not in ('A', 'E', 'F', 'H', 'K', 'O', 'X', 'AE', 'AF', 'AG', 'AL'):
+                        continue
+                    t = c.attrib.get('t', '')
+                    if t == 'inlineStr':
+                        v = ''.join(x.text or '' for x in c.findall('.//s:t', ns))
+                    else:
+                        ve = c.find('s:v', ns)
+                        v = ve.text if ve is not None else ''
+                        if t == 's' and v.isdigit():
+                            v = shared[int(v)]
+                    vals[col] = v
+                nom = (vals.get('A') or '').strip()
+                raw_dt = (vals.get('E') or '').strip()
+                m_dt = dt_pat.match(raw_dt)
+                if not nom or not m_dt:
+                    continue
+                dd, mm, yy = m_dt.groups()
+                fecha = f'20{yy}-{mm}-{dd}'
+                if fecha > TODAY_STR:
+                    continue
+                vcp = safe_float(vals.get('F'))
+                if not vcp or vcp <= 0:
+                    continue
+                entry = {
+                    'nombre': nom,
+                    'fecha': fecha,
+                    'vcp': vcp,
+                    'var_1d': safe_float(vals.get('H')),
+                    'var_ytd': safe_float(vals.get('K')),
+                    'patrimonio': safe_float(vals.get('O')),
+                    'gestora': (vals.get('X') or '').strip() or None,
+                    'adm_sg': safe_float(vals.get('AE')),
+                    'adm_sd': safe_float(vals.get('AF')),
+                    'gastos': safe_float(vals.get('AG')),
+                    'plazo_liq': (vals.get('AL') or '').strip(),
+                }
+                cafci_exact[nom.lower()] = entry
+                cafci_norm[_norm(nom)] = entry
+        print(f'   [CAFCI pb_get] {len(cafci_exact)} fondos oficiales parseados.')
+    except Exception as e:
+        print(f'   [CAFCI pb_get Error] {e}')
+    return cafci_exact, cafci_norm
+
 def fetch_fci(is_reconciliation_round=False, prev_items=None, prev_series_map=None):
+    import re, unicodedata
     if is_reconciliation_round:
         print('-> [FCI 06:17 ART] Ejecutando Reconciliación Total Obligatoria y Detección de Rectificaciones en CAFCI...')
     else:
@@ -603,21 +746,30 @@ def fetch_fci(is_reconciliation_round=False, prev_items=None, prev_series_map=No
         print(f'   [CompararFondos Error] {e}')
 
     if not funds:
-        print('   [Fallback CAFCI / ArgentinaDatos] Consultando últimos cierres en ArgentinaDatos y base persistente...')
+        print('   [Fallback Oficial CAFCI pb_get + ArgentinaDatos] Consultando planilla diaria oficial de CAFCI...')
+        def _norm_fci(s):
+            s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode('ascii').lower()
+            return re.sub(r'[^a-z0-9]+', ' ', s).strip()
+
+        cafci_exact, cafci_norm = fetch_cafci_pb_get()
         arg_latest = {}
-        for cat_ad in ['mercadoDinero', 'rentaFija', 'rentaVariable', 'rentaMixta', 'otros']:
-            try:
-                r_ad = requests.get(f'https://api.argentinadatos.com/v1/finanzas/fci/{cat_ad}/ultimo', headers=headers, timeout=10)
-                if r_ad.status_code == 200:
-                    for row in r_ad.json():
-                        fn = (row.get('fondo') or '').strip()
-                        vcp = safe_float(row.get('vcp'))
-                        dt = row.get('fecha')
-                        pat = safe_float(row.get('patrimonio'))
-                        if fn and vcp and dt:
-                            arg_latest[fn.lower()] = {'vcp': vcp, 'fecha': dt, 'patrimonio': pat}
-            except Exception:
-                pass
+        arg_norm = {}
+        if len(cafci_exact) < 50:
+            for cat_ad in ['mercadoDinero', 'rentaFija', 'rentaVariable', 'rentaMixta', 'otros']:
+                try:
+                    r_ad = requests.get(f'https://api.argentinadatos.com/v1/finanzas/fci/{cat_ad}/ultimo', headers=headers, timeout=10)
+                    if r_ad.status_code == 200:
+                        for row in r_ad.json():
+                            fn = (row.get('fondo') or '').strip()
+                            vcp = safe_float(row.get('vcp'))
+                            dt = row.get('fecha')
+                            pat = safe_float(row.get('patrimonio'))
+                            if fn and vcp and dt:
+                                rec = {'vcp': vcp, 'fecha': dt, 'patrimonio': pat}
+                                arg_latest[fn.lower()] = rec
+                                arg_norm[_norm_fci(fn)] = rec
+                except Exception:
+                    pass
 
         base_items = list(prev_items) if prev_items else []
         if not base_items and os.path.exists('master_dataset.json'):
@@ -630,11 +782,76 @@ def fetch_fci(is_reconciliation_round=False, prev_items=None, prev_series_map=No
 
         results = []
         series_map = {}
+        matched_cafci = 0
+        max_dt_cafci = ''
         for it in base_items:
             fid = it.get('id')
-            nom = it.get('nombre', '')
+            nom = (it.get('nombre') or '').strip()
+            nom_l = nom.lower()
+            nom_n = _norm_fci(nom)
             hist_series = list(accum_db.get(fid) or (prev_series_map or {}).get(fid) or [])
-            ad_match = arg_latest.get(nom.lower())
+
+            cf_match = cafci_exact.get(nom_l) or cafci_norm.get(nom_n)
+            if cf_match and cf_match.get('vcp', 0) > 0 and cf_match.get('fecha'):
+                vcp_new = cf_match['vcp']
+                dt_new = cf_match['fecha']
+                ratio_ok = True
+                if hist_series and hist_series[-1].get('close', 0) > 0:
+                    last_c = hist_series[-1]['close']
+                    ratio_ok = (0.5 <= (vcp_new / last_c) <= 2.0)
+                if ratio_ok:
+                    if not hist_series:
+                        hist_series = [{'date': dt_new, 'close': round(vcp_new, 4)}]
+                    elif hist_series[-1]['date'] == dt_new:
+                        hist_series[-1]['close'] = round(vcp_new, 4)
+                    elif hist_series[-1]['date'] < dt_new:
+                        hist_series.append({'date': dt_new, 'close': round(vcp_new, 4)})
+                    matched_cafci += 1
+                    if dt_new > max_dt_cafci:
+                        max_dt_cafci = dt_new
+
+                    if cf_match.get('patrimonio') and cf_match['patrimonio'] > 0:
+                        it['patrimonio'] = cf_match['patrimonio']
+                        it['patrimonio_formato'] = format_patrimonio_latino(cf_match['patrimonio'])
+                    adm_sg = cf_match.get('adm_sg') or 0.0
+                    adm_sd = cf_match.get('adm_sd') or 0.0
+                    gastos = cf_match.get('gastos') or 0.0
+                    c_tot = round(adm_sg + adm_sd + gastos, 2)
+                    if c_tot > 0:
+                        it['costo_total'] = c_tot
+                        it['costo_gerente'] = round(adm_sg, 2) if adm_sg > 0 else it.get('costo_gerente')
+                        it['costo_depositario'] = round(adm_sd, 2) if adm_sd > 0 else it.get('costo_depositario')
+                    plz = cf_match.get('plazo_liq', '')
+                    if plz.isdigit():
+                        it['plazo_liquidacion'] = f'T+{plz}'
+
+                    accum_db[fid] = hist_series
+                    series_map[fid] = hist_series
+                    it['precio'] = hist_series[-1]['close']
+                    it['vcp'] = hist_series[-1]['close']
+                    it['fecha_vcp'] = hist_series[-1]['date']
+                    vars_f = calc_variations(hist_series)
+                    it['var_1d'] = round(cf_match['var_1d'], 2) if cf_match.get('var_1d') is not None else vars_f['var_1d']
+                    it['var_1m'] = vars_f['var_1m']
+                    it['var_12m'] = vars_f['var_12m']
+                    if cf_match.get('var_ytd') is not None:
+                        it['var_ytd'] = round(cf_match['var_ytd'], 2)
+                    if it.get('tna') is not None and len(hist_series) >= 15:
+                        last_dt_obj = datetime.date.fromisoformat(hist_series[-1]['date'])
+                        target_dt_obj = last_dt_obj - datetime.timedelta(days=30)
+                        ref_pt = min(
+                            hist_series[:-1],
+                            key=lambda p: abs((datetime.date.fromisoformat(p['date']) - target_dt_obj).days)
+                        )
+                        days_diff = (last_dt_obj - datetime.date.fromisoformat(ref_pt['date'])).days
+                        ref_close = safe_float(ref_pt.get('close'))
+                        if days_diff >= 15 and ref_close and ref_close > 0:
+                            it['tna'] = round(((vcp_new / ref_close) - 1.0) * (365.0 / days_diff) * 100.0, 2)
+                    results.append(it)
+                    continue
+
+            # Fallback por fondo a ArgentinaDatos si no hubo match en CAFCI
+            ad_match = arg_latest.get(nom_l) or arg_norm.get(nom_n)
             if ad_match and hist_series:
                 last_c = hist_series[-1]['close']
                 if last_c > 0 and 0.75 <= (ad_match['vcp'] / last_c) <= 1.35:
@@ -661,6 +878,7 @@ def fetch_fci(is_reconciliation_round=False, prev_items=None, prev_series_map=No
                 json.dump(accum_db, f, separators=(',', ':'), ensure_ascii=False)
         except Exception:
             pass
+        print(f'   [CAFCI Oficial pb_get] {matched_cafci}/{len(base_items)} FCIs actualizados (fecha máx: {max_dt_cafci or "N/A"}).')
         return results, series_map
 
     cat_buckets = {
@@ -1049,7 +1267,8 @@ def fetch_bonos_lecaps():
             valor_tec = round(safe_float(b_data.get('fair_value', 100)), 2)
             dias_finish = int(b_data.get('days_to_finish', 0)) if b_data.get('days_to_finish') else None
             cupon_anual = round(safe_float(b_data.get('coupon', cupon_def)), 2)
-            var_1d_val = round(safe_float(b_data.get('day_difference', 0)), 2)
+            raw_dd = safe_float(b_data.get('day_difference'))
+            var_1d_val = round(raw_dd * 100, 2) if raw_dd is not None else None
             subtit = b_data.get('short_description') or f'{subtipo} • Ley {ley}'
             isin_code = b_data.get('isin') or f'AR{ticker}BOND'
             fecha_vto_str = b_data.get('end_date') or (today + datetime.timedelta(days=dias_finish if dias_finish else 365)).strftime('%Y-%m-%d')
@@ -1062,7 +1281,7 @@ def fetch_bonos_lecaps():
             valor_tec = 100.0
             dias_finish = 720
             cupon_anual = cupon_def
-            var_1d_val = 0.0
+            var_1d_val = None
             subtit = f'{subtipo} • Ley {ley}'
             isin_code = f'AR{ticker}BOND'
             fecha_vto_str = '2027-10-31'
@@ -1131,7 +1350,7 @@ def fetch_bonos_lecaps():
             'proximo_pago_monto': f"{'US$' if moneda == 'USD' else '$'} {cf_list[0]['total']:.2f} por 100 VN" if cf_list else '-',
             'cashflow': cf_list,
             'subtitulo': subtit,
-            'var_1d': var_1d_val if var_1d_val != 0 else vars_dict['var_1d'],
+            'var_1d': var_1d_val if var_1d_val is not None else vars_dict['var_1d'],
             'var_1m': vars_dict['var_1m'],
             'var_12m': vars_dict['var_12m']
         }
@@ -1263,7 +1482,7 @@ def fetch_ons():
         
         px = float(b_info.get('last_price') or 100.0)
         tir_raw = float(b_info.get('tir_val') or b_info.get('tir') or 0.0)
-        tir = round(tir_raw * 100 if 0 < tir_raw < 1 else tir_raw, 2)
+        tir = round(tir_raw * 100 if -1.0 < tir_raw < 1.0 and tir_raw != 0.0 else tir_raw, 2)
         if tir == 0.0:
             tir = round(cupon_nom * (100.0 / px), 2)
             
@@ -1316,7 +1535,7 @@ def fetch_ons():
             tipo_item = 'market_asset'
         else:
             hist_series = [{'date': TODAY_STR, 'close': px}]
-            vars_dict = {'var_1d': round(float(b_info.get('day_difference') or 0.0), 2), 'var_1m': 0.0, 'var_12m': 0.0}
+            vars_dict = {'var_1d': round(float(b_info.get('day_difference') or 0.0) * 100, 2), 'var_1m': 0.0, 'var_12m': 0.0}
             tipo_item = 'fixed_income'
             open_px = px
             high_px = px
@@ -1786,7 +2005,7 @@ def fetch_acciones_mundiales_screeners():
     ))
     
     try:
-        df_all = yf.download(all_candidates, period="10y", interval="1d", group_by='ticker', auto_adjust=True, progress=False)
+        df_all = yf.download(all_candidates, period="10y", interval="1d", group_by='ticker', auto_adjust=True, progress=False, threads=False)
     except Exception as e:
         print(f"   [Error downloading stock history]: {e}")
         df_all = pd.DataFrame()
@@ -1799,14 +2018,24 @@ def fetch_acciones_mundiales_screeners():
         if isinstance(df_all.columns, pd.MultiIndex):
             if sym in df_all.columns.levels[0]:
                 df_sub = df_all[sym].dropna(subset=['Close'])
-        else:
+        elif not df_all.empty and 'Close' in df_all.columns:
             df_sub = df_all.dropna(subset=['Close'])
+
+        if df_sub is None or df_sub.empty:
+            df_sub = download_yf_single_fallback(sym, period='10y', auto_adjust=True)
             
         if df_sub is not None and not df_sub.empty and len(df_sub) >= 2:
             closes = df_sub['Close'].tolist()
             dates = df_sub.index.strftime('%Y-%m-%d').tolist()
-            last_px = round(float(closes[-1]), 2)
-            prev_px = round(float(closes[-2]), 2)
+            series_pts = [
+                {'date': d, 'time': d, 'close': round(float(c), 2), 'open': round(float(c), 2), 'high': round(float(c), 2), 'low': round(float(c), 2), 'volume': 0}
+                for d, c in zip(dates, closes)
+                if d <= TODAY_STR
+            ]
+            if len(series_pts) < 2:
+                continue
+            last_px = series_pts[-1]['close']
+            prev_px = series_pts[-2]['close']
             
             t_info = {}
             try:
@@ -1826,18 +2055,12 @@ def fetch_acciones_mundiales_screeners():
                 var_1d = round(((last_px - prev_px) / prev_px) * 100, 2)
                 
             last_px = official_price
-            
-            var_1m = round(((last_px - closes[-22]) / closes[-22]) * 100, 2) if len(closes) >= 22 else None
-            var_12m = round(((last_px - closes[-250]) / closes[-250]) * 100, 2) if len(closes) >= 250 else round(((last_px - closes[0]) / closes[0]) * 100, 2)
+            sync_series_with_official_quote(series_pts, official_price, t_info, is_24_7=False)
+            vars_eq = calc_variations(series_pts)
+            var_1m = vars_eq['var_1m'] if len(series_pts) >= 22 else None
+            var_12m = vars_eq['var_12m']
             
             vol = float(df_sub['Volume'].iloc[-1]) if 'Volume' in df_sub and not df_sub['Volume'].empty else 0.0
-            
-            series_pts = [
-                {'date': d, 'time': d, 'close': round(float(c), 2), 'open': round(float(c), 2), 'high': round(float(c), 2), 'low': round(float(c), 2), 'volume': 0}
-                for d, c in zip(dates, closes)
-            ]
-            if series_pts:
-                series_pts[-1]['close'] = official_price
             
             stock_metrics[sym] = {
                 'symbol': sym,
@@ -1985,13 +2208,13 @@ def fetch_cedears_screeners():
     us_syms = list(set([c['us'] for c in CEDEARS_MASTER_CONFIG]))
     
     try:
-        df_ba = yf.download(ba_syms, period="10y", interval="1d", group_by='ticker', auto_adjust=True, progress=False)
+        df_ba = yf.download(ba_syms, period="10y", interval="1d", group_by='ticker', auto_adjust=True, progress=False, threads=False)
     except Exception as e:
         print(f"   [Error downloading CEDEARs BYMA]: {e}")
         df_ba = pd.DataFrame()
         
     try:
-        df_us = yf.download(us_syms, period="5d", interval="1d", group_by='ticker', auto_adjust=True, progress=False)
+        df_us = yf.download(us_syms, period="5d", interval="1d", group_by='ticker', auto_adjust=True, progress=False, threads=False)
     except Exception as e:
         print(f"   [Error downloading US underlying]: {e}")
         df_us = pd.DataFrame()
@@ -2237,13 +2460,13 @@ def fetch_etfs():
     cedear_symbols = [e['cedear_sym'] for e in CONFIG_ETFS if e.get('cedear_sym')]
     
     try:
-        df_etfs = yf.download(all_symbols, period="10y", interval="1d", group_by='ticker', progress=False)
+        df_etfs = yf.download(all_symbols, period="10y", interval="1d", group_by='ticker', progress=False, threads=False)
     except Exception as e:
         print(f"   [Error downloading ETFs]: {e}")
         df_etfs = pd.DataFrame()
         
     try:
-        df_cedears = yf.download(cedear_symbols, period="5d", interval="1d", group_by='ticker', progress=False) if cedear_symbols else pd.DataFrame()
+        df_cedears = yf.download(cedear_symbols, period="5d", interval="1d", group_by='ticker', progress=False, threads=False) if cedear_symbols else pd.DataFrame()
     except Exception as e:
         print(f"   [Error downloading CEDEARs]: {e}")
         df_cedears = pd.DataFrame()
@@ -2260,8 +2483,11 @@ def fetch_etfs():
         if isinstance(df_etfs.columns, pd.MultiIndex):
             if sym in df_etfs.columns.levels[0]:
                 df_sub = df_etfs[sym].dropna(subset=['Close'])
-        else:
+        elif not df_etfs.empty and 'Close' in df_etfs.columns:
             df_sub = df_etfs.dropna(subset=['Close'])
+
+        if df_sub is None or df_sub.empty:
+            df_sub = download_yf_single_fallback(sym, period='10y', auto_adjust=False)
             
         precio_usd = None
         var_1d = None
@@ -2271,37 +2497,36 @@ def fetch_etfs():
         if df_sub is not None and not df_sub.empty:
             closes = df_sub['Close'].tolist()
             dates = df_sub.index.strftime('%Y-%m-%d').tolist()
-            precio_usd = round(float(closes[-1]), 2)
-            
-            t_info = {}
-            try:
-                t_info = yf.Ticker(sym).info or {}
-            except Exception: pass
-            
-            official_price = safe_float(t_info.get('regularMarketPrice')) or precio_usd
-            official_pct = t_info.get('regularMarketChangePercent')
-            official_prev = safe_float(t_info.get('regularMarketPreviousClose'))
-            
-            if official_pct is not None:
-                var_1d = round(float(official_pct), 2)
-            elif official_prev and official_price:
-                var_1d = round(((official_price - official_prev) / official_prev) * 100, 2)
-            elif len(closes) >= 2:
-                var_1d = round(((closes[-1] - closes[-2]) / closes[-2]) * 100, 2)
-                
-            precio_usd = official_price
-            
-            if len(closes) >= 22:
-                var_1m = round(((closes[-1] - closes[-22]) / closes[-22]) * 100, 2)
-            if len(closes) >= 250:
-                var_12m = round(((closes[-1] - closes[-250]) / closes[-250]) * 100, 2)
-            elif len(closes) > 0:
-                var_12m = round(((closes[-1] - closes[0]) / closes[0]) * 100, 2)
-                
-            series_map[conf['id']] = [
+            series_pts = [
                 {'date': d, 'time': d, 'close': round(float(c), 2), 'open': round(float(c), 2), 'high': round(float(c), 2), 'low': round(float(c), 2), 'volume': 0}
                 for d, c in zip(dates, closes)
+                if d <= TODAY_STR
             ]
+            if series_pts:
+                precio_usd = series_pts[-1]['close']
+                t_info = {}
+                try:
+                    t_info = yf.Ticker(sym).info or {}
+                except Exception: pass
+                
+                official_price = safe_float(t_info.get('regularMarketPrice')) or precio_usd
+                official_pct = t_info.get('regularMarketChangePercent')
+                official_prev = safe_float(t_info.get('regularMarketPreviousClose'))
+                
+                if official_pct is not None:
+                    var_1d = round(float(official_pct), 2)
+                elif official_prev and official_price:
+                    var_1d = round(((official_price - official_prev) / official_prev) * 100, 2)
+                elif len(series_pts) >= 2:
+                    var_1d = round(((series_pts[-1]['close'] - series_pts[-2]['close']) / series_pts[-2]['close']) * 100, 2)
+                    
+                precio_usd = official_price
+                sync_series_with_official_quote(series_pts, official_price, t_info, is_24_7=False)
+                vars_etf = calc_variations(series_pts)
+                if len(series_pts) >= 22:
+                    var_1m = vars_etf['var_1m']
+                var_12m = vars_etf['var_12m']
+                series_map[conf['id']] = series_pts
             
         precio_ars = None
         ccl_impl = None
@@ -2381,7 +2606,7 @@ def fetch_tasas_internacionales(prev_series):
         for p_old in prev_series.get(tid, []):
             dt_old = p_old.get('date')
             cl_old = safe_float(p_old.get('close'))
-            if dt_old and cl_old is not None:
+            if dt_old and dt_old <= TODAY_STR and cl_old is not None:
                 pts_by_dt[dt_old] = round(cl_old, decimals)
 
         if tid == 'TASA_FED_FUNDS':
@@ -2431,7 +2656,7 @@ def fetch_tasas_internacionales(prev_series):
                             if len(parts) > max(idx_dt, idx_val):
                                 dt_e = parts[idx_dt]
                                 val_e = safe_float(parts[idx_val])
-                                if dt_e and dt_e >= '2016-01-01' and val_e is not None:
+                                if dt_e and dt_e >= '2016-01-01' and dt_e <= TODAY_STR and val_e is not None:
                                     if datetime.date.fromisoformat(dt_e).weekday() < 5:
                                         pts_by_dt[dt_e] = round(val_e, decimals)
             except Exception as e:
@@ -2735,11 +2960,7 @@ def main():
     if TODAY.weekday() < 5:
         us_op_dates.add(TODAY_STR)
 
-    print('-> Guardando master_dataset.json...')
-    with open('master_dataset.json', 'w', encoding='utf-8') as f:
-        json.dump(master_dataset, f, ensure_ascii=False, indent=2)
-        
-    print('-> Compactando y guardando series_historicas.json (solo ruedas con operación real)...')
+    print('-> Compactando series_historicas.json (solo ruedas con operación real)...')
     compact_series = {}
     intl_tasa_ids = {'TASA_FED_FUNDS', 'TASA_ECB_DEP', 'TASA_SOFR', 'TASA_SOFR_30D', 'TASA_SOFR_90D', 'TASA_US10Y', 'TASA_US3M', 'TASA_US30Y'}
     us_holiday_exempt_tasas = {'TASA_ECB_DEP', 'TASA_SOFR', 'TASA_SOFR_30D', 'TASA_SOFR_90D'}
@@ -2768,6 +2989,24 @@ def main():
             compact_series[k] = clean_pts
         elif isinstance(v, list):
             compact_series[k] = v
+
+    # Recalcular variaciones de Tasas Locales contra sus series compactadas (sin feriados)
+    for item in master_dataset['secciones'].get('tasas_locales', {}).get('items', []):
+        iid = item.get('id')
+        if iid in ['INFLACION_IPC_INDEC', 'INFLACION_IPC_INTERANUAL']:
+            continue
+        c_pts = compact_series.get(iid) or []
+        if len(c_pts) >= 2:
+            vars_loc = calc_variations(c_pts)
+            item['var_1d'] = vars_loc['var_1d']
+            item['var_1m'] = vars_loc['var_1m']
+            item['var_12m'] = vars_loc['var_12m']
+
+    print('-> Guardando master_dataset.json...')
+    with open('master_dataset.json', 'w', encoding='utf-8') as f:
+        json.dump(master_dataset, f, ensure_ascii=False, indent=2)
+
+    print('-> Guardando series_historicas.json...')
     with open('series_historicas.json', 'w', encoding='utf-8') as f:
         json.dump(compact_series, f, separators=(',', ':'), ensure_ascii=False)
 
