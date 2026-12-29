@@ -243,14 +243,14 @@ def fetch_dolar():
                     pass
                 
                 f_act_dt = str(item.get('fechaActualizacion', ''))[:10]
-                if precio and f_act_dt == TODAY_STR and (is_cripto or TODAY.weekday() < 5):
+                if precio and f_act_dt and f_act_dt <= TODAY_STR and (is_cripto or datetime.date.fromisoformat(f_act_dt).weekday() < 5):
                     if hist_series:
-                        if hist_series[-1]['date'] == TODAY_STR:
+                        if hist_series[-1]['date'] == f_act_dt:
                             hist_series[-1]['close'] = round(precio, 2)
-                        elif hist_series[-1]['date'] < TODAY_STR:
-                            hist_series.append({'date': TODAY_STR, 'close': round(precio, 2)})
+                        elif hist_series[-1]['date'] < f_act_dt:
+                            hist_series.append({'date': f_act_dt, 'close': round(precio, 2)})
                     else:
-                        hist_series = [{'date': TODAY_STR, 'close': round(precio, 2)}]
+                        hist_series = [{'date': f_act_dt, 'close': round(precio, 2)}]
                 elif hist_series:
                     precio = hist_series[-1]['close']
                     
@@ -1360,11 +1360,11 @@ def fetch_bonos_lecaps():
             vr_pct = max(0.0, 100.0 - 10.0 * sum(1 for d_a in amort_dates_29 if d_a <= today_iso))
         elif clean_sym.startswith(('AL30', 'GD30')):
             amort_sched_30 = [
-                ('2024-07-09', 4.0), ('2025-01-09', 4.0),
+                ('2024-07-09', 4.0), ('2025-01-09', 8.0),
                 ('2025-07-09', 8.0), ('2026-01-09', 8.0), ('2026-07-09', 8.0),
                 ('2027-01-09', 8.0), ('2027-07-09', 8.0), ('2028-01-09', 8.0),
                 ('2028-07-09', 8.0), ('2029-01-09', 8.0), ('2029-07-09', 8.0),
-                ('2030-01-09', 10.0), ('2030-07-09', 10.0)
+                ('2030-01-09', 8.0), ('2030-07-09', 8.0)
             ]
             vr_pct = max(0.0, 100.0 - sum(pct for d_a, pct in amort_sched_30 if d_a <= today_iso))
         elif clean_sym.startswith(('AE38', 'GD38')) and today_iso >= '2027-07-09':
@@ -1389,8 +1389,9 @@ def fetch_bonos_lecaps():
         # Usar únicamente ruedas reales operadas (CERO interpolación) y limpiar spikes aislados
         hist_series = clean_isolated_spikes(hist_series)
         if hist_series:
-            if b_data and today.weekday() < 5 and hist_series[-1]['date'] < today_iso:
-                hist_series.append({'date': today_iso, 'open': precio, 'high': precio, 'low': precio, 'close': precio})
+            bon_dt = str(b_data.get('fecha', ''))[:10] if b_data else ''
+            if b_data and bon_dt and bon_dt <= today_iso and datetime.date.fromisoformat(bon_dt).weekday() < 5 and hist_series[-1]['date'] < bon_dt:
+                hist_series.append({'date': bon_dt, 'open': precio, 'high': precio, 'low': precio, 'close': precio})
             else:
                 hist_series[-1]['close'] = precio
             vars_dict = calc_variations(hist_series)
@@ -1633,8 +1634,9 @@ def fetch_ons():
         var_1d_on = round(raw_dd_on * 100, 2) if raw_dd_on is not None else None
             
         if hist_series:
-            if b_info and TODAY.weekday() < 5 and hist_series[-1]['date'] < TODAY_STR:
-                hist_series.append({'date': TODAY_STR, 'open': px, 'high': px, 'low': px, 'close': px})
+            bon_on_dt = str(b_info.get('fecha', ''))[:10] if b_info else ''
+            if b_info and bon_on_dt and bon_on_dt <= TODAY_STR and datetime.date.fromisoformat(bon_on_dt).weekday() < 5 and hist_series[-1]['date'] < bon_on_dt:
+                hist_series.append({'date': bon_on_dt, 'open': px, 'high': px, 'low': px, 'close': px})
             else:
                 hist_series[-1]['close'] = px
             open_px = hist_series[-1].get('open', px)
