@@ -952,7 +952,7 @@
         "symbol": "TML27",
         "nombre": "Bono TAMAR Jul-2027 (TML27)",
         "emisor": "República Argentina",
-        "tir": 32.59,
+        "tir": 32.58,
         "duration": 0.44,
         "dias_vto": 212,
         "precio": 116.7,
@@ -965,11 +965,11 @@
         "symbol": "TMG27",
         "nombre": "Bono TAMAR Ago-2027 (TMG27)",
         "emisor": "República Argentina",
-        "tir": 33.13,
+        "tir": 33.12,
         "duration": 0.5,
         "dias_vto": 244,
         "precio": 126.15,
-        "paridad": 98.61,
+        "paridad": 98.62,
         "cupon": 32.31,
         "ley": "Argentina"
       },
@@ -978,7 +978,7 @@
         "symbol": "TMF28",
         "nombre": "Bono TAMAR Feb-2028 (TMF28)",
         "emisor": "República Argentina",
-        "tir": 40.34,
+        "tir": 40.33,
         "duration": 0.82,
         "dias_vto": 422,
         "precio": 119.3,
@@ -991,7 +991,7 @@
         "symbol": "BDC28",
         "nombre": "Ciudad de Bs As Badlar 2028 (BDC28)",
         "emisor": "República Argentina",
-        "tir": 31.63,
+        "tir": 31.68,
         "duration": 0.93,
         "dias_vto": 419,
         "precio": 101.2,
@@ -1004,7 +1004,7 @@
         "symbol": "TXMJ8",
         "nombre": "Bono Dual TAMAR/CER Jun-2028 (TXMJ8)",
         "emisor": "República Argentina",
-        "tir": 40.3,
+        "tir": 40.29,
         "duration": 1.07,
         "dias_vto": 548,
         "precio": 107.35,
@@ -1017,11 +1017,11 @@
         "symbol": "TMG28",
         "nombre": "Bono TAMAR Ago-2028 (TMG28)",
         "emisor": "República Argentina",
-        "tir": 44.09,
+        "tir": 44.08,
         "duration": 1.16,
         "dias_vto": 610,
         "precio": 112.15,
-        "paridad": 86.01,
+        "paridad": 86.02,
         "cupon": 39.61,
         "ley": "Argentina"
       },
@@ -1030,11 +1030,11 @@
         "symbol": "TXMD8",
         "nombre": "Bono Dual TAMAR/CER Dic-2028 (TXMD8)",
         "emisor": "República Argentina",
-        "tir": 42.98,
+        "tir": 42.97,
         "duration": 1.37,
         "dias_vto": 716,
         "precio": 98.65,
-        "paridad": 81.09,
+        "paridad": 81.1,
         "cupon": 39.17,
         "ley": "Argentina"
       },
@@ -1043,7 +1043,7 @@
         "symbol": "TXMJ9",
         "nombre": "Bono Dual TAMAR/CER Jun-2029 (TXMJ9)",
         "emisor": "República Argentina",
-        "tir": 37.65,
+        "tir": 37.64,
         "duration": 1.81,
         "dias_vto": 912,
         "precio": 97.59,
@@ -1056,7 +1056,7 @@
         "symbol": "TXMD9",
         "nombre": "Bono Dual TAMAR/CER Dic-2029 (TXMD9)",
         "emisor": "República Argentina",
-        "tir": 42.41,
+        "tir": 42.4,
         "duration": 2.08,
         "dias_vto": 1080,
         "precio": 92.15,
@@ -1069,7 +1069,7 @@
         "symbol": "TXMJ0",
         "nombre": "Bono Dual TAMAR/CER Jun-2030 (TXMJ0)",
         "emisor": "República Argentina",
-        "tir": 41.91,
+        "tir": 41.9,
         "duration": 2.46,
         "dias_vto": 1276,
         "precio": 89.6,
@@ -1173,7 +1173,7 @@
       },
       {
         "x": 1.5,
-        "y": 41.35
+        "y": 41.34
       },
       {
         "x": 1.56,
@@ -1181,11 +1181,11 @@
       },
       {
         "x": 1.62,
-        "y": 41.7
+        "y": 41.69
       },
       {
         "x": 1.68,
-        "y": 41.83
+        "y": 41.82
       },
       {
         "x": 1.74,
@@ -1205,43 +1205,43 @@
       },
       {
         "x": 1.98,
-        "y": 42.08
+        "y": 42.07
       },
       {
         "x": 2.04,
-        "y": 42.04
+        "y": 42.03
       },
       {
         "x": 2.1,
-        "y": 41.98
+        "y": 41.97
       },
       {
         "x": 2.16,
-        "y": 41.89
+        "y": 41.88
       },
       {
         "x": 2.22,
-        "y": 41.77
+        "y": 41.76
       },
       {
         "x": 2.28,
-        "y": 41.63
+        "y": 41.62
       },
       {
         "x": 2.34,
-        "y": 41.45
+        "y": 41.44
       },
       {
         "x": 2.4,
-        "y": 41.25
+        "y": 41.24
       },
       {
         "x": 2.46,
-        "y": 41.02
+        "y": 41.01
       }
     ],
     "modelo_seleccionado": "Cuadrática",
-    "r2_score": 0.6275
+    "r2_score": 0.6291
   },
   "dolar_linked": {
     "puntos": [
