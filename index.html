@@ -100,12 +100,11 @@
       <div class="flex items-center justify-between h-16 sm:h-20">
         
         <!-- Logo Monitor Financiero -->
-          <div class="flex items-center space-x-3">
-            <img src="candlestick_icon_red.png" alt="Monitor Financiero" class="h-8 w-auto object-contain">
-            <div class="hidden sm:block border-l border-slate-200 pl-3">
-              <p class="text-[13px] font-bold text-slate-900 tracking-tight">Monitor Financiero</p>
-              <p class="text-[10px] text-slate-400 font-medium">Mercados & Inversiones</p>
-            </div>
+        <div class="flex items-center space-x-3">
+          <img src="candlestick_icon_red.png" alt="Monitor Financiero" class="h-8 w-auto object-contain">
+          <div class="hidden sm:block border-l border-slate-200 pl-3">
+            <p class="text-[13px] font-bold text-slate-900 tracking-tight">Monitor Financiero</p>
+            <p class="text-[10px] text-slate-400 font-medium">Mercados & Inversiones</p>
           </div>
         </div>
 
@@ -358,7 +357,7 @@
             </label>
           </div>
 
-          <div class="flex items-center space-x-1 bg-white p-1 rounded-lg border border-slate-200 overflow-x-auto">
+          <div id="timeframeToolbar" class="flex items-center space-x-1 bg-white p-1 rounded-lg border border-slate-200 overflow-x-auto">
             <button onclick="setTimeframe(1)" data-tf="1" class="tf-btn px-2 py-0.5 rounded font-medium text-slate-600 hover:bg-slate-100">1M</button>
             <button onclick="setTimeframe(3)" data-tf="3" class="tf-btn px-2 py-0.5 rounded font-medium text-slate-600 hover:bg-slate-100">3M</button>
             <button onclick="setTimeframe(6)" data-tf="6" class="tf-btn px-2 py-0.5 rounded font-medium text-slate-600 hover:bg-slate-100">6M</button>
@@ -419,6 +418,7 @@
     let CURRENT_BONOS_SEARCH = '';
     let CURRENT_ONS_FILTER = 'all';
     let CURRENT_ONS_SEARCH = '';
+    let CURRENT_CURVE_KEY = 'soberanos_usd';
     let EXPANDED_BONO_ID = null;
     let CURRENT_MODAL_ASSET = null;
     let CURRENT_TIMEFRAME = 12;
@@ -450,8 +450,8 @@
     function formatVar(val) {
       if (val === null || val === undefined || isNaN(val)) return '-';
       const num = parseFloat(val);
-      const absVal = Math.abs(num).toFixed(2);
-      return `${absVal}%`;
+      const prefix = num > 0 ? '+' : (num < 0 ? '-' : '');
+      return `${prefix}${formatNumber(Math.abs(num), 2)}%`;
     }
 
     function setEtfCategory(cat) {
@@ -586,8 +586,8 @@
 
       // Helper para calcular YTD desde series históricas si no viene en el item
       function getFallbackYtd(itemId, currentPrice) {
-        if (!SERIES_HISTORICAS || !SERIES_HISTORICAS[itemId] || !currentPrice) return null;
-        const pts = SERIES_HISTORICAS[itemId];
+        if (!HISTORICAL_SERIES || !HISTORICAL_SERIES[itemId] || !currentPrice) return null;
+        const pts = HISTORICAL_SERIES[itemId];
         const currentYear = new Date().getFullYear();
         const prevYearPts = pts.filter(p => (p.date || p.time || '') < `${currentYear}-01-01`);
         if (prevYearPts.length > 0) {
@@ -620,12 +620,12 @@
       };
 
       // 3. Merval
-      const mervItem = iSecc.find(x => x.id === 'IDX_MERVAL_ARS') || { id: 'IDX_MERVAL_ARS', nombre: 'S&P Merval', precio: 2913184, var_1d: 1.29, moneda: 'ARS' };
+      const mervItem = iSecc.find(x => x.id === 'IDX_MERVAL_ARS') || { id: 'IDX_MERVAL_ARS', nombre: 'S&P Merval', precio: 2913184, var_1d: 1.29, moneda: 'Pts' };
       const c3 = {
         id: mervItem.id,
         nombre: 'S&P Merval',
         precio: mervItem.precio,
-        moneda: 'ARS',
+        moneda: mervItem.moneda || 'Pts',
         var_1d: mervItem.var_1d ?? 0.0,
         var_ytd: mervItem.var_ytd ?? getFallbackYtd(mervItem.id, mervItem.precio)
       };
@@ -671,7 +671,7 @@
         nombre: commCleanName,
         isLeader: true,
         precio: leaderComm ? leaderComm.precio : 1239.5,
-        moneda: 'USD',
+        moneda: leaderComm ? (leaderComm.moneda || 'USD') : 'USD',
         var_1d: leaderComm ? leaderComm.var_1d : 0.0,
         var_ytd: leaderComm ? (leaderComm.var_ytd ?? getFallbackYtd(leaderComm.id, leaderComm.precio)) : null
       };
@@ -704,8 +704,9 @@
         const isUp1d = (c.var_1d >= 0);
         const hasYtd = (c.var_ytd !== undefined && c.var_ytd !== null);
         const isUpYtd = (c.var_ytd >= 0);
-        const prefix = (c.moneda === 'USD') ? 'US$' : ((c.moneda === 'Pts') ? '' : '$');
-        const suffix = (c.moneda === 'Pts') ? ' pts' : '';
+        const formattedPrice = (c.moneda === 'Pts')
+          ? `${formatNumber(c.precio, 2)} pts`
+          : formatCurrency(c.precio, c.moneda, c.moneda === 'USD' && c.precio < 1 ? 4 : 2);
 
         return `
           <div class="bg-white/10 hover:bg-white/[0.16] backdrop-blur rounded-xl px-2.5 sm:px-3 py-1.5 sm:py-2 border border-white/10 transition-all cursor-pointer shadow-xs flex flex-col justify-between" onclick="openChartModal('${c.id}')">
@@ -718,7 +719,7 @@
 
             <!-- Precio principal -->
             <div class="text-xs sm:text-[13px] font-mono font-bold text-white tracking-tight mb-1 truncate">
-              ${prefix} ${formatNumber(c.precio, 2)}${suffix}
+              ${formattedPrice}
             </div>
 
             <!-- Métricas: Var 1D y YTD -->
@@ -829,11 +830,11 @@ function handleFciSearch(query) {
     }
 
         function exportSectionToCSV(secKey) {
-      if (!MASTER_DATA || !MASTER_DATA.secciones || !MASTER_DATA.secciones[secKey]) {
+      if (!DATASET || !DATASET.secciones || !DATASET.secciones[secKey]) {
         alert('No hay datos disponibles para exportar en esta sección.');
         return;
       }
-      const sec = MASTER_DATA.secciones[secKey];
+      const sec = DATASET.secciones[secKey];
       let items = sec.items || [];
       if (!items.length) {
         alert('No hay registros para exportar.');
@@ -900,9 +901,9 @@ function handleFciSearch(query) {
         headers = ['Fondo', 'Gestora', 'Depositaria', 'Categoría', 'Moneda', 'VCP ($)', 'Var 1D (%)', 'Var 1M (%)', 'Var 12M (%)', 'Var 24M (%)', 'Volatilidad (%)', 'Max Drawdown (%)', 'Comisión Total (%)', 'Plazo Rescate', 'Patrimonio ($)'];
         rows = items.map(f => [
           `"${f.nombre.replace(/"/g, '""')}"`,
-          `"${(f.admin || f.gestora || '').replace(/"/g, '""')}"`,
+          `"${(f.gestora || f.admin || '').replace(/"/g, '""')}"`,
           `"${(f.depositaria || '').replace(/"/g, '""')}"`,
-          `"${(f.clase || '').replace(/"/g, '""')}"`,
+          `"${(f.categoria || f.clase || '').replace(/"/g, '""')}"`,
           f.moneda || 'ARS',
           f.precio || 0,
           f.var_1d ?? '',
@@ -961,21 +962,42 @@ function handleFciSearch(query) {
           e.expense_ratio_pct ?? ''
         ]);
       } else if (secKey === 'bonos_lecaps') {
-        headers = ['Símbolo', 'Nombre', 'Tipo', 'Ley', 'Moneda', 'Precio', 'TIR (%)', 'Duration (Años)', 'Paridad (%)', 'Cupón (%)', 'Vencimiento', 'Var 1D (%)', 'Var 1M (%)'];
+        headers = ['Símbolo', 'Nombre', 'Tipo', 'Ley', 'Moneda', 'Precio', 'TIR (%)', 'Duration (Años)', 'Paridad (%)', 'Valor Técnico', 'Cupón (%)', 'Vencimiento', 'Var 1D (%)', 'Var 1M (%)'];
         rows = items.map(b => [
           b.symbol || b.id,
           `"${(b.nombre || '').replace(/"/g, '""')}"`,
           b.subtipo || b.tipo,
           b.ley || 'Argentina',
           b.moneda || 'USD',
-          b.precio || 0,
+          b.precio ?? '',
           b.tir ?? '',
           b.duration ?? '',
           b.paridad_pct ?? '',
+          b.valor_tecnico ?? '',
           b.cupon_anual_pct ?? '',
           b.fecha_vto || '',
           b.var_1d ?? '',
           b.var_1m ?? ''
+        ]);
+      } else if (secKey === 'ons') {
+        headers = ['Símbolo', 'Emisor', 'Nombre', 'Sector', 'Ley', 'Moneda', 'Precio', 'TIR (%)', 'Duration (Años)', 'Paridad (%)', 'Valor Técnico', 'Cupón Anual (%)', 'Vencimiento', 'Var 1D (%)', 'Var 1M (%)', 'Var 12M (%)'];
+        rows = items.map(o => [
+          o.symbol || o.id,
+          `"${(o.emisor || '').replace(/"/g, '""')}"`,
+          `"${(o.nombre || '').replace(/"/g, '""')}"`,
+          `"${(o.subtipo || '').replace(/"/g, '""')}"`,
+          o.ley || 'Argentina',
+          o.moneda || 'USD',
+          o.precio ?? '',
+          o.tir ?? '',
+          o.duration ?? '',
+          o.paridad_pct ?? '',
+          o.valor_tecnico ?? '',
+          o.cupon_anual_pct ?? '',
+          o.fecha_vto || '',
+          o.var_1d ?? '',
+          o.var_1m ?? '',
+          o.var_12m ?? ''
         ]);
       } else if (secKey === 'dolar') {
         headers = ['Tipo de Dólar', 'Compra', 'Venta', 'Var 1D (%)', 'Var 1M (%)', 'Var 12M (%)', 'Spread ($)', 'Fecha Cierre'];
@@ -1055,13 +1077,13 @@ function handleFciSearch(query) {
       if (val === null || val === undefined) return '<span class="text-slate-400 font-mono text-xs">-</span>';
       const num = parseFloat(val);
       if (isNaN(num)) return '<span class="text-slate-400 font-mono text-xs">-</span>';
-      const absVal = Math.abs(num).toFixed(2);
+      const formattedAbs = formatNumber(Math.abs(num), 2);
       if (num > 0) {
-        return `<span class="inline-block px-1.5 py-0.5 rounded text-xs font-mono font-bold text-emerald-700 bg-emerald-50">${absVal}%</span>`;
+        return `<span class="inline-block px-1.5 py-0.5 rounded text-xs font-mono font-bold text-emerald-700 bg-emerald-50">+${formattedAbs}%</span>`;
       } else if (num < 0) {
-        return `<span class="inline-block px-1.5 py-0.5 rounded text-xs font-mono font-bold text-rose-700 bg-rose-50">${absVal}%</span>`;
+        return `<span class="inline-block px-1.5 py-0.5 rounded text-xs font-mono font-bold text-rose-700 bg-rose-50">-${formattedAbs}%</span>`;
       } else {
-        return `<span class="inline-block px-1.5 py-0.5 rounded text-xs font-mono font-medium text-slate-600 bg-slate-100">0.00%</span>`;
+        return `<span class="inline-block px-1.5 py-0.5 rounded text-xs font-mono font-medium text-slate-600 bg-slate-100">0,00%</span>`;
       }
     }
 
@@ -1179,7 +1201,7 @@ function handleFciSearch(query) {
                       const isUsd = (f.moneda === 'USD');
                       const plazoVal = f.plazo_liquidacion ? f.plazo_liquidacion.split(' ')[0] : 'T+1';
                       const vcpFormatted = formatNumber(f.precio, isUsd ? 4 : 2);
-                      const patFormatted = f.patrimonio_formateado ? f.patrimonio_formateado.replace('$', '').replace('US$', '').trim() : '-';
+                      const patFormatted = (f.patrimonio_formato || f.patrimonio_formateado || '-').replace('$', '').replace('US$', '').trim();
                       return `
                         <tr class="hover:bg-slate-50/80 cursor-pointer transition-colors" onclick="openChartModal('${f.id}')">
                           <td class="p-2.5 max-w-[280px]">
@@ -1198,7 +1220,7 @@ function handleFciSearch(query) {
                           <td class="p-2.5 text-right font-mono text-slate-700 font-semibold whitespace-nowrap">${f.var_24m !== undefined && f.var_24m !== null ? renderVariationBadgeClean(f.var_24m) : '-'}</td>
                           <td class="p-2.5 text-right font-mono text-slate-600 whitespace-nowrap">${f.volatilidad ? f.volatilidad.toFixed(1) + '%' : '-'}</td>
                           <td class="p-2.5 text-right font-mono text-rose-600 font-medium whitespace-nowrap">${f.max_drawdown ? f.max_drawdown.toFixed(1) + '%' : '-'}</td>
-                          <td class="p-2.5 text-center whitespace-nowrap"><span class="px-1.5 py-0.5 rounded bg-slate-100 font-mono font-semibold text-slate-700 text-[10.5px]">${f.costo_total ? f.costo_total.toFixed(2) + '%' : (f.costo_gerente ? (f.costo_gerente + (f.costo_depositaria || 0)).toFixed(2) + '%' : '-')}</span></td>
+                          <td class="p-2.5 text-center whitespace-nowrap"><span class="px-1.5 py-0.5 rounded bg-slate-100 font-mono font-semibold text-slate-700 text-[10.5px]">${f.costo_total ? f.costo_total.toFixed(2) + '%' : (f.costo_gerente ? (f.costo_gerente + (f.costo_depositario || f.costo_depositaria || 0)).toFixed(2) + '%' : '-')}</span></td>
                           <td class="p-2.5 text-center whitespace-nowrap"><span class="px-1.5 py-0.5 rounded font-mono font-bold text-[9.5px] ${plazoVal === 'T+0' ? 'bg-emerald-50 text-emerald-700 border border-emerald-200' : 'bg-slate-100 text-slate-700 border border-slate-200'}">${plazoVal}</span></td>
                           <td class="p-2.5 text-right font-mono font-medium text-slate-700 whitespace-nowrap">${f.patrimonio ? formatPatrimonioLatino(f.patrimonio) : patFormatted}</td>
                         </tr>
@@ -1715,6 +1737,24 @@ function handleFciSearch(query) {
         }
       }
 
+      if (secKey === 'ons') {
+        if (CURRENT_ONS_FILTER !== 'all') {
+          const fLow = CURRENT_ONS_FILTER.toLowerCase();
+          items = items.filter(x => (x.subtipo || '').toLowerCase().includes(fLow) || (x.emisor || '').toLowerCase().includes(fLow));
+        }
+        if (CURRENT_ONS_SEARCH) {
+          const q = CURRENT_ONS_SEARCH.toLowerCase();
+          items = items.filter(x => 
+            (x.nombre && x.nombre.toLowerCase().includes(q)) ||
+            (x.symbol && x.symbol.toLowerCase().includes(q)) ||
+            (x.emisor && x.emisor.toLowerCase().includes(q)) ||
+            (x.ley && x.ley.toLowerCase().includes(q)) ||
+            (x.subtipo && x.subtipo.toLowerCase().includes(q))
+          );
+        }
+        items = [...items].sort((a, b) => (parseFloat(a.duration) || 0) - (parseFloat(b.duration) || 0));
+      }
+
       return `
         <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden" id="section_${secKey}">
           
@@ -1749,16 +1789,6 @@ function handleFciSearch(query) {
                     <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2"></i>
                   </div>
                 ` : ''}
-
-                ${secKey === 'ons' ? `
-              <div class="flex flex-wrap gap-1.5 pt-2.5 border-t border-slate-200/60 items-center">
-                <button onclick="filterOns('all')" class="ons-sub-tab px-2.5 py-1 rounded-lg text-xs font-semibold ${CURRENT_ONS_FILTER === 'all' ? 'bg-brand-red text-white shadow-sm' : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200'}">Todas las ONs</button>
-                <button onclick="filterOns('Petróleo & Gas')" class="ons-sub-tab px-2.5 py-1 rounded-lg text-xs font-medium ${CURRENT_ONS_FILTER === 'Petróleo & Gas' ? 'bg-brand-red text-white shadow-sm' : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200'}">🛢️ Petróleo & Gas (Vaca Muerta)</button>
-                <button onclick="filterOns('Energía Eléctrica')" class="ons-sub-tab px-2.5 py-1 rounded-lg text-xs font-medium ${CURRENT_ONS_FILTER === 'Energía Eléctrica' ? 'bg-brand-red text-white shadow-sm' : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200'}">⚡ Energía Eléctrica & Renovable</button>
-                <button onclick="filterOns('Gas No Convencional')" class="ons-sub-tab px-2.5 py-1 rounded-lg text-xs font-medium ${CURRENT_ONS_FILTER === 'Gas No Convencional' ? 'bg-brand-red text-white shadow-sm' : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200'}">🔥 Gas & Transporte</button>
-                <button onclick="filterOns('Agroindustria')" class="ons-sub-tab px-2.5 py-1 rounded-lg text-xs font-medium ${CURRENT_ONS_FILTER === 'Agroindustria' ? 'bg-brand-red text-white shadow-sm' : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200'}">🌾 Agro & Real Estate</button>
-              </div>
-            ` : ''}
 
             ${secKey === 'bonos_lecaps' ? `
                   <div class="relative w-full sm:w-56">
@@ -1807,6 +1837,16 @@ function handleFciSearch(query) {
                 <button onclick="filterCommodities('Energía')" data-subtipo="Energía" class="comm-sub-tab px-3 py-1 rounded-lg text-xs font-medium ${CURRENT_COMMODITY_FILTER === 'Energía' ? 'bg-brand-red text-white shadow-sm' : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200'}">⚡ Energía</button>
                 <button onclick="filterCommodities('Metales')" data-subtipo="Metales" class="comm-sub-tab px-3 py-1 rounded-lg text-xs font-medium ${CURRENT_COMMODITY_FILTER === 'Metales' ? 'bg-brand-red text-white shadow-sm' : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200'}">🪙 Metales</button>
                 <button onclick="filterCommodities('Agroindustriales & Ganadería')" data-subtipo="Agroindustriales & Ganadería" class="comm-sub-tab px-3 py-1 rounded-lg text-xs font-medium ${CURRENT_COMMODITY_FILTER === 'Agroindustriales & Ganadería' ? 'bg-brand-red text-white shadow-sm' : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200'}">☕ Softs / Ganadería</button>
+              </div>
+            ` : ''}
+
+            ${secKey === 'ons' ? `
+              <div class="flex flex-wrap gap-1.5 pt-2.5 border-t border-slate-200/60 items-center">
+                <button onclick="filterOns('all')" class="ons-sub-tab px-2.5 py-1 rounded-lg text-xs font-semibold ${CURRENT_ONS_FILTER === 'all' ? 'bg-brand-red text-white shadow-sm' : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200'}">Todas las ONs</button>
+                <button onclick="filterOns('Petróleo')" class="ons-sub-tab px-2.5 py-1 rounded-lg text-xs font-medium ${CURRENT_ONS_FILTER === 'Petróleo' ? 'bg-brand-red text-white shadow-sm' : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200'}">🛢️ Petróleo & Gas</button>
+                <button onclick="filterOns('Energía')" class="ons-sub-tab px-2.5 py-1 rounded-lg text-xs font-medium ${CURRENT_ONS_FILTER === 'Energía' ? 'bg-brand-red text-white shadow-sm' : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200'}">⚡ Energía Eléctrica</button>
+                <button onclick="filterOns('Gas')" class="ons-sub-tab px-2.5 py-1 rounded-lg text-xs font-medium ${CURRENT_ONS_FILTER === 'Gas' ? 'bg-brand-red text-white shadow-sm' : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200'}">🔥 Gas & Transporte</button>
+                <button onclick="filterOns('Agro')" class="ons-sub-tab px-2.5 py-1 rounded-lg text-xs font-medium ${CURRENT_ONS_FILTER === 'Agro' ? 'bg-brand-red text-white shadow-sm' : 'bg-white text-slate-600 hover:text-slate-900 border border-slate-200'}">🌾 Agro & Real Estate</button>
               </div>
             ` : ''}
 
@@ -1967,15 +2007,15 @@ function handleFciSearch(query) {
                 <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-3 text-xs">
                   <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-100">
                     <div class="text-[10px] text-slate-400 font-semibold uppercase">Paridad Bursátil</div>
-                    <div class="text-sm font-mono font-bold text-slate-900 mt-0.5">${item.paridad_pct ? `${formatNumber(item.paridad_pct, 2)}%` : '-'}</div>
+                    <div class="text-sm font-mono font-bold text-slate-900 mt-0.5">${item.paridad_pct !== null && item.paridad_pct !== undefined ? `${formatNumber(item.paridad_pct, 2)}%` : '-'}</div>
                   </div>
                   <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-100">
                     <div class="text-[10px] text-slate-400 font-semibold uppercase">TIR Anual</div>
-                    <div class="text-sm font-mono font-bold text-brand-red mt-0.5">${item.tir ? `${formatNumber(item.tir, 2)}%` : '-'}</div>
+                    <div class="text-sm font-mono font-bold text-brand-red mt-0.5">${item.tir !== null && item.tir !== undefined ? `${formatNumber(item.tir, 2)}%` : '-'}</div>
                   </div>
                   <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-100">
                     <div class="text-[10px] text-slate-400 font-semibold uppercase">Duration Modificada</div>
-                    <div class="text-sm font-mono font-bold text-slate-800 mt-0.5">${item.duration ? `${formatNumber(item.duration, 2)} años` : '-'}</div>
+                    <div class="text-sm font-mono font-bold text-slate-800 mt-0.5">${item.duration !== null && item.duration !== undefined ? `${formatNumber(item.duration, 2)} años` : '-'}</div>
                   </div>
                   <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-100">
                     <div class="text-[10px] text-slate-400 font-semibold uppercase">Días al Vencimiento</div>
@@ -2059,8 +2099,8 @@ function handleFciSearch(query) {
     function renderDynamicColumnsCells(secKey, item) {
       if (secKey === 'bonos_lecaps' || secKey === 'ons') {
         return `
-          <td class="px-4 py-3 text-right font-mono font-semibold text-brand-red">${item.tir ? `${formatNumber(item.tir, 2)}%` : '-'}</td>
-          <td class="px-4 py-3 text-right font-mono text-slate-700">${item.duration ? `${formatNumber(item.duration, 2)} a` : '-'}</td>
+          <td class="px-4 py-3 text-right font-mono font-semibold text-brand-red">${item.tir !== null && item.tir !== undefined ? `${formatNumber(item.tir, 2)}%` : '-'}</td>
+          <td class="px-4 py-3 text-right font-mono text-slate-700">${item.duration !== null && item.duration !== undefined ? `${formatNumber(item.duration, 2)} a` : '-'}</td>
           <td class="px-4 py-3 text-right font-mono text-slate-500">${item.dias_vto || '-'}</td>
         `;
       }
@@ -2115,7 +2155,7 @@ function handleFciSearch(query) {
     async function openChartModal(assetId) {
       if (!HISTORICAL_SERIES) {
         try {
-          const r = await fetch('series_historicas.json');
+          const r = await fetch(`series_historicas.json?v=${Date.now()}`);
           HISTORICAL_SERIES = await r.json();
         } catch(e) {}
       }
@@ -2163,35 +2203,36 @@ function handleFciSearch(query) {
 
       // Si es un Bono o una Obligación Negociable (ON), agregamos métricas financieras (TIR, Duration, Paridad, Cupón)
       if (isBondAsset) {
-        if (found.tir !== undefined) {
+        if (found.tir !== undefined && found.tir !== null) {
+          const isNegTir = found.tir < 0;
           mHtml += `
-            <div class="bg-emerald-50/60 border border-emerald-200 rounded-xl p-3">
-              <div class="text-[11px] text-emerald-800 uppercase font-bold">TIR Anual</div>
-              <div class="text-base font-mono font-bold text-emerald-700 mt-1">${found.tir > 0 ? found.tir.toFixed(2) : '-'}%</div>
+            <div class="${isNegTir ? 'bg-rose-50/70 border-rose-200' : 'bg-emerald-50/60 border-emerald-200'} border rounded-xl p-3">
+              <div class="text-[11px] ${isNegTir ? 'text-rose-800' : 'text-emerald-800'} uppercase font-bold">TIR Anual</div>
+              <div class="text-base font-mono font-bold ${isNegTir ? 'text-rose-700' : 'text-emerald-700'} mt-1">${formatNumber(found.tir, 2)}%</div>
             </div>
           `;
         }
-        if (found.duration !== undefined) {
+        if (found.duration !== undefined && found.duration !== null) {
           mHtml += `
             <div class="bg-blue-50/60 border border-blue-200 rounded-xl p-3">
               <div class="text-[11px] text-blue-800 uppercase font-bold">Duration (Modificada)</div>
-              <div class="text-base font-mono font-bold text-blue-700 mt-1">${found.duration > 0 ? found.duration.toFixed(2) : '-'} a</div>
+              <div class="text-base font-mono font-bold text-blue-700 mt-1">${formatNumber(found.duration, 2)} a</div>
             </div>
           `;
         }
-        if (found.paridad_pct !== undefined) {
+        if (found.paridad_pct !== undefined && found.paridad_pct !== null) {
           mHtml += `
             <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
               <div class="text-[11px] text-slate-500 uppercase font-medium">Paridad Bursátil</div>
-              <div class="text-base font-mono font-bold text-slate-800 mt-1">${found.paridad_pct > 0 ? found.paridad_pct.toFixed(1) : '-'}%</div>
+              <div class="text-base font-mono font-bold text-slate-800 mt-1">${formatNumber(found.paridad_pct, 2)}%</div>
             </div>
           `;
         }
-        if (found.cupon_anual_pct !== undefined) {
+        if (found.cupon_anual_pct !== undefined && found.cupon_anual_pct !== null) {
           mHtml += `
             <div class="bg-purple-50/60 border border-purple-200 rounded-xl p-3">
               <div class="text-[11px] text-purple-800 uppercase font-bold">Tasa Cupón Nominal</div>
-              <div class="text-base font-mono font-bold text-purple-700 mt-1">${found.cupon_anual_pct.toFixed(2)}%</div>
+              <div class="text-base font-mono font-bold text-purple-700 mt-1">${formatNumber(found.cupon_anual_pct, 2)}%</div>
             </div>
           `;
         }
@@ -2224,7 +2265,7 @@ function handleFciSearch(query) {
           `;
         }
         if (found.costo_total || found.costo_gerente) {
-          const cTotal = found.costo_total || (found.costo_gerente + (found.costo_depositaria || 0));
+          const cTotal = found.costo_total || (found.costo_gerente + (found.costo_depositario || found.costo_depositaria || 0));
           mHtml += `
             <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
               <div class="text-[11px] text-slate-500 uppercase font-medium">Costo Anual Total</div>
@@ -2240,19 +2281,6 @@ function handleFciSearch(query) {
             </div>
           `;
         }
-      }
-
-      if (found.tir) {
-        mHtml += `
-          <div class="bg-rose-50 border border-rose-200 rounded-xl p-3">
-            <div class="text-[11px] text-brand-red uppercase font-bold">TIR</div>
-            <div class="text-base font-mono font-bold text-brand-red mt-1">${formatNumber(found.tir, 2)}%</div>
-          </div>
-          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
-            <div class="text-[11px] text-slate-500 uppercase font-medium">Duration</div>
-            <div class="text-base font-mono font-bold text-slate-800 mt-1">${formatNumber(found.duration, 2)} años</div>
-          </div>
-        `;
       }
 
       if (found.ma50) {
@@ -2298,11 +2326,11 @@ function handleFciSearch(query) {
         CURRENT_CHART_TYPE = 'line';
       }
 
-      // Ocultar selectores de plazo para FCI mientras acumulamos historial continuo
+      // Mostrar selectores de plazo si hay historia suficiente (incluidos FCIs)
       const tfBar = document.getElementById('timeframeToolbar');
-      const isFCIAsset = (found.categoria === 'Fondos Comunes de Inversión');
+      const rawSeriesForTf = (HISTORICAL_SERIES && HISTORICAL_SERIES[found.id]) ? HISTORICAL_SERIES[found.id] : [];
       if (tfBar) {
-        tfBar.style.display = isFCIAsset ? 'none' : 'flex';
+        tfBar.style.display = (rawSeriesForTf.length >= 25) ? 'flex' : 'none';
       }
 
       document.getElementById('chartModal').classList.remove('hidden');
@@ -2484,7 +2512,7 @@ function handleFciSearch(query) {
       // Cronograma genérico para ONs, BOPREALs, Bonos CER y Corporativos
       const vto = asset.fecha_vto || '2028-06-30';
       const emi = asset.fecha_emision || '2022-01-01';
-      const cuponAnual = parseFloat(asset.cupon_anual_pct) || 7.0;
+      const cuponAnual = (asset.cupon_anual_pct !== undefined && asset.cupon_anual_pct !== null && !isNaN(parseFloat(asset.cupon_anual_pct))) ? parseFloat(asset.cupon_anual_pct) : 0.0;
       const freq = (asset.frecuencia_pago && asset.frecuencia_pago.toLowerCase().includes('trimestral')) ? 4 : 2;
       const isBullet = !(asset.amortizacion && asset.amortizacion.toLowerCase().includes('cuotas'));
 
@@ -2516,89 +2544,233 @@ function handleFciSearch(query) {
       });
     }
 
-    function calculateBondHistoricalMetrics(asset, series) {
-      const schedule = getBondCashflowSchedule(asset);
-      if (!schedule || !schedule.length) {
-        const fallbackParidad = parseFloat(asset.paridad_pct) || 85.0;
-        const fallbackTir = parseFloat(asset.tir) || 9.5;
-        const lastPx = parseFloat(asset.precio) || 1.0;
-        return {
-          paridadSeries: series.map(x => roundNumber(fallbackParidad * ((parseFloat(x.close)||lastPx) / Math.max(0.001, lastPx)), 2)),
-          tirSeries: series.map(x => roundNumber(fallbackTir * Math.pow(lastPx / Math.max(0.001, parseFloat(x.close)||lastPx), 0.6), 2))
-        };
-      }
-
-      const cuponAnual = parseFloat(asset.cupon_anual_pct) || (schedule[0] ? schedule[0].coupon_annual : 5.0);
-      const freq = (asset.frecuencia_pago && asset.frecuencia_pago.toLowerCase().includes('trimestral')) ? 4 : 2;
-      const emiStr = asset.fecha_emision || '2020-09-04';
-
-      const paridadSeries = [];
-      const tirSeries = [];
-
-      for (let i = 0; i < series.length; i++) {
-        const pt = series[i];
-        const dtStr = pt.date || pt.time || pt.fecha;
-        const px = parseFloat(pt.close) || 0;
-        if (!dtStr || px <= 0) {
-          paridadSeries.push(null);
-          tirSeries.push(null);
-          continue;
-        }
-
-        // 1. Determinar VR(t) e IC(t) a la fecha histórica
-        let prevDateStr = emiStr;
-        let vr = 100.0;
-        for (let k = 0; k < schedule.length; k++) {
-          const s = schedule[k];
-          if (dtStr >= s.date) {
-            prevDateStr = s.date;
-            vr = s.vr_after;
-          } else {
+    function getFxRateAtDate(seriesKey, dtStr) {
+      const fxSeries = HISTORICAL_SERIES && HISTORICAL_SERIES[seriesKey];
+      if (!fxSeries || !fxSeries.length) return null;
+      let rate = null;
+      for (let i = fxSeries.length - 1; i >= 0; i--) {
+        const d = fxSeries[i].date || fxSeries[i].time || '';
+        if (d <= dtStr) {
+          const c = parseFloat(fxSeries[i].close);
+          if (c > 0) {
+            rate = c;
             break;
           }
         }
+      }
+      if (!rate) {
+        const c0 = parseFloat(fxSeries[0].close);
+        if (c0 > 0) rate = c0;
+      }
+      return rate;
+    }
 
-        if (vr <= 0.001) vr = 0.001;
-
-        const dCurr = new Date(dtStr);
-        const dPrev = new Date(prevDateStr);
-        const daysElapsed = Math.max(0, (dCurr - dPrev) / (1000 * 60 * 60 * 24));
-        const ic = vr * (cuponAnual / 100.0) * (daysElapsed / 365.0);
-        const vt = vr + ic;
-
-        // Paridad Exacta (%) sin saltos
-        const paridad = roundNumber((px / Math.max(0.001, vt)) * 100.0, 2);
-        paridadSeries.push(paridad);
-
-        // 2. TIR Exacta (YTM)
-        const futureCfs = [];
-        for (let k = 0; k < schedule.length; k++) {
-          const s = schedule[k];
-          if (s.date >= dtStr) {
-            const dSched = new Date(s.date);
-            const tYears = Math.max(0.01, (dSched - dCurr) / (1000 * 60 * 60 * 24 * 365.25));
-            futureCfs.push({ t: tYears, cf: s.renta + s.amort });
-          }
-        }
-
-        let tir = null;
-        if (futureCfs.length > 0 && px > 0) {
-          let low = -0.50, high = 3.00, mid = 0.10;
-          for (let iter = 0; iter < 30; iter++) {
-            mid = (low + high) / 2.0;
-            let pv = 0;
-            for (let c = 0; c < futureCfs.length; c++) {
-              pv += futureCfs[c].cf / Math.pow(1.0 + mid / freq, freq * futureCfs[c].t);
-            }
-            if (pv > px) low = mid;
-            else high = mid;
-          }
-          tir = roundNumber(Math.max(0.1, mid * 100.0), 2);
-        }
-        tirSeries.push(tir);
+    function calculateBondHistoricalMetrics(asset, fullSeries) {
+      if (!fullSeries || !fullSeries.length) {
+        return { paridadByDate: {}, tirByDate: {}, paridadSeries: [], tirSeries: [] };
       }
 
-      return { paridadSeries, tirSeries };
+      const subLow = (asset.subtipo || '').toLowerCase();
+      const officialPar = (asset.paridad_pct !== undefined && asset.paridad_pct !== null && !isNaN(parseFloat(asset.paridad_pct))) ? parseFloat(asset.paridad_pct) : null;
+      const officialTir = (asset.tir !== undefined && asset.tir !== null && !isNaN(parseFloat(asset.tir))) ? parseFloat(asset.tir) : null;
+      const officialDur = (asset.duration !== undefined && asset.duration !== null && !isNaN(parseFloat(asset.duration))) ? parseFloat(asset.duration) : 1.5;
+      const lastPxRaw = parseFloat(fullSeries[fullSeries.length - 1].close) || parseFloat(asset.precio) || 0;
+      const lastDateMs = new Date(fullSeries[fullSeries.length - 1].date || fullSeries[fullSeries.length - 1].time || Date.now()).getTime();
+
+      const isArsQuotedUsd = (
+        asset.moneda === 'ARS' && (
+          subLow.includes('dólar hard') ||
+          subLow.includes('dolar hard') ||
+          subLow.includes('bopreal') ||
+          subLow.includes('dólar linked') ||
+          subLow.includes('dolar linked') ||
+          (asset.valor_tecnico && asset.precio > asset.valor_tecnico * 5)
+        )
+      );
+      const fxKey = subLow.includes('linked') ? 'USD_MAYORISTA' : 'USD_BOLSA';
+      const isArsFixedOrCer = (
+        !isArsQuotedUsd && (
+          subLow.includes('cer') ||
+          subLow.includes('lecap') ||
+          subLow.includes('tasa fija') ||
+          subLow.includes('tamar') ||
+          subLow.includes('badlar')
+        )
+      );
+
+      let rawParidad = [];
+      let rawTir = [];
+
+      if (isArsFixedOrCer && lastPxRaw > 0) {
+        // Para bonos CER / LECAPs / TAMAR en ARS cuyo VT diario capitaliza o ajusta por inflación:
+        // derivar curva consistente con pendiente inversa exacta y anclaje oficial en el último punto.
+        const vtLast = (officialPar && officialPar > 0) ? (lastPxRaw / (officialPar / 100.0)) : (parseFloat(asset.valor_tecnico) || lastPxRaw);
+        const dailyCarry = (officialTir !== null) ? Math.pow(1.0 + Math.max(-0.2, Math.min(2.0, officialTir / 100.0)), 1.0 / 365.25) : 1.0;
+        for (let i = 0; i < fullSeries.length; i++) {
+          const pt = fullSeries[i];
+          const dtStr = pt.date || pt.time || pt.fecha;
+          const px = parseFloat(pt.close) || 0;
+          if (!dtStr || px <= 0) {
+            rawParidad.push(null);
+            rawTir.push(null);
+            continue;
+          }
+          const dMs = new Date(dtStr).getTime();
+          const daysAgo = Math.max(0, (lastDateMs - dMs) / (1000 * 60 * 60 * 24));
+          const vtEst = vtLast / Math.pow(dailyCarry, daysAgo);
+          rawParidad.push(vtEst > 0 ? (px / vtEst) * 100.0 : null);
+          if (officialTir !== null) {
+            const durT = Math.max(0.25, officialDur + (daysAgo / 365.25) * 0.7);
+            const approxTir = officialTir - (100.0 / durT) * Math.log(px / lastPxRaw);
+            rawTir.push(Math.max(-50.0, Math.min(300.0, approxTir)));
+          } else {
+            rawTir.push(null);
+          }
+        }
+      } else {
+        const schedule = getBondCashflowSchedule(asset);
+        const cuponAnual = (asset.cupon_anual_pct !== undefined && asset.cupon_anual_pct !== null && !isNaN(parseFloat(asset.cupon_anual_pct)))
+          ? parseFloat(asset.cupon_anual_pct)
+          : (schedule && schedule[0] ? schedule[0].coupon_annual : 0.0);
+        const freq = (asset.frecuencia_pago && asset.frecuencia_pago.toLowerCase().includes('trimestral')) ? 4 : 2;
+        const emiStr = asset.fecha_emision || '2020-09-04';
+
+        for (let i = 0; i < fullSeries.length; i++) {
+          const pt = fullSeries[i];
+          const dtStr = pt.date || pt.time || pt.fecha;
+          const pxOrig = parseFloat(pt.close) || 0;
+          if (!dtStr || pxOrig <= 0) {
+            rawParidad.push(null);
+            rawTir.push(null);
+            continue;
+          }
+
+          let px = pxOrig;
+          if (isArsQuotedUsd) {
+            const fx = getFxRateAtDate(fxKey, dtStr);
+            if (fx && fx > 0) px = pxOrig / fx;
+          }
+
+          if (!schedule || !schedule.length) {
+            rawParidad.push(officialPar !== null && lastPxRaw > 0 ? officialPar * (pxOrig / lastPxRaw) : null);
+            rawTir.push(officialTir);
+            continue;
+          }
+
+          // 1. Determinar VR(t) e IC(t) a la fecha histórica
+          let prevDateStr = emiStr;
+          let vr = 100.0;
+          for (let k = 0; k < schedule.length; k++) {
+            const s = schedule[k];
+            if (dtStr >= s.date) {
+              prevDateStr = s.date;
+              vr = s.vr_after;
+            } else {
+              break;
+            }
+          }
+          if (vr <= 0.001) vr = 0.001;
+
+          const dCurr = new Date(dtStr);
+          const dPrev = new Date(prevDateStr);
+          const daysElapsed = Math.max(0, (dCurr - dPrev) / (1000 * 60 * 60 * 24));
+          const ic = vr * (cuponAnual / 100.0) * (daysElapsed / 365.0);
+          const vt = vr + ic;
+
+          rawParidad.push((px / Math.max(0.001, vt)) * 100.0);
+
+          // 2. TIR Exacta (YTM) con soporte para TIR negativa real
+          const futureCfs = [];
+          for (let k = 0; k < schedule.length; k++) {
+            const s = schedule[k];
+            if (s.date >= dtStr) {
+              const dSched = new Date(s.date);
+              const tYears = Math.max(0.01, (dSched - dCurr) / (1000 * 60 * 60 * 24 * 365.25));
+              futureCfs.push({ t: tYears, cf: s.renta + s.amort });
+            }
+          }
+
+          let tirVal = null;
+          if (futureCfs.length > 0 && px > 0) {
+            let low = -0.60, high = 4.00, mid = 0.10;
+            for (let iter = 0; iter < 36; iter++) {
+              mid = (low + high) / 2.0;
+              let pv = 0;
+              for (let c = 0; c < futureCfs.length; c++) {
+                pv += futureCfs[c].cf / Math.pow(1.0 + mid / freq, freq * futureCfs[c].t);
+              }
+              if (pv > px) low = mid;
+              else high = mid;
+            }
+            tirVal = mid * 100.0;
+          }
+          rawTir.push(tirVal);
+        }
+      }
+
+      // Encontrar último índice válido para calibración exacta contra el dato oficial de tarjeta/tabla
+      let lastParIdx = -1;
+      for (let i = rawParidad.length - 1; i >= 0; i--) {
+        if (rawParidad[i] !== null && !isNaN(rawParidad[i]) && rawParidad[i] > 0) {
+          lastParIdx = i;
+          break;
+        }
+      }
+      let lastTirIdx = -1;
+      for (let i = rawTir.length - 1; i >= 0; i--) {
+        if (rawTir[i] !== null && !isNaN(rawTir[i])) {
+          lastTirIdx = i;
+          break;
+        }
+      }
+
+      const parScale = (officialPar !== null && officialPar > 0 && lastParIdx >= 0 && rawParidad[lastParIdx] > 0)
+        ? (officialPar / rawParidad[lastParIdx])
+        : 1.0;
+
+      const useDurationFallbackTir = (
+        officialTir !== null && (lastTirIdx < 0 || Math.abs(officialTir - rawTir[lastTirIdx]) > 25.0)
+      );
+      const tirOffset = (!useDurationFallbackTir && officialTir !== null && lastTirIdx >= 0)
+        ? (officialTir - rawTir[lastTirIdx])
+        : 0.0;
+
+      const paridadSeries = [];
+      const tirSeries = [];
+      const paridadByDate = {};
+      const tirByDate = {};
+
+      for (let i = 0; i < fullSeries.length; i++) {
+        const dtStr = fullSeries[i].date || fullSeries[i].time || fullSeries[i].fecha;
+        let pVal = (rawParidad[i] !== null && !isNaN(rawParidad[i])) ? roundNumber(rawParidad[i] * parScale, 2) : null;
+        let tVal = null;
+
+        if (useDurationFallbackTir && officialTir !== null) {
+          const pxOrig = parseFloat(fullSeries[i].close) || 0;
+          if (pxOrig > 0 && lastPxRaw > 0 && dtStr) {
+            const dMs = new Date(dtStr).getTime();
+            const daysAgo = Math.max(0, (lastDateMs - dMs) / (1000 * 60 * 60 * 24));
+            const durT = Math.max(0.25, officialDur + (daysAgo / 365.25) * 0.7);
+            tVal = roundNumber(Math.max(-50.0, Math.min(300.0, officialTir - (100.0 / durT) * Math.log(pxOrig / lastPxRaw))), 2);
+          }
+        } else if (rawTir[i] !== null && !isNaN(rawTir[i])) {
+          tVal = roundNumber(rawTir[i] + tirOffset, 2);
+        }
+
+        if (i === fullSeries.length - 1) {
+          if (officialPar !== null) pVal = roundNumber(officialPar, 2);
+          if (officialTir !== null) tVal = roundNumber(officialTir, 2);
+        }
+
+        paridadSeries.push(pVal);
+        tirSeries.push(tVal);
+        if (dtStr) {
+          paridadByDate[dtStr] = pVal;
+          tirByDate[dtStr] = tVal;
+        }
+      }
+
+      return { paridadSeries, tirSeries, paridadByDate, tirByDate };
     }
 
     function renderModalChart() {
@@ -2637,9 +2809,8 @@ function handleFciSearch(query) {
 
 
       // Normalizar puntos de serie histórica (date / time / fecha)
-      const isFCIAsset = (CURRENT_MODAL_ASSET.categoria === 'Fondos Comunes de Inversión');
       let series = rawSeries;
-      if (!isFCIAsset) {
+      if (rawSeries.length >= 25) {
         const now = new Date();
         const cutoffTime = now.getTime() - (CURRENT_TIMEFRAME * 30.4375 * 24 * 60 * 60 * 1000);
         series = rawSeries.filter(pt => {
@@ -2676,14 +2847,14 @@ function handleFciSearch(query) {
         chartLabel = 'Paridad Bursátil (%)';
         chartColor = '#0284c7';
         chartBg = 'rgba(2, 132, 199, 0.06)';
-        const bondMetrics = calculateBondHistoricalMetrics(CURRENT_MODAL_ASSET, series);
-        chartData = bondMetrics.paridadSeries;
+        const bondMetrics = calculateBondHistoricalMetrics(CURRENT_MODAL_ASSET, rawSeries);
+        chartData = series.map(pt => bondMetrics.paridadByDate[pt.date || pt.time || pt.fecha] ?? null);
       } else if (isMetricTIR) {
         chartLabel = 'TIR Estimada Anual (%)';
         chartColor = '#10b981';
         chartBg = 'rgba(16, 185, 129, 0.06)';
-        const bondMetrics = calculateBondHistoricalMetrics(CURRENT_MODAL_ASSET, series);
-        chartData = bondMetrics.tirSeries;
+        const bondMetrics = calculateBondHistoricalMetrics(CURRENT_MODAL_ASSET, rawSeries);
+        chartData = series.map(pt => bondMetrics.tirByDate[pt.date || pt.time || pt.fecha] ?? null);
       }
 
       datasets.push({
@@ -2775,6 +2946,7 @@ function handleFciSearch(query) {
     }
 
     function renderYieldCurve(curveKey) {
+      CURRENT_CURVE_KEY = curveKey;
       if (!YIELD_CURVES || !YIELD_CURVES[curveKey]) return;
       
       document.querySelectorAll('.curve-tab').forEach(b => {
@@ -3288,7 +3460,7 @@ function handleFciSearch(query) {
                 'oficial': 'USD_OFICIAL',
                 'blue': 'USD_BLUE',
                 'bolsa': 'USD_BOLSA',
-                'contadoconliqui': 'USD_CCL',
+                'contadoconliqui': 'USD_CONTADOCONLIQUI',
                 'tarjeta': 'USD_TARJETA',
                 'mayorista': 'USD_MAYORISTA',
                 'cripto': 'USD_CRIPTO'
@@ -3300,16 +3472,23 @@ function handleFciSearch(query) {
                 const px = parseFloat(d.venta || d.compra) || 0;
                 const cId = casaMap[d.casa];
                 if (cId && px > 0) {
-                  livePrices[cId] = px;
+                  livePrices[cId] = { precio: px, compra: parseFloat(d.compra) || null, venta: parseFloat(d.venta) || null };
                   if (d.casa === 'oficial') oficialPx = px;
                 }
               });
 
               dItems.forEach(item => {
                 if (livePrices[item.id]) {
-                  const oldPx = item.precio || livePrices[item.id];
-                  item.precio = livePrices[item.id];
+                  const lp = livePrices[item.id];
+                  item.precio = lp.precio;
+                  if (lp.compra !== null) item.compra = lp.compra;
+                  if (lp.venta !== null) item.venta = lp.venta;
                   item.subtitulo = 'Cotización en vivo';
+                  const ser = HISTORICAL_SERIES?.[item.id];
+                  if (ser && ser.length >= 2) {
+                    const prev = parseFloat(ser[ser.length - 2].close);
+                    if (prev > 0) item.var_1d = roundNumber(((lp.precio - prev) / prev) * 100, 2);
+                  }
                   if (oficialPx && item.id !== 'USD_OFICIAL') {
                     item.brecha_pct = roundNumber(((item.precio - oficialPx) / oficialPx) * 100, 2);
                   }
@@ -3342,17 +3521,19 @@ function handleFciSearch(query) {
         promises.push(pRiesgo);
 
         // C. Criptomonedas en Vivo (Binance API 24h Ticker)
-        const pCripto = fetch('https://api.binance.com/api/v3/ticker/24hr?symbols=[%22BTCUSDT%22,%22ETHUSDT%22,%22SOLUSDT%22,%22BNBUSDT%22,%22PAXGUSDT%22]', { cache: 'no-store' })
+        const pCripto = fetch('https://api.binance.com/api/v3/ticker/24hr?symbols=[%22BTCUSDT%22,%22ETHUSDT%22,%22SOLUSDT%22,%22BNBUSDT%22,%22XRPUSDT%22,%22ADAUSDT%22,%22DOGEUSDT%22]', { cache: 'no-store' })
           .then(r => r.ok ? r.json() : null)
           .then(tickers => {
             if (tickers && Array.isArray(tickers) && DATASET.secciones && DATASET.secciones.criptomonedas) {
               const cItems = DATASET.secciones.criptomonedas.items || [];
               const tickerMap = {
-                'BTCUSDT': 'CRIPTO_BTC',
-                'ETHUSDT': 'CRIPTO_ETH',
-                'SOLUSDT': 'CRIPTO_SOL',
-                'BNBUSDT': 'CRIPTO_BNB',
-                'PAXGUSDT': 'CRIPTO_PAXG'
+                'BTCUSDT': 'CRYPTO_BTC',
+                'ETHUSDT': 'CRYPTO_ETH',
+                'SOLUSDT': 'CRYPTO_SOL',
+                'BNBUSDT': 'CRYPTO_BNB',
+                'XRPUSDT': 'CRYPTO_XRP',
+                'ADAUSDT': 'CRYPTO_ADA',
+                'DOGEUSDT': 'CRYPTO_DOGE'
               };
               tickers.forEach(t => {
                 const cId = tickerMap[t.symbol];
@@ -3384,8 +3565,9 @@ function handleFciSearch(query) {
                   const match = tItems.find(x => x.nombre && x.nombre.toLowerCase().includes(ent));
                   if (match) {
                     match.tna = roundNumber(tnaVal, 2);
+                    match.precio = match.tna;
                     match.tea = roundNumber((Math.pow(1 + (tnaVal / 100 / 12), 12) - 1) * 100, 2);
-                    match.tem = roundNumber(tnaVal / 12, 2);
+                    match.tem = roundNumber((Math.pow(1 + (match.tea / 100), 1 / 12) - 1) * 100, 2);
                     updatedCount++;
                   }
                 }
