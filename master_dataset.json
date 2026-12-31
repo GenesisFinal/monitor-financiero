@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "marca": "La Segunda Seguros",
-  "ultima_actualizacion": "2026-12-31 18:37:30",
+  "ultima_actualizacion": "2026-12-31 20:21:39",
   "fecha_cierre": "2026-12-31",
   "secciones": {
     "dolar": {
@@ -248,7 +248,7 @@
           "categoria": "Índices Mundiales",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 107.486,
+          "precio": 107.447,
           "open": 106.951,
           "high": 107.506,
           "low": 106.71,
@@ -256,11 +256,11 @@
           "cap_bursatil": null,
           "ma50": 104.09,
           "ma200": 100.99,
-          "var_1d": 0.45,
-          "var_1m": 2.64,
-          "var_12m": 9.41,
+          "var_1d": 0.42,
+          "var_1m": 2.6,
+          "var_12m": 9.37,
           "subtitulo": "Fuerza Global del Dólar vs Canasta de Monedas",
-          "var_ytd": 9.37
+          "var_ytd": 9.33
         },
         {
           "id": "IDX_MERVAL_ARS",
@@ -354,9 +354,9 @@
           "subtipo": "",
           "tipo": "market_asset",
           "precio": 6300.81,
-          "open": 6300.8701,
-          "high": 6300.8701,
-          "low": 6284.5898,
+          "open": 0.0,
+          "high": 0.0,
+          "low": 0.0,
           "moneda": "Pts",
           "cap_bursatil": null,
           "ma50": 6167.86,
@@ -375,9 +375,9 @@
           "subtipo": "",
           "tipo": "market_asset",
           "precio": 8377.92,
-          "open": 8368.4697,
-          "high": 8377.9199,
-          "low": 8340.8203,
+          "open": 8368.47,
+          "high": 8377.92,
+          "low": 8340.82,
           "moneda": "Pts",
           "cap_bursatil": null,
           "ma50": 8174.55,
@@ -485,19 +485,19 @@
           "categoria": "Divisas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 1.0544,
+          "precio": 1.054,
           "open": 1.0602,
           "high": 1.0612,
-          "low": 1.054,
+          "low": 1.0537,
           "moneda": "FX_4",
           "cap_bursatil": null,
           "ma50": 1.09,
           "ma200": 1.14,
-          "var_1d": -0.56,
-          "var_1m": -3.11,
-          "var_12m": -9.29,
+          "var_1d": -0.6,
+          "var_1m": -3.15,
+          "var_12m": -9.33,
           "subtitulo": "Zona Euro (USD por 1 EUR)",
-          "var_ytd": -10.24
+          "var_ytd": -10.27
         },
         {
           "id": "FX_GBPUSD",
@@ -506,7 +506,7 @@
           "categoria": "Divisas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 1.2668,
+          "precio": 1.2677,
           "open": 1.2704,
           "high": 1.2727,
           "low": 1.2663,
@@ -514,11 +514,11 @@
           "cap_bursatil": null,
           "ma50": 1.31,
           "ma200": 1.33,
-          "var_1d": -0.3,
-          "var_1m": -2.86,
-          "var_12m": -5.42,
+          "var_1d": -0.22,
+          "var_1m": -2.79,
+          "var_12m": -5.35,
           "subtitulo": "Reino Unido (USD por 1 GBP)",
-          "var_ytd": -5.93
+          "var_ytd": -5.87
         },
         {
           "id": "FX_USDBRL",
@@ -528,9 +528,9 @@
           "subtipo": "",
           "tipo": "market_asset",
           "precio": 5.7164,
-          "open": 5.7054,
+          "open": 5.7164,
           "high": 5.7164,
-          "low": 5.7054,
+          "low": 5.7164,
           "moneda": "FX_4",
           "cap_bursatil": null,
           "ma50": 5.61,
@@ -548,7 +548,7 @@
           "categoria": "Divisas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 162.972,
+          "precio": 162.75,
           "open": 162.38,
           "high": 162.989,
           "low": 162.211,
@@ -556,11 +556,11 @@
           "cap_bursatil": null,
           "ma50": 159.84,
           "ma200": 159.39,
-          "var_1d": 0.37,
-          "var_1m": 2.11,
-          "var_12m": 3.05,
+          "var_1d": 0.23,
+          "var_1m": 1.97,
+          "var_12m": 2.91,
           "subtitulo": "Japón (JPY por 1 USD)",
-          "var_ytd": 4.19
+          "var_ytd": 4.05
         },
         {
           "id": "FX_USDCNY",
@@ -569,19 +569,19 @@
           "categoria": "Divisas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 6.6543,
-          "open": 6.6532,
-          "high": 6.6731,
-          "low": 6.6511,
+          "precio": 6.6654,
+          "open": 6.6654,
+          "high": 6.6654,
+          "low": 6.6654,
           "moneda": "FX_4",
           "cap_bursatil": null,
           "ma50": 6.68,
           "ma200": 6.75,
-          "var_1d": 0.02,
-          "var_1m": -0.15,
-          "var_12m": -4.63,
+          "var_1d": 0.18,
+          "var_1m": 0.02,
+          "var_12m": -4.47,
           "subtitulo": "China (CNY por 1 USD)",
-          "var_ytd": -4.89
+          "var_ytd": -4.73
         },
         {
           "id": "FX_USDCLP",
@@ -612,8 +612,8 @@
           "subtipo": "",
           "tipo": "market_asset",
           "precio": 41.344,
-          "open": 41.461,
-          "high": 41.461,
+          "open": 41.344,
+          "high": 41.344,
           "low": 41.344,
           "moneda": "FX_2",
           "cap_bursatil": null,
@@ -764,7 +764,7 @@
           "categoria": "Commodities",
           "subtipo": "Energía",
           "tipo": "market_asset",
-          "precio": 80.63,
+          "precio": 80.64,
           "open": 0.0,
           "high": 0.0,
           "low": 0.0,
@@ -772,11 +772,11 @@
           "cap_bursatil": null,
           "ma50": 86.55,
           "ma200": 89.2,
-          "var_1d": 5.59,
-          "var_1m": -6.69,
-          "var_12m": 39.14,
+          "var_1d": 5.61,
+          "var_1m": -6.68,
+          "var_12m": 39.15,
           "subtitulo": "NYMEX - Dólares por Barril",
-          "var_ytd": 40.42
+          "var_ytd": 40.44
         },
         {
           "id": "COMM_BRENT",
@@ -785,7 +785,7 @@
           "categoria": "Commodities",
           "subtipo": "Energía",
           "tipo": "market_asset",
-          "precio": 90.16,
+          "precio": 90.26,
           "open": 0.0,
           "high": 0.0,
           "low": 0.0,
@@ -793,11 +793,11 @@
           "cap_bursatil": null,
           "ma50": 95.79,
           "ma200": 96.05,
-          "var_1d": 6.93,
-          "var_1m": -4.88,
-          "var_12m": 45.61,
+          "var_1d": 7.04,
+          "var_1m": -4.78,
+          "var_12m": 45.77,
           "subtitulo": "ICE - Dólares por Barril",
-          "var_ytd": 48.17
+          "var_ytd": 48.33
         },
         {
           "id": "COMM_GAS_NATURAL",
@@ -806,7 +806,7 @@
           "categoria": "Commodities",
           "subtipo": "Energía",
           "tipo": "market_asset",
-          "precio": 2.698,
+          "precio": 2.697,
           "open": 0.0,
           "high": 0.0,
           "low": 0.0,
@@ -814,11 +814,11 @@
           "cap_bursatil": null,
           "ma50": 3.27,
           "ma200": 3.02,
-          "var_1d": -1.82,
-          "var_1m": -22.58,
-          "var_12m": -32.07,
+          "var_1d": -1.86,
+          "var_1m": -22.61,
+          "var_12m": -32.1,
           "subtitulo": "NYMEX - Dólares por Millón de BTU",
-          "var_ytd": -26.8
+          "var_ytd": -26.83
         },
         {
           "id": "COMM_GASOLINA",
@@ -827,7 +827,7 @@
           "categoria": "Commodities",
           "subtipo": "Energía",
           "tipo": "market_asset",
-          "precio": 2.504,
+          "precio": 2.5058,
           "open": 0.0,
           "high": 0.0,
           "low": 0.0,
@@ -835,11 +835,11 @@
           "cap_bursatil": null,
           "ma50": 2.63,
           "ma200": 3.1,
-          "var_1d": 3.89,
-          "var_1m": -1.18,
-          "var_12m": 45.5,
+          "var_1d": 3.97,
+          "var_1m": -1.11,
+          "var_12m": 45.6,
           "subtitulo": "NYMEX - Dólares por Galón",
-          "var_ytd": 46.83
+          "var_ytd": 46.93
         },
         {
           "id": "COMM_DIESEL",
@@ -848,7 +848,7 @@
           "categoria": "Commodities",
           "subtipo": "Energía",
           "tipo": "market_asset",
-          "precio": 3.1441,
+          "precio": 3.1444,
           "open": 0.0,
           "high": 0.0,
           "low": 0.0,
@@ -856,11 +856,11 @@
           "cap_bursatil": null,
           "ma50": 3.86,
           "ma200": 4.06,
-          "var_1d": 4.64,
+          "var_1d": 4.65,
           "var_1m": -16.28,
-          "var_12m": 46.2,
+          "var_12m": 46.22,
           "subtitulo": "NYMEX - Dólares por Galón",
-          "var_ytd": 48.26
+          "var_ytd": 48.28
         },
         {
           "id": "COMM_ORO",
@@ -869,19 +869,19 @@
           "categoria": "Commodities",
           "subtipo": "Metales",
           "tipo": "market_asset",
-          "precio": 3584.8,
+          "precio": 3588.9,
           "open": 0.0,
           "high": 0.0,
           "low": 0.0,
           "moneda": "US$/oz",
           "cap_bursatil": null,
-          "ma50": 3802.47,
-          "ma200": 4251.1,
-          "var_1d": 1.45,
-          "var_1m": -1.18,
-          "var_12m": -18.27,
+          "ma50": 3802.56,
+          "ma200": 4251.12,
+          "var_1d": 1.56,
+          "var_1m": -1.07,
+          "var_12m": -18.18,
           "subtitulo": "COMEX - Dólares por Onza Troy",
-          "var_ytd": -17.42
+          "var_ytd": -17.33
         },
         {
           "id": "COMM_PLATA",
@@ -890,19 +890,19 @@
           "categoria": "Commodities",
           "subtipo": "Metales",
           "tipo": "market_asset",
-          "precio": 42.475,
+          "precio": 42.54,
           "open": 0.0,
           "high": 0.0,
           "low": 0.0,
           "moneda": "US$/oz",
           "cap_bursatil": null,
-          "ma50": 46.39,
+          "ma50": 46.4,
           "ma200": 62.11,
-          "var_1d": 4.7,
-          "var_1m": -0.75,
-          "var_12m": -45.1,
+          "var_1d": 4.86,
+          "var_1m": -0.6,
+          "var_12m": -45.02,
           "subtitulo": "COMEX - Dólares por Onza Troy",
-          "var_ytd": -39.44
+          "var_ytd": -39.34
         },
         {
           "id": "COMM_PLATINO",
@@ -911,19 +911,19 @@
           "categoria": "Commodities",
           "subtipo": "Metales",
           "tipo": "market_asset",
-          "precio": 1449.4,
+          "precio": 1450.9,
           "open": 0.0,
           "high": 0.0,
           "low": 0.0,
           "moneda": "US$/oz",
           "cap_bursatil": null,
-          "ma50": 1401.09,
-          "ma200": 1707.89,
-          "var_1d": 5.79,
-          "var_1m": 11.94,
-          "var_12m": -35.07,
+          "ma50": 1401.12,
+          "ma200": 1707.9,
+          "var_1d": 5.9,
+          "var_1m": 12.06,
+          "var_12m": -35.0,
           "subtitulo": "NYMEX - Dólares por Onza Troy",
-          "var_ytd": -28.76
+          "var_ytd": -28.69
         },
         {
           "id": "COMM_COBRE",
@@ -932,7 +932,7 @@
           "categoria": "Commodities",
           "subtipo": "Metales",
           "tipo": "market_asset",
-          "precio": 6.0215,
+          "precio": 6.026,
           "open": 0.0,
           "high": 0.0,
           "low": 0.0,
@@ -940,11 +940,11 @@
           "cap_bursatil": null,
           "ma50": 5.82,
           "ma200": 6.17,
-          "var_1d": 9.89,
-          "var_1m": 9.4,
-          "var_12m": 5.13,
+          "var_1d": 9.97,
+          "var_1m": 9.48,
+          "var_12m": 5.21,
           "subtitulo": "COMEX - Dólares por Libra",
-          "var_ytd": 6.95
+          "var_ytd": 7.03
         },
         {
           "id": "COMM_CAFE",
@@ -12664,7 +12664,7 @@
           "var_1d": -1.33,
           "var_1m": -13.79,
           "var_12m": -27.81,
-          "volumen": 139197938.0,
+          "volumen": 139787428.0,
           "cap_bursatil": 3236400201728,
           "tags": [
             "top_mcap",
@@ -12684,7 +12684,7 @@
           "var_1d": -0.78,
           "var_1m": -3.95,
           "var_12m": 23.96,
-          "volumen": 26190977.0,
+          "volumen": 26226685.0,
           "cap_bursatil": 4902140510208,
           "tags": [
             "top_mcap"
@@ -12703,7 +12703,7 @@
           "var_1d": -1.05,
           "var_1m": -3.82,
           "var_12m": -5.41,
-          "volumen": 14218405.0,
+          "volumen": 14545148.0,
           "cap_bursatil": 3396072898560,
           "tags": [
             "top_mcap"
@@ -12722,7 +12722,7 @@
           "var_1d": -0.67,
           "var_1m": 2.87,
           "var_12m": 16.12,
-          "volumen": 24457490.0,
+          "volumen": 24728419.0,
           "cap_bursatil": 2919763279872,
           "tags": [
             "top_mcap"
@@ -12741,7 +12741,7 @@
           "var_1d": -0.28,
           "var_1m": -6.17,
           "var_12m": -10.14,
-          "volumen": 20457227.0,
+          "volumen": 20620335.0,
           "cap_bursatil": 3457687486464,
           "tags": [
             "top_mcap"
@@ -12760,7 +12760,7 @@
           "var_1d": -0.29,
           "var_1m": 8.59,
           "var_12m": 5.94,
-          "volumen": 13305201.0,
+          "volumen": 14042412.0,
           "cap_bursatil": 1797369888768,
           "tags": [
             "top_mcap"
@@ -12779,7 +12779,7 @@
           "var_1d": 0.63,
           "var_1m": -8.12,
           "var_12m": -14.18,
-          "volumen": 23965886.0,
+          "volumen": 24078697.0,
           "cap_bursatil": 1541536088064,
           "tags": [
             "top_mcap"
@@ -12798,7 +12798,7 @@
           "var_1d": -0.74,
           "var_1m": 2.32,
           "var_12m": 16.54,
-          "volumen": 3373871.0,
+          "volumen": 3524014.0,
           "cap_bursatil": 1247114035200,
           "tags": [
             "top_mcap"
@@ -12817,7 +12817,7 @@
           "var_1d": -0.67,
           "var_1m": -10.09,
           "var_12m": 14.43,
-          "volumen": 7369543.0,
+          "volumen": 7391703.0,
           "cap_bursatil": 1758681104384,
           "tags": [
             "top_mcap"
@@ -12836,7 +12836,7 @@
           "var_1d": -1.74,
           "var_1m": 13.37,
           "var_12m": 11.39,
-          "volumen": 14105244.0,
+          "volumen": 14133989.0,
           "cap_bursatil": 1850681327616,
           "tags": [
             "top_mcap"
@@ -12855,7 +12855,7 @@
           "var_1d": -0.95,
           "var_1m": -5.81,
           "var_12m": -3.79,
-          "volumen": 5086982.0,
+          "volumen": 5128966.0,
           "cap_bursatil": 810731044864,
           "tags": [
             "top_mcap"
@@ -12874,7 +12874,7 @@
           "var_1d": -2.0,
           "var_1m": 2.18,
           "var_12m": 23.76,
-          "volumen": 7147968.0,
+          "volumen": 7152419.0,
           "cap_bursatil": 809553231872,
           "tags": [
             "top_mcap"
@@ -12893,7 +12893,7 @@
           "var_1d": -0.93,
           "var_1m": -3.65,
           "var_12m": 23.62,
-          "volumen": 1743690.0,
+          "volumen": 1824855.0,
           "cap_bursatil": 1181778182144,
           "tags": [
             "top_mcap"
@@ -12912,7 +12912,7 @@
           "var_1d": 0.17,
           "var_1m": 0.5,
           "var_12m": 8.18,
-          "volumen": 3536581.0,
+          "volumen": 3541646.0,
           "cap_bursatil": 313697501184,
           "tags": [
             "top_mcap"
@@ -12931,7 +12931,7 @@
           "var_1d": -0.07,
           "var_1m": -3.06,
           "var_12m": 11.01,
-          "volumen": 10915193.0,
+          "volumen": 10922076.0,
           "cap_bursatil": 975634694144,
           "tags": [
             "top_mcap"
@@ -12950,7 +12950,7 @@
           "var_1d": 24.18,
           "var_1m": 12.17,
           "var_12m": 27.26,
-          "volumen": 22699982.0,
+          "volumen": 22710212.0,
           "cap_bursatil": 2637117184,
           "tags": [
             "day_gainers"
@@ -12969,7 +12969,7 @@
           "var_1d": 13.05,
           "var_1m": 5.25,
           "var_12m": 2.82,
-          "volumen": 10778627.0,
+          "volumen": 10784841.0,
           "cap_bursatil": 9078443008,
           "tags": [
             "day_gainers"
@@ -12988,7 +12988,7 @@
           "var_1d": 12.53,
           "var_1m": 7.4,
           "var_12m": 10.52,
-          "volumen": 42414236.0,
+          "volumen": 42490246.0,
           "cap_bursatil": 80786898944,
           "tags": [
             "day_gainers"
@@ -13007,13 +13007,32 @@
           "var_1d": 7.45,
           "var_1m": -38.5,
           "var_12m": 209.37,
-          "volumen": 9951799.0,
+          "volumen": 9993335.0,
           "cap_bursatil": 2223394560,
           "tags": [
             "day_gainers"
           ],
           "tipo": "market_asset",
           "var_ytd": 171.62
+        },
+        {
+          "id": "EQ_AGLT",
+          "symbol": "AGLT",
+          "nombre": "Agility Robotics, Inc.",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 13.97,
+          "var_1d": 5.04,
+          "var_1m": 59.29,
+          "var_12m": 36.16,
+          "volumen": 6123496.0,
+          "cap_bursatil": 3381995776,
+          "tags": [
+            "day_gainers"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": 36.16
         },
         {
           "id": "EQ_JSM",
@@ -13035,42 +13054,42 @@
           "var_ytd": -33.46
         },
         {
-          "id": "EQ_PURR",
-          "symbol": "PURR",
-          "nombre": "Hyperliquid Strategies Inc.",
+          "id": "EQ_CRK",
+          "symbol": "CRK",
+          "nombre": "Comstock Resources, Inc.",
           "categoria": "Acciones Mundiales",
           "subtitulo": "Acción Global",
           "moneda": "USD",
-          "precio": 7.96,
-          "var_1d": 4.05,
-          "var_1m": -4.1,
-          "var_12m": 136.2,
-          "volumen": 13146123.0,
-          "cap_bursatil": 2204989184,
+          "precio": 10.5,
+          "var_1d": 3.55,
+          "var_1m": -19.11,
+          "var_12m": -55.96,
+          "volumen": 4358067.0,
+          "cap_bursatil": 3082943488,
           "tags": [
             "day_gainers"
           ],
           "tipo": "market_asset",
-          "var_ytd": 123.6
+          "var_ytd": -54.7
         },
         {
-          "id": "EQ_AGLT",
-          "symbol": "AGLT",
-          "nombre": "Agility Robotics, Inc.",
+          "id": "EQ_BVN",
+          "symbol": "BVN",
+          "nombre": "Compañía de Minas Buenaventura S.A.A.",
           "categoria": "Acciones Mundiales",
           "subtitulo": "Acción Global",
           "moneda": "USD",
-          "precio": 13.97,
-          "var_1d": 5.04,
-          "var_1m": 59.29,
-          "var_12m": 36.16,
-          "volumen": 6088821.0,
-          "cap_bursatil": 3381995776,
+          "precio": 20.57,
+          "var_1d": 3.63,
+          "var_1m": -5.29,
+          "var_12m": -23.76,
+          "volumen": 501937.0,
+          "cap_bursatil": 5224509952,
           "tags": [
             "day_gainers"
           ],
           "tipo": "market_asset",
-          "var_ytd": 36.16
+          "var_ytd": -21.91
         },
         {
           "id": "EQ_KC",
@@ -13092,42 +13111,23 @@
           "var_ytd": -35.4
         },
         {
-          "id": "EQ_ERO",
-          "symbol": "ERO",
-          "nombre": "Ero Copper Corp.",
+          "id": "EQ_GCT",
+          "symbol": "GCT",
+          "nombre": "GigaCloud Technology Inc.",
           "categoria": "Acciones Mundiales",
           "subtitulo": "Acción Global",
           "moneda": "USD",
-          "precio": 20.19,
-          "var_1d": 4.99,
-          "var_1m": -8.35,
-          "var_12m": -29.6,
-          "volumen": 2454533.0,
-          "cap_bursatil": 2108223872,
-          "tags": [
-            "day_gainers"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": -28.63
-        },
-        {
-          "id": "EQ_PSLV",
-          "symbol": "PSLV",
-          "nombre": "Sprott Physical Silver Trust",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 13.52,
+          "precio": 64.68,
           "var_1d": 4.64,
-          "var_1m": -4.05,
-          "var_12m": -46.39,
-          "volumen": 8895398.0,
-          "cap_bursatil": 8220874240,
+          "var_1m": -7.0,
+          "var_12m": 63.66,
+          "volumen": 399972.0,
+          "cap_bursatil": 2304161792,
           "tags": [
             "day_gainers"
           ],
           "tipo": "market_asset",
-          "var_ytd": -42.83
+          "var_ytd": 64.66
         },
         {
           "id": "EQ_LYCA",
@@ -13140,51 +13140,13 @@
           "var_1d": -7.99,
           "var_1m": 20.96,
           "var_12m": 37.73,
-          "volumen": 382036.0,
+          "volumen": 382037.0,
           "cap_bursatil": 2384318208,
           "tags": [
             "day_losers"
           ],
           "tipo": "market_asset",
           "var_ytd": 37.73
-        },
-        {
-          "id": "EQ_ALK",
-          "symbol": "ALK",
-          "nombre": "Alaska Air Group, Inc.",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 34.25,
-          "var_1d": -6.65,
-          "var_1m": -9.99,
-          "var_12m": -31.68,
-          "volumen": 5460175.0,
-          "cap_bursatil": 3862591744,
-          "tags": [
-            "day_losers"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": -31.91
-        },
-        {
-          "id": "EQ_FTAI",
-          "symbol": "FTAI",
-          "nombre": "FTAI Aviation Ltd.",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 181.34,
-          "var_1d": -6.2,
-          "var_1m": 3.2,
-          "var_12m": -7.52,
-          "volumen": 1263735.0,
-          "cap_bursatil": 18544115712,
-          "tags": [
-            "day_losers"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": -7.13
         },
         {
           "id": "EQ_ANT",
@@ -13197,7 +13159,7 @@
           "var_1d": -5.65,
           "var_1m": 30.64,
           "var_12m": 48.91,
-          "volumen": 106889858.0,
+          "volumen": 107293657.0,
           "cap_bursatil": 1934153220096,
           "tags": [
             "day_losers",
@@ -13205,6 +13167,121 @@
           ],
           "tipo": "market_asset",
           "var_ytd": 48.91
+        },
+        {
+          "id": "EQ_ALK",
+          "symbol": "ALK",
+          "nombre": "Alaska Air Group, Inc.",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 34.25,
+          "var_1d": -6.65,
+          "var_1m": -9.99,
+          "var_12m": -31.68,
+          "volumen": 5462039.0,
+          "cap_bursatil": 3862591744,
+          "tags": [
+            "day_losers"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": -31.91
+        },
+        {
+          "id": "EQ_YOU",
+          "symbol": "YOU",
+          "nombre": "Clear Secure, Inc.",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 55.13,
+          "var_1d": -5.34,
+          "var_1m": -5.6,
+          "var_12m": 58.69,
+          "volumen": 3411046.0,
+          "cap_bursatil": 8317760512,
+          "tags": [
+            "day_losers"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": 59.8
+        },
+        {
+          "id": "EQ_FTAI",
+          "symbol": "FTAI",
+          "nombre": "FTAI Aviation Ltd.",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 181.34,
+          "var_1d": -6.2,
+          "var_1m": 3.2,
+          "var_12m": -7.52,
+          "volumen": 1263775.0,
+          "cap_bursatil": 18544115712,
+          "tags": [
+            "day_losers"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": -7.13
+        },
+        {
+          "id": "EQ_PCOR",
+          "symbol": "PCOR",
+          "nombre": "Procore Technologies, Inc.",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 75.39,
+          "var_1d": 0.0,
+          "var_1m": -5.42,
+          "var_12m": 2.2,
+          "volumen": 1439188.0,
+          "cap_bursatil": 11278251008,
+          "tags": [
+            "day_losers"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": 3.64
+        },
+        {
+          "id": "EQ_LAZ",
+          "symbol": "LAZ",
+          "nombre": "Lazard, Inc.",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 33.24,
+          "var_1d": -1.25,
+          "var_1m": -12.8,
+          "var_12m": -29.71,
+          "volumen": 902046.0,
+          "cap_bursatil": 3567120640,
+          "tags": [
+            "day_losers"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": -28.45
+        },
+        {
+          "id": "EQ_RGC",
+          "symbol": "RGC",
+          "nombre": "Regencell Bioscience Holdings Limited",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 5.09,
+          "var_1d": -4.68,
+          "var_1m": -3.78,
+          "var_12m": -77.77,
+          "volumen": 91370.0,
+          "cap_bursatil": 2524051712,
+          "tags": [
+            "day_losers",
+            "losers_52w"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": -75.76
         },
         {
           "id": "EQ_ALGT",
@@ -13217,7 +13294,7 @@
           "var_1d": -5.4,
           "var_1m": -16.0,
           "var_12m": -6.8,
-          "volumen": 529547.0,
+          "volumen": 529556.0,
           "cap_bursatil": 2211357952,
           "tags": [
             "day_losers"
@@ -13236,89 +13313,13 @@
           "var_1d": -1.72,
           "var_1m": 0.31,
           "var_12m": -28.43,
-          "volumen": 1763383.0,
+          "volumen": 1763583.0,
           "cap_bursatil": 2915166720,
           "tags": [
             "day_losers"
           ],
           "tipo": "market_asset",
           "var_ytd": -27.96
-        },
-        {
-          "id": "EQ_YOU",
-          "symbol": "YOU",
-          "nombre": "Clear Secure, Inc.",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 55.13,
-          "var_1d": -5.34,
-          "var_1m": -5.6,
-          "var_12m": 58.69,
-          "volumen": 3403066.0,
-          "cap_bursatil": 8317760512,
-          "tags": [
-            "day_losers"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": 59.8
-        },
-        {
-          "id": "EQ_NCLH",
-          "symbol": "NCLH",
-          "nombre": "Norwegian Cruise Line Holdings Ltd.",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 17.06,
-          "var_1d": -5.06,
-          "var_1m": -10.45,
-          "var_12m": -23.94,
-          "volumen": 17636576.0,
-          "cap_bursatil": 7835238912,
-          "tags": [
-            "day_losers"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": -23.57
-        },
-        {
-          "id": "EQ_AVRX",
-          "symbol": "AVRX",
-          "nombre": "Avere Therapeutics, Inc.",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 23.0,
-          "var_1d": -4.56,
-          "var_1m": 10.79,
-          "var_12m": -45.16,
-          "volumen": 234368.0,
-          "cap_bursatil": 3374591744,
-          "tags": [
-            "day_losers"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": -45.97
-        },
-        {
-          "id": "EQ_AXTI",
-          "symbol": "AXTI",
-          "nombre": "AXT, Inc.",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 30.65,
-          "var_1d": -5.14,
-          "var_1m": -23.43,
-          "var_12m": 93.99,
-          "volumen": 6784407.0,
-          "cap_bursatil": 2014390016,
-          "tags": [
-            "day_losers"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": 87.46
         },
         {
           "id": "EQ_MRNA",
@@ -13331,7 +13332,7 @@
           "var_1d": -1.87,
           "var_1m": 6.91,
           "var_12m": 738.57,
-          "volumen": 5092892.0,
+          "volumen": 5099282.0,
           "cap_bursatil": 103182385152,
           "tags": [
             "gainers_52w"
@@ -13350,7 +13351,7 @@
           "var_1d": -2.99,
           "var_1m": 9.64,
           "var_12m": 596.77,
-          "volumen": 3342570.0,
+          "volumen": 3343651.0,
           "cap_bursatil": 2514509568,
           "tags": [
             "gainers_52w"
@@ -13369,7 +13370,7 @@
           "var_1d": -1.89,
           "var_1m": 0.23,
           "var_12m": 399.15,
-          "volumen": 4327676.0,
+          "volumen": 4327682.0,
           "cap_bursatil": 6694018048,
           "tags": [
             "gainers_52w"
@@ -13388,7 +13389,7 @@
           "var_1d": -1.92,
           "var_1m": 24.4,
           "var_12m": 333.15,
-          "volumen": 1484163.0,
+          "volumen": 1484657.0,
           "cap_bursatil": 9281052672,
           "tags": [
             "gainers_52w"
@@ -13426,7 +13427,7 @@
           "var_1d": 0.84,
           "var_1m": -8.31,
           "var_12m": 292.45,
-          "volumen": 1172947.0,
+          "volumen": 1174974.0,
           "cap_bursatil": 7611998208,
           "tags": [
             "gainers_52w"
@@ -13464,7 +13465,7 @@
           "var_1d": -0.83,
           "var_1m": 4.74,
           "var_12m": 278.7,
-          "volumen": 454780.0,
+          "volumen": 454852.0,
           "cap_bursatil": 6032265216,
           "tags": [
             "gainers_52w"
@@ -13483,7 +13484,7 @@
           "var_1d": -0.83,
           "var_1m": 42.83,
           "var_12m": 278.36,
-          "volumen": 36168318.0,
+          "volumen": 36195652.0,
           "cap_bursatil": 8374876672,
           "tags": [
             "gainers_52w"
@@ -13502,7 +13503,7 @@
           "var_1d": -1.41,
           "var_1m": 2.99,
           "var_12m": 268.58,
-          "volumen": 905058.0,
+          "volumen": 906268.0,
           "cap_bursatil": 8079174656,
           "tags": [
             "gainers_52w"
@@ -13521,7 +13522,7 @@
           "var_1d": 1.51,
           "var_1m": -17.85,
           "var_12m": -74.58,
-          "volumen": 24018971.0,
+          "volumen": 24061060.0,
           "cap_bursatil": 3415917824,
           "tags": [
             "losers_52w"
@@ -13540,32 +13541,13 @@
           "var_1d": -1.08,
           "var_1m": -16.57,
           "var_12m": -73.14,
-          "volumen": 7499982.0,
+          "volumen": 7530867.0,
           "cap_bursatil": 3757371904,
           "tags": [
             "losers_52w"
           ],
           "tipo": "market_asset",
           "var_ytd": -73.19
-        },
-        {
-          "id": "EQ_RGC",
-          "symbol": "RGC",
-          "nombre": "Regencell Bioscience Holdings Limited",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 5.09,
-          "var_1d": -4.68,
-          "var_1m": -3.78,
-          "var_12m": -77.77,
-          "volumen": 91363.0,
-          "cap_bursatil": 2524051712,
-          "tags": [
-            "losers_52w"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": -75.76
         },
         {
           "id": "EQ_STLA",
@@ -13578,7 +13560,7 @@
           "var_1d": -0.99,
           "var_1m": -18.92,
           "var_12m": -72.83,
-          "volumen": 42248005.0,
+          "volumen": 42530533.0,
           "cap_bursatil": 8713789440,
           "tags": [
             "losers_52w"
@@ -13597,7 +13579,7 @@
           "var_1d": -1.43,
           "var_1m": -15.97,
           "var_12m": -66.75,
-          "volumen": 11084413.0,
+          "volumen": 11178598.0,
           "cap_bursatil": 9950075904,
           "tags": [
             "losers_52w"
@@ -13635,7 +13617,7 @@
           "var_1d": -3.14,
           "var_1m": -19.96,
           "var_12m": -67.02,
-          "volumen": 57172730.0,
+          "volumen": 57321122.0,
           "cap_bursatil": 5359633920,
           "tags": [
             "losers_52w",
@@ -13655,7 +13637,7 @@
           "var_1d": -4.09,
           "var_1m": -3.98,
           "var_12m": -67.81,
-          "volumen": 16606317.0,
+          "volumen": 16649474.0,
           "cap_bursatil": 3211532288,
           "tags": [
             "losers_52w"
@@ -13674,7 +13656,7 @@
           "var_1d": 1.12,
           "var_1m": 5.13,
           "var_12m": -66.91,
-          "volumen": 1005656.0,
+          "volumen": 1006017.0,
           "cap_bursatil": 12511774720,
           "tags": [
             "losers_52w"
@@ -13693,7 +13675,7 @@
           "var_1d": 2.59,
           "var_1m": -8.64,
           "var_12m": -65.87,
-          "volumen": 2828703.0,
+          "volumen": 2829931.0,
           "cap_bursatil": 4488390656,
           "tags": [
             "losers_52w"
@@ -13712,13 +13694,32 @@
           "var_1d": -2.08,
           "var_1m": -10.76,
           "var_12m": 178.95,
-          "volumen": 67575606.0,
+          "volumen": 68688460.0,
           "cap_bursatil": 95356633088,
           "tags": [
             "most_actives"
           ],
           "tipo": "market_asset",
           "var_ytd": 182.34
+        },
+        {
+          "id": "EQ_INTC",
+          "symbol": "INTC",
+          "nombre": "Intel Corporation",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 55.52,
+          "var_1d": -1.86,
+          "var_1m": -11.22,
+          "var_12m": 48.85,
+          "volumen": 57295094.0,
+          "cap_bursatil": 295088783360,
+          "tags": [
+            "most_actives"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": 50.46
         },
         {
           "id": "EQ_SPCX",
@@ -13731,7 +13732,7 @@
           "var_1d": 0.89,
           "var_1m": 10.79,
           "var_12m": -5.35,
-          "volumen": 55090958.0,
+          "volumen": 55290149.0,
           "cap_bursatil": 2068939276288,
           "tags": [
             "most_actives"
@@ -13750,7 +13751,7 @@
           "var_1d": 1.92,
           "var_1m": -6.67,
           "var_12m": -47.53,
-          "volumen": 52795995.0,
+          "volumen": 53995816.0,
           "cap_bursatil": 10738419712,
           "tags": [
             "most_actives"
@@ -13769,7 +13770,7 @@
           "var_1d": -2.71,
           "var_1m": -11.52,
           "var_12m": -46.83,
-          "volumen": 52012984.0,
+          "volumen": 52290716.0,
           "cap_bursatil": 2420813568,
           "tags": [
             "most_actives"
@@ -13788,7 +13789,7 @@
           "var_1d": -0.39,
           "var_1m": -8.66,
           "var_12m": -52.37,
-          "volumen": 46188801.0,
+          "volumen": 46358192.0,
           "cap_bursatil": 16417680384,
           "tags": [
             "most_actives"
@@ -13807,32 +13808,13 @@
           "var_1d": -4.22,
           "var_1m": 16.49,
           "var_12m": -28.29,
-          "volumen": 101152098.0,
+          "volumen": 101440819.0,
           "cap_bursatil": 15039033344,
           "tags": [
             "most_actives"
           ],
           "tipo": "market_asset",
           "var_ytd": -27.59
-        },
-        {
-          "id": "EQ_INTC",
-          "symbol": "INTC",
-          "nombre": "Intel Corporation",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 55.52,
-          "var_1d": -1.86,
-          "var_1m": -11.22,
-          "var_12m": 48.85,
-          "volumen": 56886657.0,
-          "cap_bursatil": 295088783360,
-          "tags": [
-            "most_actives"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": 50.46
         }
       ]
     },
@@ -14784,7 +14766,7 @@
           "high": 1269.0,
           "low": 1222.0,
           "moneda": "ARS",
-          "cap_bursatil": null,
+          "cap_bursatil": 1083218984960,
           "ma50": 1254.26,
           "ma200": 1762.43,
           "var_1d": -1.2,
@@ -14869,19 +14851,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 49328.8,
+          "precio": 49172.78,
           "open": 49941.1602,
           "high": 51566.5703,
           "low": 49022.457,
           "moneda": "USD",
-          "cap_bursatil": 993224425472,
-          "ma50": 53520.88,
-          "ma200": 68017.76,
-          "var_1d": 1.05,
-          "var_1m": 5.23,
-          "var_12m": -36.98,
+          "cap_bursatil": 990778753024,
+          "ma50": 53517.76,
+          "ma200": 68016.98,
+          "var_1d": -1.56,
+          "var_1m": 4.9,
+          "var_12m": -37.17,
           "subtitulo": "Criptomoneda Líder / Reserva Digital",
-          "var_ytd": -43.63
+          "var_ytd": -43.81
         },
         {
           "id": "CRYPTO_ETH",
@@ -14890,19 +14872,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 1594.55,
+          "precio": 1593.43,
           "open": 1594.5442,
           "high": 1654.233,
           "low": 1578.6129,
           "moneda": "USD",
-          "cap_bursatil": 195034005504,
-          "ma50": 1595.19,
+          "cap_bursatil": 195021324288,
+          "ma50": 1595.16,
           "ma200": 2032.5,
-          "var_1d": 1.76,
-          "var_1m": 10.12,
-          "var_12m": -31.61,
+          "var_1d": -0.06,
+          "var_1m": 10.04,
+          "var_12m": -31.66,
           "subtitulo": "Contratos Inteligentes / Web3",
-          "var_ytd": -46.26
+          "var_ytd": -46.3
         },
         {
           "id": "CRYPTO_SOL",
@@ -14911,19 +14893,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 59.89,
+          "precio": 59.59,
           "open": 60.3649,
           "high": 62.6636,
           "low": 59.1025,
           "moneda": "USD",
-          "cap_bursatil": 35779006464,
-          "ma50": 64.6,
+          "cap_bursatil": 35643621376,
+          "ma50": 64.59,
           "ma200": 84.75,
-          "var_1d": 1.42,
-          "var_1m": 3.47,
-          "var_12m": -30.47,
+          "var_1d": -1.26,
+          "var_1m": 2.96,
+          "var_12m": -30.82,
           "subtitulo": "Blockchain de Alta Velocidad",
-          "var_ytd": -51.89
+          "var_ytd": -52.13
         },
         {
           "id": "CRYPTO_BNB",
@@ -14932,19 +14914,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 461.65,
+          "precio": 461.76,
           "open": 463.3189,
           "high": 477.8131,
           "low": 458.9808,
           "moneda": "USD",
-          "cap_bursatil": 60735451136,
+          "cap_bursatil": 60800163840,
           "ma50": 502.3,
-          "ma200": 624.35,
-          "var_1d": 0.71,
-          "var_1m": 4.87,
-          "var_12m": -27.72,
+          "ma200": 624.36,
+          "var_1d": -0.35,
+          "var_1m": 4.89,
+          "var_12m": -27.71,
           "subtitulo": "Ecosistema BNB Chain",
-          "var_ytd": -46.52
+          "var_ytd": -46.51
         },
         {
           "id": "CRYPTO_XRP",
@@ -14953,19 +14935,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.7417,
+          "precio": 0.7371,
           "open": 0.7569,
           "high": 0.7761,
           "low": 0.733,
           "moneda": "USD",
-          "cap_bursatil": 47314960384,
+          "cap_bursatil": 47037304832,
           "ma50": 0.85,
           "ma200": 1.14,
-          "var_1d": -0.6,
-          "var_1m": -4.97,
-          "var_12m": -48.46,
+          "var_1d": -2.56,
+          "var_1m": -5.56,
+          "var_12m": -48.78,
           "subtitulo": "Pagos y Liquidaciones",
-          "var_ytd": -59.69
+          "var_ytd": -59.94
         },
         {
           "id": "CRYPTO_ADA",
@@ -14974,19 +14956,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.124,
+          "precio": 0.1242,
           "open": 0.1266,
           "high": 0.1312,
           "low": 0.1232,
           "moneda": "USD",
-          "cap_bursatil": 4576098304,
+          "cap_bursatil": 4589817344,
           "ma50": 0.14,
           "ma200": 0.18,
-          "var_1d": 0.42,
-          "var_1m": -0.16,
-          "var_12m": -50.4,
+          "var_1d": -1.79,
+          "var_1m": 0.0,
+          "var_12m": -50.32,
           "subtitulo": "Blockchain Proof of Stake",
-          "var_ytd": -62.74
+          "var_ytd": -62.68
         },
         {
           "id": "CRYPTO_DOGE",
@@ -14995,19 +14977,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.0461,
+          "precio": 0.046,
           "open": 0.047,
           "high": 0.0482,
           "low": 0.0458,
           "moneda": "USD",
-          "cap_bursatil": 7261697536,
+          "cap_bursatil": 7251883520,
           "ma50": 0.05,
           "ma200": 0.07,
-          "var_1d": 0.46,
-          "var_1m": -1.71,
-          "var_12m": -52.57,
+          "var_1d": -2.08,
+          "var_1m": -1.92,
+          "var_12m": -52.67,
           "subtitulo": "Moneda Digital Memética",
-          "var_ytd": -60.7
+          "var_ytd": -60.78
         },
         {
           "id": "CRYPTO_USDT",
@@ -15016,19 +14998,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.9986,
+          "precio": 0.9987,
           "open": 0.999,
           "high": 0.9995,
           "low": 0.9985,
           "moneda": "USD",
-          "cap_bursatil": 169239478272,
+          "cap_bursatil": 169216442368,
           "ma50": 1.0,
           "ma200": 1.0,
-          "var_1d": -0.02,
-          "var_1m": -0.05,
-          "var_12m": -0.18,
+          "var_1d": -0.03,
+          "var_1m": -0.04,
+          "var_12m": -0.17,
           "subtitulo": "Stablecoin Dólar",
-          "var_ytd": 0.02
+          "var_ytd": 0.03
         }
       ]
     },
