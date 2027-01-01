@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "marca": "La Segunda Seguros",
-  "ultima_actualizacion": "2026-12-31 21:57:26",
+  "ultima_actualizacion": "2026-12-31 23:04:23",
   "fecha_cierre": "2026-12-31",
   "secciones": {
     "dolar": {
@@ -17,7 +17,7 @@
           "compra": 1605.0,
           "venta": 1655.0,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-30T21:05:00.000Z",
+          "fecha_actualizacion": "2026-12-30T21:55:00.000Z",
           "var_1d": 0.0,
           "var_1m": 0.61,
           "var_12m": 11.07,
@@ -32,9 +32,9 @@
           "compra": 1695.0,
           "venta": 1715.0,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-31T21:06:00.000Z",
-          "var_1d": 0.0,
-          "var_1m": 3.0,
+          "fecha_actualizacion": "2027-01-01T01:21:00.000Z",
+          "var_1d": -0.29,
+          "var_1m": 2.69,
           "var_12m": 13.95,
           "var_ytd": 12.09
         },
@@ -47,10 +47,10 @@
           "compra": 1641.4,
           "venta": 1667.5,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-31T21:06:00.000Z",
-          "var_1d": 0.0,
-          "var_1m": 0.31,
-          "var_12m": 11.87,
+          "fecha_actualizacion": "2027-01-01T01:21:00.000Z",
+          "var_1d": 0.9,
+          "var_1m": 0.85,
+          "var_12m": 11.84,
           "var_ytd": 11.06
         },
         {
@@ -62,10 +62,10 @@
           "compra": 1742.2,
           "venta": 1750.6,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-31T21:06:00.000Z",
-          "var_1d": 0.0,
-          "var_1m": 0.0,
-          "var_12m": 14.58,
+          "fecha_actualizacion": "2027-01-01T01:21:00.000Z",
+          "var_1d": 0.55,
+          "var_1m": 0.44,
+          "var_12m": 14.8,
           "var_ytd": 14.92
         },
         {
@@ -88,15 +88,15 @@
           "nombre": "Dólar Cripto",
           "categoria": "Dólar",
           "tipo": "single_price",
-          "precio": 1763.87,
-          "compra": 1746.34,
-          "venta": 1763.87,
+          "precio": 1756.6,
+          "compra": 1753.79,
+          "venta": 1768.75,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-31T21:06:00.000Z",
-          "var_1d": 0.41,
-          "var_1m": 1.03,
-          "var_12m": 19.32,
-          "var_ytd": 14.49
+          "fecha_actualizacion": "2027-01-01T01:21:00.000Z",
+          "var_1d": 0.78,
+          "var_1m": 0.61,
+          "var_12m": 19.56,
+          "var_ytd": 14.01
         },
         {
           "id": "USD_TARJETA",
@@ -107,7 +107,7 @@
           "compra": 2086.5,
           "venta": 2151.5,
           "moneda": "ARS",
-          "fecha_actualizacion": "2026-12-30T21:05:00.000Z",
+          "fecha_actualizacion": "2026-12-30T21:55:00.000Z",
           "var_1d": 0.0,
           "var_1m": 0.61,
           "var_12m": 11.07,
@@ -1015,19 +1015,19 @@
           "categoria": "Commodities",
           "subtipo": "Agroindustriales & Ganadería",
           "tipo": "market_asset",
-          "precio": 84.51,
-          "open": 83.05,
-          "high": 84.62,
-          "low": 83.05,
+          "precio": 84.32,
+          "open": 84.52,
+          "high": 84.74,
+          "low": 83.5,
           "moneda": "¢/lb",
           "cap_bursatil": null,
-          "ma50": 82.75,
-          "ma200": 79.36,
-          "var_1d": 1.78,
-          "var_1m": 3.11,
-          "var_12m": 31.33,
+          "ma50": 82.81,
+          "ma200": 79.44,
+          "var_1d": -0.22,
+          "var_1m": -2.44,
+          "var_12m": 31.09,
           "subtitulo": "ICE - Centavos de US$ por Libra",
-          "var_ytd": 31.49
+          "var_ytd": 31.2
         },
         {
           "id": "COMM_GANADO",
@@ -12664,7 +12664,7 @@
           "var_1d": -1.33,
           "var_1m": -13.79,
           "var_12m": -27.81,
-          "volumen": 139787428.0,
+          "volumen": 158010000.0,
           "cap_bursatil": 3236400201728,
           "tags": [
             "top_mcap",
@@ -12684,7 +12684,7 @@
           "var_1d": -0.78,
           "var_1m": -3.95,
           "var_12m": 23.96,
-          "volumen": 26226685.0,
+          "volumen": 27779700.0,
           "cap_bursatil": 4902140510208,
           "tags": [
             "top_mcap"
@@ -12703,7 +12703,7 @@
           "var_1d": -1.05,
           "var_1m": -3.82,
           "var_12m": -5.41,
-          "volumen": 14545148.0,
+          "volumen": 15204900.0,
           "cap_bursatil": 3396072898560,
           "tags": [
             "top_mcap"
@@ -12722,7 +12722,7 @@
           "var_1d": -0.67,
           "var_1m": 2.87,
           "var_12m": 16.12,
-          "volumen": 24728419.0,
+          "volumen": 25279100.0,
           "cap_bursatil": 2919763279872,
           "tags": [
             "top_mcap"
@@ -12741,7 +12741,7 @@
           "var_1d": -0.28,
           "var_1m": -6.17,
           "var_12m": -10.14,
-          "volumen": 20620335.0,
+          "volumen": 21209600.0,
           "cap_bursatil": 3457687486464,
           "tags": [
             "top_mcap"
@@ -12760,7 +12760,7 @@
           "var_1d": -0.29,
           "var_1m": 8.59,
           "var_12m": 5.94,
-          "volumen": 14042412.0,
+          "volumen": 11631000.0,
           "cap_bursatil": 1797369888768,
           "tags": [
             "top_mcap"
@@ -12798,7 +12798,7 @@
           "var_1d": -0.74,
           "var_1m": 2.32,
           "var_12m": 16.54,
-          "volumen": 3524014.0,
+          "volumen": 3009300.0,
           "cap_bursatil": 1247114035200,
           "tags": [
             "top_mcap"
@@ -12817,7 +12817,7 @@
           "var_1d": -0.67,
           "var_1m": -10.09,
           "var_12m": 14.43,
-          "volumen": 7391703.0,
+          "volumen": 7239100.0,
           "cap_bursatil": 1758681104384,
           "tags": [
             "top_mcap"
@@ -12836,7 +12836,7 @@
           "var_1d": -1.74,
           "var_1m": 13.37,
           "var_12m": 11.39,
-          "volumen": 14133989.0,
+          "volumen": 16416800.0,
           "cap_bursatil": 1850681327616,
           "tags": [
             "top_mcap"
@@ -12855,7 +12855,7 @@
           "var_1d": -0.95,
           "var_1m": -5.81,
           "var_12m": -3.79,
-          "volumen": 5128966.0,
+          "volumen": 6545600.0,
           "cap_bursatil": 810731044864,
           "tags": [
             "top_mcap"
@@ -12874,7 +12874,7 @@
           "var_1d": -2.0,
           "var_1m": 2.18,
           "var_12m": 23.76,
-          "volumen": 7152419.0,
+          "volumen": 3434600.0,
           "cap_bursatil": 809553231872,
           "tags": [
             "top_mcap"
@@ -12912,7 +12912,7 @@
           "var_1d": 0.17,
           "var_1m": 0.5,
           "var_12m": 8.18,
-          "volumen": 3541646.0,
+          "volumen": 3220800.0,
           "cap_bursatil": 313697501184,
           "tags": [
             "top_mcap"
@@ -12931,7 +12931,7 @@
           "var_1d": -0.07,
           "var_1m": -3.06,
           "var_12m": 11.01,
-          "volumen": 10922076.0,
+          "volumen": 13436600.0,
           "cap_bursatil": 975634694144,
           "tags": [
             "top_mcap"
@@ -12950,7 +12950,7 @@
           "var_1d": 24.18,
           "var_1m": 12.17,
           "var_12m": 27.26,
-          "volumen": 22710212.0,
+          "volumen": 2574900.0,
           "cap_bursatil": 2637117184,
           "tags": [
             "day_gainers"
@@ -12988,7 +12988,7 @@
           "var_1d": 12.53,
           "var_1m": 7.4,
           "var_12m": 10.52,
-          "volumen": 42490246.0,
+          "volumen": 7627900.0,
           "cap_bursatil": 80786898944,
           "tags": [
             "day_gainers"
@@ -13007,7 +13007,7 @@
           "var_1d": 7.45,
           "var_1m": -38.5,
           "var_12m": 209.37,
-          "volumen": 9993335.0,
+          "volumen": 5259300.0,
           "cap_bursatil": 2223394560,
           "tags": [
             "day_gainers"
@@ -13083,7 +13083,7 @@
           "var_1d": 4.99,
           "var_1m": -8.35,
           "var_12m": -29.6,
-          "volumen": 2454804.0,
+          "volumen": 921200.0,
           "cap_bursatil": 2108223872,
           "tags": [
             "day_gainers"
@@ -13102,7 +13102,7 @@
           "var_1d": 4.53,
           "var_1m": -1.92,
           "var_12m": 6.01,
-          "volumen": 2475373.0,
+          "volumen": 820000.0,
           "cap_bursatil": 124512559104,
           "tags": [
             "day_gainers"
@@ -13121,7 +13121,7 @@
           "var_1d": 4.64,
           "var_1m": -7.0,
           "var_12m": 63.66,
-          "volumen": 399972.0,
+          "volumen": 634000.0,
           "cap_bursatil": 2304161792,
           "tags": [
             "day_gainers"
@@ -13140,7 +13140,7 @@
           "var_1d": -7.99,
           "var_1m": 20.96,
           "var_12m": 37.73,
-          "volumen": 382037.0,
+          "volumen": 361000.0,
           "cap_bursatil": 2384318208,
           "tags": [
             "day_losers"
@@ -13179,7 +13179,7 @@
           "var_1d": -6.2,
           "var_1m": 3.2,
           "var_12m": -7.52,
-          "volumen": 1263775.0,
+          "volumen": 622100.0,
           "cap_bursatil": 18544115712,
           "tags": [
             "day_losers"
@@ -13198,7 +13198,7 @@
           "var_1d": -6.65,
           "var_1m": -9.99,
           "var_12m": -31.68,
-          "volumen": 5462039.0,
+          "volumen": 2761400.0,
           "cap_bursatil": 3862591744,
           "tags": [
             "day_losers"
@@ -13236,13 +13236,32 @@
           "var_1d": -5.34,
           "var_1m": -5.6,
           "var_12m": 58.69,
-          "volumen": 3411046.0,
+          "volumen": 3489000.0,
           "cap_bursatil": 8317760512,
           "tags": [
             "day_losers"
           ],
           "tipo": "market_asset",
           "var_ytd": 59.8
+        },
+        {
+          "id": "EQ_ALGT",
+          "symbol": "ALGT",
+          "nombre": "Allegiant Travel Company",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 80.98,
+          "var_1d": -5.4,
+          "var_1m": -16.0,
+          "var_12m": -6.8,
+          "volumen": 443900.0,
+          "cap_bursatil": 2211357952,
+          "tags": [
+            "day_losers"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": -5.03
         },
         {
           "id": "EQ_RGTI",
@@ -13262,25 +13281,6 @@
           ],
           "tipo": "market_asset",
           "var_ytd": -55.3
-        },
-        {
-          "id": "EQ_ALGT",
-          "symbol": "ALGT",
-          "nombre": "Allegiant Travel Company",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 80.98,
-          "var_1d": -5.4,
-          "var_1m": -16.0,
-          "var_12m": -6.8,
-          "volumen": 529556.0,
-          "cap_bursatil": 2211357952,
-          "tags": [
-            "day_losers"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": -5.03
         },
         {
           "id": "EQ_LFST",
@@ -13331,7 +13331,7 @@
           "var_1d": -1.87,
           "var_1m": 6.91,
           "var_12m": 738.57,
-          "volumen": 5099282.0,
+          "volumen": 6993900.0,
           "cap_bursatil": 103182385152,
           "tags": [
             "gainers_52w"
@@ -13350,7 +13350,7 @@
           "var_1d": -2.99,
           "var_1m": 9.64,
           "var_12m": 596.77,
-          "volumen": 3343651.0,
+          "volumen": 6321100.0,
           "cap_bursatil": 2514509568,
           "tags": [
             "gainers_52w"
@@ -13369,7 +13369,7 @@
           "var_1d": -1.89,
           "var_1m": 0.23,
           "var_12m": 399.15,
-          "volumen": 4327682.0,
+          "volumen": 2765900.0,
           "cap_bursatil": 6694018048,
           "tags": [
             "gainers_52w"
@@ -13388,7 +13388,7 @@
           "var_1d": -1.92,
           "var_1m": 24.4,
           "var_12m": 333.15,
-          "volumen": 1484657.0,
+          "volumen": 1375300.0,
           "cap_bursatil": 9281052672,
           "tags": [
             "gainers_52w"
@@ -13426,7 +13426,7 @@
           "var_1d": 0.84,
           "var_1m": -8.31,
           "var_12m": 292.45,
-          "volumen": 1174974.0,
+          "volumen": 767000.0,
           "cap_bursatil": 7611998208,
           "tags": [
             "gainers_52w"
@@ -13445,7 +13445,7 @@
           "var_1d": -1.17,
           "var_1m": 6.99,
           "var_12m": 283.93,
-          "volumen": 963898.0,
+          "volumen": 922800.0,
           "cap_bursatil": 8774180864,
           "tags": [
             "gainers_52w"
@@ -13464,7 +13464,7 @@
           "var_1d": -0.83,
           "var_1m": 4.74,
           "var_12m": 278.7,
-          "volumen": 454852.0,
+          "volumen": 230800.0,
           "cap_bursatil": 6032265216,
           "tags": [
             "gainers_52w"
@@ -13540,7 +13540,7 @@
           "var_1d": -1.08,
           "var_1m": -16.57,
           "var_12m": -73.14,
-          "volumen": 7530867.0,
+          "volumen": 8805300.0,
           "cap_bursatil": 3757371904,
           "tags": [
             "losers_52w"
@@ -13578,7 +13578,7 @@
           "var_1d": -0.99,
           "var_1m": -18.92,
           "var_12m": -72.83,
-          "volumen": 42530533.0,
+          "volumen": 44883400.0,
           "cap_bursatil": 8713789440,
           "tags": [
             "losers_52w"
@@ -13597,7 +13597,7 @@
           "var_1d": -1.43,
           "var_1m": -15.97,
           "var_12m": -66.75,
-          "volumen": 11178598.0,
+          "volumen": 16803800.0,
           "cap_bursatil": 9950075904,
           "tags": [
             "losers_52w"
@@ -13616,7 +13616,7 @@
           "var_1d": -1.57,
           "var_1m": -2.75,
           "var_12m": -69.86,
-          "volumen": 74101.0,
+          "volumen": 245700.0,
           "cap_bursatil": 2011591296,
           "tags": [
             "losers_52w"
@@ -13712,7 +13712,7 @@
           "var_1d": -2.08,
           "var_1m": -10.76,
           "var_12m": 178.95,
-          "volumen": 68688460.0,
+          "volumen": 69499300.0,
           "cap_bursatil": 95356633088,
           "tags": [
             "most_actives"
@@ -13750,7 +13750,7 @@
           "var_1d": 0.89,
           "var_1m": 10.79,
           "var_12m": -5.35,
-          "volumen": 55290149.0,
+          "volumen": 94503100.0,
           "cap_bursatil": 2068939276288,
           "tags": [
             "most_actives"
@@ -13769,7 +13769,7 @@
           "var_1d": 1.92,
           "var_1m": -6.67,
           "var_12m": -47.53,
-          "volumen": 53995816.0,
+          "volumen": 81456200.0,
           "cap_bursatil": 10738419712,
           "tags": [
             "most_actives"
@@ -13807,7 +13807,7 @@
           "var_1d": -0.39,
           "var_1m": -8.66,
           "var_12m": -52.37,
-          "volumen": 46358192.0,
+          "volumen": 42428300.0,
           "cap_bursatil": 16417680384,
           "tags": [
             "most_actives"
@@ -13826,7 +13826,7 @@
           "var_1d": -4.22,
           "var_1m": 16.49,
           "var_12m": -28.29,
-          "volumen": 101440819.0,
+          "volumen": 64837800.0,
           "cap_bursatil": 15039033344,
           "tags": [
             "most_actives"
@@ -14869,19 +14869,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 49242.51,
+          "precio": 49184.18,
           "open": 49322.4375,
           "high": 49405.0664,
-          "low": 49149.1953,
+          "low": 49080.5234,
           "moneda": "USD",
-          "cap_bursatil": 991642583040,
-          "ma50": 53519.15,
-          "ma200": 68017.33,
-          "var_1d": -3.41,
-          "var_1m": 5.05,
-          "var_12m": -37.09,
+          "cap_bursatil": 991746588672,
+          "ma50": 53517.99,
+          "ma200": 68017.04,
+          "var_1d": -3.48,
+          "var_1m": 4.92,
+          "var_12m": -37.16,
           "subtitulo": "Criptomoneda Líder / Reserva Digital",
-          "var_ytd": -43.73
+          "var_ytd": -43.8
         },
         {
           "id": "CRYPTO_ETH",
@@ -14890,19 +14890,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 1592.78,
+          "precio": 1588.73,
           "open": 1597.6152,
           "high": 1601.7073,
-          "low": 1592.5496,
+          "low": 1584.8401,
           "moneda": "USD",
-          "cap_bursatil": 194985902080,
-          "ma50": 1595.15,
-          "ma200": 2032.5,
-          "var_1d": -2.57,
-          "var_1m": 9.99,
-          "var_12m": -31.68,
+          "cap_bursatil": 194546106368,
+          "ma50": 1595.07,
+          "ma200": 2032.48,
+          "var_1d": -3.57,
+          "var_1m": 9.71,
+          "var_12m": -31.86,
           "subtitulo": "Contratos Inteligentes / Web3",
-          "var_ytd": -46.32
+          "var_ytd": -46.45
         },
         {
           "id": "CRYPTO_SOL",
@@ -14911,19 +14911,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 59.86,
+          "precio": 59.63,
           "open": 59.7591,
           "high": 59.9439,
-          "low": 59.746,
+          "low": 59.4649,
           "moneda": "USD",
-          "cap_bursatil": 35727437824,
-          "ma50": 64.6,
+          "cap_bursatil": 35596120064,
+          "ma50": 64.59,
           "ma200": 84.75,
-          "var_1d": -2.56,
-          "var_1m": 3.42,
-          "var_12m": -30.51,
+          "var_1d": -2.85,
+          "var_1m": 3.02,
+          "var_12m": -30.78,
           "subtitulo": "Blockchain de Alta Velocidad",
-          "var_ytd": -51.91
+          "var_ytd": -52.1
         },
         {
           "id": "CRYPTO_BNB",
@@ -14932,17 +14932,17 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 462.84,
+          "precio": 462.89,
           "open": 463.0113,
           "high": 463.7974,
-          "low": 462.4802,
+          "low": 461.947,
           "moneda": "USD",
-          "cap_bursatil": 60819619840,
+          "cap_bursatil": 60856729600,
           "ma50": 502.32,
           "ma200": 624.36,
-          "var_1d": -1.77,
-          "var_1m": 5.14,
-          "var_12m": -27.54,
+          "var_1d": -2.15,
+          "var_1m": 5.15,
+          "var_12m": -27.53,
           "subtitulo": "Ecosistema BNB Chain",
           "var_ytd": -46.38
         },
@@ -14953,19 +14953,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.7394,
+          "precio": 0.7397,
           "open": 0.7391,
           "high": 0.7411,
-          "low": 0.739,
+          "low": 0.7376,
           "moneda": "USD",
-          "cap_bursatil": 47148486656,
+          "cap_bursatil": 47153946624,
           "ma50": 0.85,
           "ma200": 1.14,
-          "var_1d": -3.59,
-          "var_1m": -5.27,
-          "var_12m": -48.62,
+          "var_1d": -3.8,
+          "var_1m": -5.23,
+          "var_12m": -48.6,
           "subtitulo": "Pagos y Liquidaciones",
-          "var_ytd": -59.82
+          "var_ytd": -59.8
         },
         {
           "id": "CRYPTO_ADA",
@@ -14974,19 +14974,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.124,
+          "precio": 0.1236,
           "open": 0.1247,
           "high": 0.1251,
-          "low": 0.124,
+          "low": 0.1234,
           "moneda": "USD",
-          "cap_bursatil": 4573105664,
+          "cap_bursatil": 4555137024,
           "ma50": 0.14,
           "ma200": 0.18,
-          "var_1d": -4.49,
-          "var_1m": -0.16,
-          "var_12m": -50.4,
+          "var_1d": -4.4,
+          "var_1m": -0.48,
+          "var_12m": -50.56,
           "subtitulo": "Blockchain Proof of Stake",
-          "var_ytd": -62.74
+          "var_ytd": -62.86
         },
         {
           "id": "CRYPTO_DOGE",
@@ -14995,19 +14995,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.046,
+          "precio": 0.0461,
           "open": 0.0461,
           "high": 0.0462,
           "low": 0.046,
           "moneda": "USD",
-          "cap_bursatil": 7241525248,
+          "cap_bursatil": 7245766656,
           "ma50": 0.05,
           "ma200": 0.07,
-          "var_1d": -3.78,
-          "var_1m": -1.92,
-          "var_12m": -52.67,
+          "var_1d": -3.74,
+          "var_1m": -1.71,
+          "var_12m": -52.57,
           "subtitulo": "Moneda Digital Memética",
-          "var_ytd": -60.78
+          "var_ytd": -60.7
         },
         {
           "id": "CRYPTO_USDT",
@@ -15018,13 +15018,13 @@
           "tipo": "market_asset",
           "precio": 0.9987,
           "open": 0.9986,
-          "high": 0.9988,
-          "low": 0.9986,
+          "high": 0.9989,
+          "low": 0.9985,
           "moneda": "USD",
-          "cap_bursatil": 169057189888,
+          "cap_bursatil": 169088843776,
           "ma50": 1.0,
           "ma200": 1.0,
-          "var_1d": -0.03,
+          "var_1d": -0.01,
           "var_1m": -0.04,
           "var_12m": -0.17,
           "subtitulo": "Stablecoin Dólar",
@@ -15534,7 +15534,7 @@
           "ccl_implicito": null,
           "var_1d": -1.74,
           "var_1m": -2.22,
-          "var_12m": -7.25,
+          "var_12m": -7.24,
           "expense_ratio_pct": 0.15,
           "dividend_yield_pct": null,
           "patrimonio_formateado": null,
