@@ -3103,17 +3103,26 @@ def main():
         elif isinstance(v, list):
             compact_series[k] = v
 
-    # Recalcular variaciones de Tasas Locales contra sus series compactadas (sin feriados)
+    # Recalcular precio, tasas equivalentes, variaciones y YTD de Tasas Locales contra sus series compactadas (sin feriados)
     for item in master_dataset['secciones'].get('tasas_locales', {}).get('items', []):
         iid = item.get('id')
         if iid in ['INFLACION_IPC_INDEC', 'INFLACION_IPC_INTERANUAL']:
             continue
         c_pts = compact_series.get(iid) or []
-        if len(c_pts) >= 2:
-            vars_loc = calc_variations(c_pts)
-            item['var_1d'] = vars_loc['var_1d']
-            item['var_1m'] = vars_loc['var_1m']
-            item['var_12m'] = vars_loc['var_12m']
+        if c_pts:
+            tna_clean = round(float(c_pts[-1]['close']), 2)
+            tea_clean = round(((1 + (tna_clean / 100.0) / 12.0) ** 12 - 1) * 100.0, 2)
+            tem_clean = round(((1 + tea_clean / 100.0) ** (1.0 / 12.0) - 1) * 100.0, 2)
+            item['precio'] = tna_clean
+            item['tna'] = tna_clean
+            item['tea'] = tea_clean
+            item['tem'] = tem_clean
+            if len(c_pts) >= 2:
+                vars_loc = calc_variations(c_pts)
+                item['var_1d'] = vars_loc['var_1d']
+                item['var_1m'] = vars_loc['var_1m']
+                item['var_12m'] = vars_loc['var_12m']
+            compute_item_ytd(item, c_pts, current_year)
 
     print('-> Guardando master_dataset.json...')
     with open('master_dataset.json', 'w', encoding='utf-8') as f:
