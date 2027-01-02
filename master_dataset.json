@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "marca": "La Segunda Seguros",
-  "ultima_actualizacion": "2027-01-01 23:10:44",
-  "fecha_cierre": "2027-01-01",
+  "ultima_actualizacion": "2027-01-02 00:30:33",
+  "fecha_cierre": "2027-01-02",
   "secciones": {
     "dolar": {
       "titulo": "Dólar & Riesgo País",
@@ -20,7 +20,7 @@
           "fecha_actualizacion": "2026-12-30T21:55:00.000Z",
           "var_1d": 0.0,
           "var_1m": 0.61,
-          "var_12m": 11.45,
+          "var_12m": 11.82,
           "var_ytd": 0.0
         },
         {
@@ -35,7 +35,7 @@
           "fecha_actualizacion": "2027-01-02T01:07:00.000Z",
           "var_1d": 0.0,
           "var_1m": 3.0,
-          "var_12m": 13.95,
+          "var_12m": 13.2,
           "var_ytd": 0.0
         },
         {
@@ -50,7 +50,7 @@
           "fecha_actualizacion": "2027-01-02T01:07:00.000Z",
           "var_1d": 0.0,
           "var_1m": 0.31,
-          "var_12m": 11.87,
+          "var_12m": 12.46,
           "var_ytd": 0.0
         },
         {
@@ -65,7 +65,7 @@
           "fecha_actualizacion": "2027-01-02T01:07:00.000Z",
           "var_1d": 0.0,
           "var_1m": 0.0,
-          "var_12m": 14.58,
+          "var_12m": 14.95,
           "var_ytd": 0.0
         },
         {
@@ -80,7 +80,7 @@
           "fecha_actualizacion": "2026-12-30T20:16:00.000Z",
           "var_1d": 0.0,
           "var_1m": 0.74,
-          "var_12m": 11.87,
+          "var_12m": 12.18,
           "var_ytd": 0.0
         },
         {
@@ -88,15 +88,15 @@
           "nombre": "Dólar Cripto",
           "categoria": "Dólar",
           "tipo": "single_price",
-          "precio": 1768.75,
+          "precio": 1765.54,
           "compra": 1751.7,
           "venta": 1765.54,
           "moneda": "ARS",
           "fecha_actualizacion": "2027-01-02T01:07:00.000Z",
-          "var_1d": 0.69,
-          "var_1m": 1.31,
-          "var_12m": 19.65,
-          "var_ytd": 0.0
+          "var_1d": 0.0,
+          "var_1m": 0.4,
+          "var_12m": 18.98,
+          "var_ytd": -0.18
         },
         {
           "id": "USD_TARJETA",
@@ -110,7 +110,7 @@
           "fecha_actualizacion": "2026-12-30T21:55:00.000Z",
           "var_1d": 0.0,
           "var_1m": 0.61,
-          "var_12m": 11.45,
+          "var_12m": 11.82,
           "var_ytd": 0.0
         },
         {
@@ -569,19 +569,19 @@
           "categoria": "Divisas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 6.6543,
+          "precio": 6.665,
           "open": 6.6543,
-          "high": 6.6543,
+          "high": 6.665,
           "low": 6.6543,
           "moneda": "FX_4",
           "cap_bursatil": null,
           "ma50": 6.68,
           "ma200": 6.75,
-          "var_1d": 0.0,
-          "var_1m": -0.14,
-          "var_12m": -4.57,
+          "var_1d": 0.16,
+          "var_1m": 0.03,
+          "var_12m": -4.42,
           "subtitulo": "China (CNY por 1 USD)",
-          "var_ytd": -0.76
+          "var_ytd": -0.6
         },
         {
           "id": "FX_USDCLP",
@@ -1235,9 +1235,9 @@
           "tem": 2.04,
           "precio": 24.5,
           "moneda": "%",
-          "var_1d": 0.0,
-          "var_1m": 11.06,
-          "var_12m": -4.85,
+          "var_1d": 6.52,
+          "var_1m": 6.52,
+          "var_12m": -2.97,
           "subtitulo": "Depósitos a Plazo Fijo > $1.000.000 (30-35 días)",
           "var_ytd": 0.0
         },
@@ -1251,9 +1251,9 @@
           "tem": 2.12,
           "precio": 25.5,
           "moneda": "%",
-          "var_1d": 0.0,
-          "var_1m": 9.4,
-          "var_12m": -5.97,
+          "var_1d": 1.23,
+          "var_1m": 6.52,
+          "var_12m": -4.67,
           "subtitulo": "Tasa Mayorista de Referencia en Pesos (> $20.000.000)",
           "var_ytd": 0.0
         },
@@ -1299,9 +1299,9 @@
           "tem": 0.83,
           "precio": 10.0,
           "moneda": "%",
-          "var_1d": -37.5,
-          "var_1m": -47.37,
-          "var_12m": -61.69,
+          "var_1d": -40.52,
+          "var_1m": -15.79,
+          "var_12m": -54.29,
           "subtitulo": "Tasa de Liquidación Bursátil Semanal T+7",
           "var_ytd": -9.09
         },
@@ -1316,8 +1316,8 @@
           "precio": 23.13,
           "moneda": "%",
           "var_1d": 0.0,
-          "var_1m": 7.88,
-          "var_12m": -7.18,
+          "var_1m": 10.3,
+          "var_12m": -6.73,
           "subtitulo": "Tasa Nominal Anual Promedio Sistema Financiero",
           "var_ytd": 0.0
         },
@@ -1396,7 +1396,7 @@
           "precio": 23.0,
           "moneda": "%",
           "var_1d": 0.0,
-          "var_1m": 5.75,
+          "var_1m": 4.55,
           "var_12m": -4.17,
           "subtitulo": "Banca Privada Nacional",
           "var_ytd": 0.0
@@ -3698,35 +3698,35 @@
           "dias_vto": 918,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2029-07-09",
-          "proximo_pago_fecha": "2027-07-03",
+          "proximo_pago_fecha": "2027-07-04",
           "proximo_pago_monto": "US$ 0.50 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-03",
+              "fecha": "2027-07-04",
               "renta": 0.5,
               "amort": 0.0,
               "total": 0.5
             },
             {
-              "fecha": "2028-01-03",
+              "fecha": "2028-01-04",
               "renta": 0.5,
               "amort": 0.0,
               "total": 0.5
             },
             {
-              "fecha": "2028-07-04",
+              "fecha": "2028-07-05",
               "renta": 0.5,
               "amort": 0.0,
               "total": 0.5
             },
             {
-              "fecha": "2029-01-04",
+              "fecha": "2029-01-05",
               "renta": 0.5,
               "amort": 0.0,
               "total": 0.5
             },
             {
-              "fecha": "2029-07-07",
+              "fecha": "2029-07-08",
               "renta": 0.5,
               "amort": 100.0,
               "total": 100.5
@@ -3767,35 +3767,35 @@
           "dias_vto": 918,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2029-07-09",
-          "proximo_pago_fecha": "2027-07-03",
+          "proximo_pago_fecha": "2027-07-04",
           "proximo_pago_monto": "US$ 0.50 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-03",
+              "fecha": "2027-07-04",
               "renta": 0.5,
               "amort": 0.0,
               "total": 0.5
             },
             {
-              "fecha": "2028-01-03",
+              "fecha": "2028-01-04",
               "renta": 0.5,
               "amort": 0.0,
               "total": 0.5
             },
             {
-              "fecha": "2028-07-04",
+              "fecha": "2028-07-05",
               "renta": 0.5,
               "amort": 0.0,
               "total": 0.5
             },
             {
-              "fecha": "2029-01-04",
+              "fecha": "2029-01-05",
               "renta": 0.5,
               "amort": 0.0,
               "total": 0.5
             },
             {
-              "fecha": "2029-07-07",
+              "fecha": "2029-07-08",
               "renta": 0.5,
               "amort": 100.0,
               "total": 100.5
@@ -3836,47 +3836,47 @@
           "dias_vto": 1283,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2030-07-09",
-          "proximo_pago_fecha": "2027-07-03",
+          "proximo_pago_fecha": "2027-07-04",
           "proximo_pago_monto": "US$ 0.38 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-03",
+              "fecha": "2027-07-04",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2028-01-02",
+              "fecha": "2028-01-03",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2028-07-03",
+              "fecha": "2028-07-04",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2029-01-03",
+              "fecha": "2029-01-04",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2029-07-05",
+              "fecha": "2029-07-06",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2030-01-04",
+              "fecha": "2030-01-05",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2030-07-07",
+              "fecha": "2030-07-08",
               "renta": 0.375,
               "amort": 100.0,
               "total": 100.375
@@ -3917,47 +3917,47 @@
           "dias_vto": 1283,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2030-07-09",
-          "proximo_pago_fecha": "2027-07-03",
+          "proximo_pago_fecha": "2027-07-04",
           "proximo_pago_monto": "US$ 0.38 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-03",
+              "fecha": "2027-07-04",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2028-01-02",
+              "fecha": "2028-01-03",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2028-07-03",
+              "fecha": "2028-07-04",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2029-01-03",
+              "fecha": "2029-01-04",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2029-07-05",
+              "fecha": "2029-07-06",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2030-01-04",
+              "fecha": "2030-01-05",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2030-07-07",
+              "fecha": "2030-07-08",
               "renta": 0.375,
               "amort": 100.0,
               "total": 100.375
@@ -3998,65 +3998,65 @@
           "dias_vto": 3109,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2035-07-09",
-          "proximo_pago_fecha": "2027-11-07",
+          "proximo_pago_fecha": "2027-11-08",
           "proximo_pago_monto": "US$ 1.81 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-11-07",
+              "fecha": "2027-11-08",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2028-09-13",
+              "fecha": "2028-09-14",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2029-07-21",
+              "fecha": "2029-07-22",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2030-05-28",
+              "fecha": "2030-05-29",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2031-04-04",
+              "fecha": "2031-04-05",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2032-02-09",
+              "fecha": "2032-02-10",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2032-12-16",
+              "fecha": "2032-12-17",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2033-10-23",
+              "fecha": "2033-10-24",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2034-08-30",
+              "fecha": "2034-08-31",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2035-07-07",
+              "fecha": "2035-07-08",
               "renta": 1.81,
               "amort": 100.0,
               "total": 101.81
@@ -4097,65 +4097,65 @@
           "dias_vto": 3109,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2035-07-09",
-          "proximo_pago_fecha": "2027-11-07",
+          "proximo_pago_fecha": "2027-11-08",
           "proximo_pago_monto": "US$ 1.81 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-11-07",
+              "fecha": "2027-11-08",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2028-09-13",
+              "fecha": "2028-09-14",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2029-07-21",
+              "fecha": "2029-07-22",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2030-05-28",
+              "fecha": "2030-05-29",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2031-04-04",
+              "fecha": "2031-04-05",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2032-02-09",
+              "fecha": "2032-02-10",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2032-12-16",
+              "fecha": "2032-12-17",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2033-10-23",
+              "fecha": "2033-10-24",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2034-08-30",
+              "fecha": "2034-08-31",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2035-07-07",
+              "fecha": "2035-07-08",
               "renta": 1.81,
               "amort": 100.0,
               "total": 101.81
@@ -4196,65 +4196,65 @@
           "dias_vto": 4025,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2038-01-09",
-          "proximo_pago_fecha": "2028-02-07",
+          "proximo_pago_fecha": "2028-02-08",
           "proximo_pago_monto": "US$ 2.12 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-02-07",
+              "fecha": "2028-02-08",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2029-03-16",
+              "fecha": "2029-03-17",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2030-04-22",
+              "fecha": "2030-04-23",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2031-05-30",
+              "fecha": "2031-05-31",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2032-07-05",
+              "fecha": "2032-07-06",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2033-08-12",
+              "fecha": "2033-08-13",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2034-09-18",
+              "fecha": "2034-09-19",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2035-10-26",
+              "fecha": "2035-10-27",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2036-12-01",
+              "fecha": "2036-12-02",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2038-01-08",
+              "fecha": "2038-01-09",
               "renta": 2.125,
               "amort": 100.0,
               "total": 102.125
@@ -4295,65 +4295,65 @@
           "dias_vto": 4025,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2038-01-09",
-          "proximo_pago_fecha": "2028-02-07",
+          "proximo_pago_fecha": "2028-02-08",
           "proximo_pago_monto": "US$ 2.12 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-02-07",
+              "fecha": "2028-02-08",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2029-03-16",
+              "fecha": "2029-03-17",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2030-04-22",
+              "fecha": "2030-04-23",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2031-05-30",
+              "fecha": "2031-05-31",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2032-07-05",
+              "fecha": "2032-07-06",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2033-08-12",
+              "fecha": "2033-08-13",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2034-09-18",
+              "fecha": "2034-09-19",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2035-10-26",
+              "fecha": "2035-10-27",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2036-12-01",
+              "fecha": "2036-12-02",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2038-01-08",
+              "fecha": "2038-01-09",
               "renta": 2.125,
               "amort": 100.0,
               "total": 102.125
@@ -4394,65 +4394,65 @@
           "dias_vto": 5301,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2041-07-09",
-          "proximo_pago_fecha": "2028-06-14",
+          "proximo_pago_fecha": "2028-06-15",
           "proximo_pago_monto": "US$ 1.75 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-06-14",
+              "fecha": "2028-06-15",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2029-11-26",
+              "fecha": "2029-11-27",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2031-05-10",
+              "fecha": "2031-05-11",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2032-10-21",
+              "fecha": "2032-10-22",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2034-04-04",
+              "fecha": "2034-04-05",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2035-09-16",
+              "fecha": "2035-09-17",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2037-02-27",
+              "fecha": "2037-02-28",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2038-08-11",
+              "fecha": "2038-08-12",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2040-01-23",
+              "fecha": "2040-01-24",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2041-07-07",
+              "fecha": "2041-07-08",
               "renta": 1.75,
               "amort": 100.0,
               "total": 101.75
@@ -4493,65 +4493,65 @@
           "dias_vto": 5301,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2041-07-09",
-          "proximo_pago_fecha": "2028-06-14",
+          "proximo_pago_fecha": "2028-06-15",
           "proximo_pago_monto": "US$ 1.75 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-06-14",
+              "fecha": "2028-06-15",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2029-11-26",
+              "fecha": "2029-11-27",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2031-05-10",
+              "fecha": "2031-05-11",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2032-10-21",
+              "fecha": "2032-10-22",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2034-04-04",
+              "fecha": "2034-04-05",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2035-09-16",
+              "fecha": "2035-09-17",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2037-02-27",
+              "fecha": "2037-02-28",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2038-08-11",
+              "fecha": "2038-08-12",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2040-01-23",
+              "fecha": "2040-01-24",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2041-07-07",
+              "fecha": "2041-07-08",
               "renta": 1.75,
               "amort": 100.0,
               "total": 101.75
@@ -4592,65 +4592,65 @@
           "dias_vto": 7127,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2046-07-09",
-          "proximo_pago_fecha": "2028-12-13",
+          "proximo_pago_fecha": "2028-12-14",
           "proximo_pago_monto": "US$ 1.75 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-12-13",
+              "fecha": "2028-12-14",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2030-11-26",
+              "fecha": "2030-11-27",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2032-11-08",
+              "fecha": "2032-11-09",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2034-10-21",
+              "fecha": "2034-10-22",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2036-10-03",
+              "fecha": "2036-10-04",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2038-09-16",
+              "fecha": "2038-09-17",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2040-08-28",
+              "fecha": "2040-08-29",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2042-08-11",
+              "fecha": "2042-08-12",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2044-07-24",
+              "fecha": "2044-07-25",
               "renta": 1.75,
               "amort": 0.0,
               "total": 1.75
             },
             {
-              "fecha": "2046-07-07",
+              "fecha": "2046-07-08",
               "renta": 1.75,
               "amort": 100.0,
               "total": 101.75
@@ -4691,47 +4691,47 @@
           "dias_vto": 1283,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2030-07-09",
-          "proximo_pago_fecha": "2027-07-03",
+          "proximo_pago_fecha": "2027-07-04",
           "proximo_pago_monto": "$ 0.38 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-03",
+              "fecha": "2027-07-04",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2028-01-02",
+              "fecha": "2028-01-03",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2028-07-03",
+              "fecha": "2028-07-04",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2029-01-03",
+              "fecha": "2029-01-04",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2029-07-05",
+              "fecha": "2029-07-06",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2030-01-04",
+              "fecha": "2030-01-05",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2030-07-07",
+              "fecha": "2030-07-08",
               "renta": 0.375,
               "amort": 100.0,
               "total": 100.375
@@ -4772,47 +4772,47 @@
           "dias_vto": 1283,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2030-07-09",
-          "proximo_pago_fecha": "2027-07-03",
+          "proximo_pago_fecha": "2027-07-04",
           "proximo_pago_monto": "$ 0.38 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-03",
+              "fecha": "2027-07-04",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2028-01-02",
+              "fecha": "2028-01-03",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2028-07-03",
+              "fecha": "2028-07-04",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2029-01-03",
+              "fecha": "2029-01-04",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2029-07-05",
+              "fecha": "2029-07-06",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2030-01-04",
+              "fecha": "2030-01-05",
               "renta": 0.375,
               "amort": 0.0,
               "total": 0.375
             },
             {
-              "fecha": "2030-07-07",
+              "fecha": "2030-07-08",
               "renta": 0.375,
               "amort": 100.0,
               "total": 100.375
@@ -4853,65 +4853,65 @@
           "dias_vto": 3109,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2035-07-09",
-          "proximo_pago_fecha": "2027-11-07",
+          "proximo_pago_fecha": "2027-11-08",
           "proximo_pago_monto": "$ 1.81 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-11-07",
+              "fecha": "2027-11-08",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2028-09-13",
+              "fecha": "2028-09-14",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2029-07-21",
+              "fecha": "2029-07-22",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2030-05-28",
+              "fecha": "2030-05-29",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2031-04-04",
+              "fecha": "2031-04-05",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2032-02-09",
+              "fecha": "2032-02-10",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2032-12-16",
+              "fecha": "2032-12-17",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2033-10-23",
+              "fecha": "2033-10-24",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2034-08-30",
+              "fecha": "2034-08-31",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2035-07-07",
+              "fecha": "2035-07-08",
               "renta": 1.81,
               "amort": 100.0,
               "total": 101.81
@@ -4952,65 +4952,65 @@
           "dias_vto": 3109,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2035-07-09",
-          "proximo_pago_fecha": "2027-11-07",
+          "proximo_pago_fecha": "2027-11-08",
           "proximo_pago_monto": "$ 1.81 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-11-07",
+              "fecha": "2027-11-08",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2028-09-13",
+              "fecha": "2028-09-14",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2029-07-21",
+              "fecha": "2029-07-22",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2030-05-28",
+              "fecha": "2030-05-29",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2031-04-04",
+              "fecha": "2031-04-05",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2032-02-09",
+              "fecha": "2032-02-10",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2032-12-16",
+              "fecha": "2032-12-17",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2033-10-23",
+              "fecha": "2033-10-24",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2034-08-30",
+              "fecha": "2034-08-31",
               "renta": 1.81,
               "amort": 0.0,
               "total": 1.81
             },
             {
-              "fecha": "2035-07-07",
+              "fecha": "2035-07-08",
               "renta": 1.81,
               "amort": 100.0,
               "total": 101.81
@@ -5051,65 +5051,65 @@
           "dias_vto": 4025,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2038-01-09",
-          "proximo_pago_fecha": "2028-02-07",
+          "proximo_pago_fecha": "2028-02-08",
           "proximo_pago_monto": "$ 2.12 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-02-07",
+              "fecha": "2028-02-08",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2029-03-16",
+              "fecha": "2029-03-17",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2030-04-22",
+              "fecha": "2030-04-23",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2031-05-30",
+              "fecha": "2031-05-31",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2032-07-05",
+              "fecha": "2032-07-06",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2033-08-12",
+              "fecha": "2033-08-13",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2034-09-18",
+              "fecha": "2034-09-19",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2035-10-26",
+              "fecha": "2035-10-27",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2036-12-01",
+              "fecha": "2036-12-02",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2038-01-08",
+              "fecha": "2038-01-09",
               "renta": 2.125,
               "amort": 100.0,
               "total": 102.125
@@ -5150,65 +5150,65 @@
           "dias_vto": 4025,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2038-01-09",
-          "proximo_pago_fecha": "2028-02-07",
+          "proximo_pago_fecha": "2028-02-08",
           "proximo_pago_monto": "$ 2.12 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-02-07",
+              "fecha": "2028-02-08",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2029-03-16",
+              "fecha": "2029-03-17",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2030-04-22",
+              "fecha": "2030-04-23",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2031-05-30",
+              "fecha": "2031-05-31",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2032-07-05",
+              "fecha": "2032-07-06",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2033-08-12",
+              "fecha": "2033-08-13",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2034-09-18",
+              "fecha": "2034-09-19",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2035-10-26",
+              "fecha": "2035-10-27",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2036-12-01",
+              "fecha": "2036-12-02",
               "renta": 2.125,
               "amort": 0.0,
               "total": 2.125
             },
             {
-              "fecha": "2038-01-08",
+              "fecha": "2038-01-09",
               "renta": 2.125,
               "amort": 100.0,
               "total": 102.125
@@ -5249,11 +5249,11 @@
           "dias_vto": 86,
           "fecha_emision": "2024-05-20",
           "fecha_vto": "2027-03-31",
-          "proximo_pago_fecha": "2027-03-28",
+          "proximo_pago_fecha": "2027-03-29",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-03-28",
+              "fecha": "2027-03-29",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -5294,11 +5294,11 @@
           "dias_vto": 116,
           "fecha_emision": "2025-11-28",
           "fecha_vto": "2027-04-30",
-          "proximo_pago_fecha": "2027-04-27",
+          "proximo_pago_fecha": "2027-04-28",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-04-27",
+              "fecha": "2027-04-28",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -5339,11 +5339,11 @@
           "dias_vto": 147,
           "fecha_emision": "2025-12-15",
           "fecha_vto": "2027-05-31",
-          "proximo_pago_fecha": "2027-05-28",
+          "proximo_pago_fecha": "2027-05-29",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-05-28",
+              "fecha": "2027-05-29",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -5384,11 +5384,11 @@
           "dias_vto": 177,
           "fecha_emision": "2024-02-01",
           "fecha_vto": "2027-06-30",
-          "proximo_pago_fecha": "2027-06-27",
+          "proximo_pago_fecha": "2027-06-28",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-27",
+              "fecha": "2027-06-28",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -5429,11 +5429,11 @@
           "dias_vto": 269,
           "fecha_emision": "2026-03-31",
           "fecha_vto": "2027-09-30",
-          "proximo_pago_fecha": "2027-09-27",
+          "proximo_pago_fecha": "2027-09-28",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-09-27",
+              "fecha": "2027-09-28",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -5474,11 +5474,11 @@
           "dias_vto": 298,
           "fecha_emision": "2026-06-30",
           "fecha_vto": "2027-10-29",
-          "proximo_pago_fecha": "2027-10-26",
+          "proximo_pago_fecha": "2027-10-27",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-26",
+              "fecha": "2027-10-27",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -5519,11 +5519,11 @@
           "dias_vto": 345,
           "fecha_emision": "2024-03-15",
           "fecha_vto": "2027-12-15",
-          "proximo_pago_fecha": "2027-12-12",
+          "proximo_pago_fecha": "2027-12-13",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-12-12",
+              "fecha": "2027-12-13",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -5564,17 +5564,17 @@
           "dias_vto": 452,
           "fecha_emision": "2026-03-31",
           "fecha_vto": "2028-03-31",
-          "proximo_pago_fecha": "2027-08-15",
+          "proximo_pago_fecha": "2027-08-16",
           "proximo_pago_monto": "$ 0.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-15",
+              "fecha": "2027-08-16",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-03-28",
+              "fecha": "2028-03-29",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -5615,23 +5615,23 @@
           "dias_vto": 543,
           "fecha_emision": "2024-02-01",
           "fecha_vto": "2028-06-30",
-          "proximo_pago_fecha": "2027-07-01",
+          "proximo_pago_fecha": "2027-07-02",
           "proximo_pago_monto": "$ 0.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-01",
+              "fecha": "2027-07-02",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2027-12-29",
+              "fecha": "2027-12-30",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-06-27",
+              "fecha": "2028-06-28",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -5672,23 +5672,23 @@
           "dias_vto": 634,
           "fecha_emision": "2026-03-31",
           "fecha_vto": "2028-09-29",
-          "proximo_pago_fecha": "2027-07-31",
+          "proximo_pago_fecha": "2027-08-01",
           "proximo_pago_monto": "$ 0.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-31",
+              "fecha": "2027-08-01",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-02-27",
+              "fecha": "2028-02-28",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-09-26",
+              "fecha": "2028-09-27",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -5729,23 +5729,23 @@
           "dias_vto": 675,
           "fecha_emision": "2020-09-04",
           "fecha_vto": "2028-11-09",
-          "proximo_pago_fecha": "2027-08-14",
+          "proximo_pago_fecha": "2027-08-15",
           "proximo_pago_monto": "$ 1.12 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-14",
+              "fecha": "2027-08-15",
               "renta": 1.125,
               "amort": 0.0,
               "total": 1.125
             },
             {
-              "fecha": "2028-03-26",
+              "fecha": "2028-03-27",
               "renta": 1.125,
               "amort": 0.0,
               "total": 1.125
             },
             {
-              "fecha": "2028-11-06",
+              "fecha": "2028-11-07",
               "renta": 1.125,
               "amort": 100.0,
               "total": 101.125
@@ -5786,23 +5786,23 @@
           "dias_vto": 711,
           "fecha_emision": "2026-06-30",
           "fecha_vto": "2028-12-15",
-          "proximo_pago_fecha": "2027-08-26",
+          "proximo_pago_fecha": "2027-08-27",
           "proximo_pago_monto": "$ 0.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-26",
+              "fecha": "2027-08-27",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-04-19",
+              "fecha": "2028-04-20",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-12-12",
+              "fecha": "2028-12-13",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -5843,29 +5843,29 @@
           "dias_vto": 814,
           "fecha_emision": "2026-03-31",
           "fecha_vto": "2029-03-28",
-          "proximo_pago_fecha": "2027-07-23",
+          "proximo_pago_fecha": "2027-07-24",
           "proximo_pago_monto": "$ 0.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-23",
+              "fecha": "2027-07-24",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-02-12",
+              "fecha": "2028-02-13",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-09-02",
+              "fecha": "2028-09-03",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2029-03-25",
+              "fecha": "2029-03-26",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -5906,59 +5906,59 @@
           "dias_vto": 1792,
           "fecha_emision": "2022-05-31",
           "fecha_vto": "2031-11-30",
-          "proximo_pago_fecha": "2027-07-19",
+          "proximo_pago_fecha": "2027-07-20",
           "proximo_pago_monto": "$ 1.25 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-19",
+              "fecha": "2027-07-20",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2028-02-03",
+              "fecha": "2028-02-04",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2028-08-20",
+              "fecha": "2028-08-21",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2029-03-07",
+              "fecha": "2029-03-08",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2029-09-22",
+              "fecha": "2029-09-23",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2030-04-09",
+              "fecha": "2030-04-10",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2030-10-25",
+              "fecha": "2030-10-26",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2031-05-12",
+              "fecha": "2031-05-13",
               "renta": 1.25,
               "amort": 0.0,
               "total": 1.25
             },
             {
-              "fecha": "2031-11-28",
+              "fecha": "2031-11-29",
               "renta": 1.25,
               "amort": 100.0,
               "total": 101.25
@@ -5999,65 +5999,65 @@
           "dias_vto": 2555,
           "fecha_emision": "2003-12-31",
           "fecha_vto": "2033-12-31",
-          "proximo_pago_fecha": "2027-09-13",
+          "proximo_pago_fecha": "2027-09-14",
           "proximo_pago_monto": "$ 2.92 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-09-13",
+              "fecha": "2027-09-14",
               "renta": 2.915,
               "amort": 0.0,
               "total": 2.915
             },
             {
-              "fecha": "2028-05-26",
+              "fecha": "2028-05-27",
               "renta": 2.915,
               "amort": 0.0,
               "total": 2.915
             },
             {
-              "fecha": "2029-02-05",
+              "fecha": "2029-02-06",
               "renta": 2.915,
               "amort": 0.0,
               "total": 2.915
             },
             {
-              "fecha": "2029-10-19",
+              "fecha": "2029-10-20",
               "renta": 2.915,
               "amort": 0.0,
               "total": 2.915
             },
             {
-              "fecha": "2030-07-01",
+              "fecha": "2030-07-02",
               "renta": 2.915,
               "amort": 0.0,
               "total": 2.915
             },
             {
-              "fecha": "2031-03-14",
+              "fecha": "2031-03-15",
               "renta": 2.915,
               "amort": 0.0,
               "total": 2.915
             },
             {
-              "fecha": "2031-11-24",
+              "fecha": "2031-11-25",
               "renta": 2.915,
               "amort": 0.0,
               "total": 2.915
             },
             {
-              "fecha": "2032-08-06",
+              "fecha": "2032-08-07",
               "renta": 2.915,
               "amort": 0.0,
               "total": 2.915
             },
             {
-              "fecha": "2033-04-18",
+              "fecha": "2033-04-19",
               "renta": 2.915,
               "amort": 0.0,
               "total": 2.915
             },
             {
-              "fecha": "2033-12-30",
+              "fecha": "2033-12-31",
               "renta": 2.915,
               "amort": 100.0,
               "total": 102.915
@@ -6098,65 +6098,65 @@
           "dias_vto": 4379,
           "fecha_emision": "2003-12-31",
           "fecha_vto": "2038-12-31",
-          "proximo_pago_fecha": "2028-03-13",
+          "proximo_pago_fecha": "2028-03-14",
           "proximo_pago_monto": "$ 1.55 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-03-13",
+              "fecha": "2028-03-14",
               "renta": 1.555,
               "amort": 0.0,
               "total": 1.555
             },
             {
-              "fecha": "2029-05-25",
+              "fecha": "2029-05-26",
               "renta": 1.555,
               "amort": 0.0,
               "total": 1.555
             },
             {
-              "fecha": "2030-08-06",
+              "fecha": "2030-08-07",
               "renta": 1.555,
               "amort": 0.0,
               "total": 1.555
             },
             {
-              "fecha": "2031-10-18",
+              "fecha": "2031-10-19",
               "renta": 1.555,
               "amort": 0.0,
               "total": 1.555
             },
             {
-              "fecha": "2032-12-29",
+              "fecha": "2032-12-30",
               "renta": 1.555,
               "amort": 0.0,
               "total": 1.555
             },
             {
-              "fecha": "2034-03-12",
+              "fecha": "2034-03-13",
               "renta": 1.555,
               "amort": 0.0,
               "total": 1.555
             },
             {
-              "fecha": "2035-05-24",
+              "fecha": "2035-05-25",
               "renta": 1.555,
               "amort": 0.0,
               "total": 1.555
             },
             {
-              "fecha": "2036-08-04",
+              "fecha": "2036-08-05",
               "renta": 1.555,
               "amort": 0.0,
               "total": 1.555
             },
             {
-              "fecha": "2037-10-16",
+              "fecha": "2037-10-17",
               "renta": 1.555,
               "amort": 0.0,
               "total": 1.555
             },
             {
-              "fecha": "2038-12-28",
+              "fecha": "2038-12-29",
               "renta": 1.555,
               "amort": 100.0,
               "total": 101.555
@@ -6197,65 +6197,65 @@
           "dias_vto": 6938,
           "fecha_emision": "2003-12-31",
           "fecha_vto": "2045-12-31",
-          "proximo_pago_fecha": "2028-11-24",
+          "proximo_pago_fecha": "2028-11-25",
           "proximo_pago_monto": "$ 1.66 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2028-11-24",
+              "fecha": "2028-11-25",
               "renta": 1.655,
               "amort": 0.0,
               "total": 1.655
             },
             {
-              "fecha": "2030-10-19",
+              "fecha": "2030-10-20",
               "renta": 1.655,
               "amort": 0.0,
               "total": 1.655
             },
             {
-              "fecha": "2032-09-12",
+              "fecha": "2032-09-13",
               "renta": 1.655,
               "amort": 0.0,
               "total": 1.655
             },
             {
-              "fecha": "2034-08-07",
+              "fecha": "2034-08-08",
               "renta": 1.655,
               "amort": 0.0,
               "total": 1.655
             },
             {
-              "fecha": "2036-07-01",
+              "fecha": "2036-07-02",
               "renta": 1.655,
               "amort": 0.0,
               "total": 1.655
             },
             {
-              "fecha": "2038-05-25",
+              "fecha": "2038-05-26",
               "renta": 1.655,
               "amort": 0.0,
               "total": 1.655
             },
             {
-              "fecha": "2040-04-18",
+              "fecha": "2040-04-19",
               "renta": 1.655,
               "amort": 0.0,
               "total": 1.655
             },
             {
-              "fecha": "2042-03-13",
+              "fecha": "2042-03-14",
               "renta": 1.655,
               "amort": 0.0,
               "total": 1.655
             },
             {
-              "fecha": "2044-02-05",
+              "fecha": "2044-02-06",
               "renta": 1.655,
               "amort": 0.0,
               "total": 1.655
             },
             {
-              "fecha": "2045-12-30",
+              "fecha": "2045-12-31",
               "renta": 1.655,
               "amort": 100.0,
               "total": 101.655
@@ -6296,11 +6296,11 @@
           "dias_vto": 11,
           "fecha_emision": "2025-01-31",
           "fecha_vto": "2027-01-15",
-          "proximo_pago_fecha": "2027-01-12",
+          "proximo_pago_fecha": "2027-01-13",
           "proximo_pago_monto": "$ 127.57 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-01-12",
+              "fecha": "2027-01-13",
               "renta": 27.57,
               "amort": 100.0,
               "total": 127.57
@@ -6341,11 +6341,11 @@
           "dias_vto": 116,
           "fecha_emision": "2025-10-31",
           "fecha_vto": "2027-04-30",
-          "proximo_pago_fecha": "2027-04-27",
+          "proximo_pago_fecha": "2027-04-28",
           "proximo_pago_monto": "$ 135.28 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-04-27",
+              "fecha": "2027-04-28",
               "renta": 35.28,
               "amort": 100.0,
               "total": 135.28
@@ -6386,11 +6386,11 @@
           "dias_vto": 147,
           "fecha_emision": "2025-12-15",
           "fecha_vto": "2027-05-31",
-          "proximo_pago_fecha": "2027-05-28",
+          "proximo_pago_fecha": "2027-05-29",
           "proximo_pago_monto": "$ 132.92 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-05-28",
+              "fecha": "2027-05-29",
               "renta": 32.92,
               "amort": 100.0,
               "total": 132.92
@@ -6431,11 +6431,11 @@
           "dias_vto": 177,
           "fecha_emision": "2026-01-16",
           "fecha_vto": "2027-06-30",
-          "proximo_pago_fecha": "2027-06-27",
+          "proximo_pago_fecha": "2027-06-28",
           "proximo_pago_monto": "$ 135.75 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-27",
+              "fecha": "2027-06-28",
               "renta": 35.75,
               "amort": 100.0,
               "total": 135.75
@@ -6476,41 +6476,41 @@
           "dias_vto": 1242,
           "fecha_emision": "2025-06-04",
           "fecha_vto": "2030-05-30",
-          "proximo_pago_fecha": "2027-07-27",
+          "proximo_pago_fecha": "2027-07-28",
           "proximo_pago_monto": "$ 29.50 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-27",
+              "fecha": "2027-07-28",
               "renta": 29.5,
               "amort": 0.0,
               "total": 29.5
             },
             {
-              "fecha": "2028-02-19",
+              "fecha": "2028-02-20",
               "renta": 29.5,
               "amort": 0.0,
               "total": 29.5
             },
             {
-              "fecha": "2028-09-13",
+              "fecha": "2028-09-14",
               "renta": 29.5,
               "amort": 0.0,
               "total": 29.5
             },
             {
-              "fecha": "2029-04-08",
+              "fecha": "2029-04-09",
               "renta": 29.5,
               "amort": 0.0,
               "total": 29.5
             },
             {
-              "fecha": "2029-11-01",
+              "fecha": "2029-11-02",
               "renta": 29.5,
               "amort": 0.0,
               "total": 29.5
             },
             {
-              "fecha": "2030-05-27",
+              "fecha": "2030-05-28",
               "renta": 29.5,
               "amort": 100.0,
               "total": 129.5
@@ -6551,11 +6551,11 @@
           "dias_vto": 53,
           "fecha_emision": "2026-02-13",
           "fecha_vto": "2027-02-26",
-          "proximo_pago_fecha": "2027-02-23",
+          "proximo_pago_fecha": "2027-02-24",
           "proximo_pago_monto": "$ 107.74 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-02-23",
+              "fecha": "2027-02-24",
               "renta": 7.737,
               "amort": 100.0,
               "total": 107.737
@@ -6596,11 +6596,11 @@
           "dias_vto": 207,
           "fecha_emision": "2026-06-30",
           "fecha_vto": "2027-07-30",
-          "proximo_pago_fecha": "2027-07-27",
+          "proximo_pago_fecha": "2027-07-28",
           "proximo_pago_monto": "$ 108.10 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-27",
+              "fecha": "2027-07-28",
               "renta": 8.098,
               "amort": 100.0,
               "total": 108.097
@@ -6641,11 +6641,11 @@
           "dias_vto": 239,
           "fecha_emision": "2026-03-31",
           "fecha_vto": "2027-08-31",
-          "proximo_pago_fecha": "2027-08-28",
+          "proximo_pago_fecha": "2027-08-29",
           "proximo_pago_monto": "$ 108.08 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-28",
+              "fecha": "2027-08-29",
               "renta": 8.078,
               "amort": 100.0,
               "total": 108.078
@@ -6686,17 +6686,17 @@
           "dias_vto": 417,
           "fecha_emision": "2026-04-15",
           "fecha_vto": "2028-02-25",
-          "proximo_pago_fecha": "2027-07-28",
+          "proximo_pago_fecha": "2027-07-29",
           "proximo_pago_monto": "$ 9.76 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-28",
+              "fecha": "2027-07-29",
               "renta": 9.758,
               "amort": 0.0,
               "total": 9.758
             },
             {
-              "fecha": "2028-02-22",
+              "fecha": "2028-02-23",
               "renta": 9.758,
               "amort": 100.0,
               "total": 109.757
@@ -6737,17 +6737,17 @@
           "dias_vto": 414,
           "fecha_emision": "2018-02-22",
           "fecha_vto": "2028-02-22",
-          "proximo_pago_fecha": "2027-07-27",
+          "proximo_pago_fecha": "2027-07-28",
           "proximo_pago_monto": "$ 7.20 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-27",
+              "fecha": "2027-07-28",
               "renta": 7.195,
               "amort": 0.0,
               "total": 7.195
             },
             {
-              "fecha": "2028-02-19",
+              "fecha": "2028-02-20",
               "renta": 7.195,
               "amort": 100.0,
               "total": 107.195
@@ -6788,23 +6788,23 @@
           "dias_vto": 605,
           "fecha_emision": "2026-04-30",
           "fecha_vto": "2028-08-31",
-          "proximo_pago_fecha": "2027-07-21",
+          "proximo_pago_fecha": "2027-07-22",
           "proximo_pago_monto": "$ 9.90 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-21",
+              "fecha": "2027-07-22",
               "renta": 9.902,
               "amort": 0.0,
               "total": 9.902
             },
             {
-              "fecha": "2028-02-08",
+              "fecha": "2028-02-09",
               "renta": 9.902,
               "amort": 0.0,
               "total": 9.902
             },
             {
-              "fecha": "2028-08-28",
+              "fecha": "2028-08-29",
               "renta": 9.902,
               "amort": 100.0,
               "total": 109.903
@@ -6845,23 +6845,23 @@
           "dias_vto": 543,
           "fecha_emision": "2026-05-15",
           "fecha_vto": "2028-06-30",
-          "proximo_pago_fecha": "2027-07-01",
+          "proximo_pago_fecha": "2027-07-02",
           "proximo_pago_monto": "$ 19.27 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-01",
+              "fecha": "2027-07-02",
               "renta": 19.265,
               "amort": 0.0,
               "total": 19.265
             },
             {
-              "fecha": "2027-12-29",
+              "fecha": "2027-12-30",
               "renta": 19.265,
               "amort": 0.0,
               "total": 19.265
             },
             {
-              "fecha": "2028-06-27",
+              "fecha": "2028-06-28",
               "renta": 19.265,
               "amort": 100.0,
               "total": 119.265
@@ -6902,23 +6902,23 @@
           "dias_vto": 711,
           "fecha_emision": "2026-06-12",
           "fecha_vto": "2028-12-15",
-          "proximo_pago_fecha": "2027-08-26",
+          "proximo_pago_fecha": "2027-08-27",
           "proximo_pago_monto": "$ 19.59 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-26",
+              "fecha": "2027-08-27",
               "renta": 19.585,
               "amort": 0.0,
               "total": 19.585
             },
             {
-              "fecha": "2028-04-19",
+              "fecha": "2028-04-20",
               "renta": 19.585,
               "amort": 0.0,
               "total": 19.585
             },
             {
-              "fecha": "2028-12-12",
+              "fecha": "2028-12-13",
               "renta": 19.585,
               "amort": 100.0,
               "total": 119.585
@@ -6959,35 +6959,35 @@
           "dias_vto": 907,
           "fecha_emision": "2026-04-30",
           "fecha_vto": "2029-06-29",
-          "proximo_pago_fecha": "2027-07-01",
+          "proximo_pago_fecha": "2027-07-02",
           "proximo_pago_monto": "$ 17.64 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-01",
+              "fecha": "2027-07-02",
               "renta": 17.635,
               "amort": 0.0,
               "total": 17.635
             },
             {
-              "fecha": "2027-12-29",
+              "fecha": "2027-12-30",
               "renta": 17.635,
               "amort": 0.0,
               "total": 17.635
             },
             {
-              "fecha": "2028-06-28",
+              "fecha": "2028-06-29",
               "renta": 17.635,
               "amort": 0.0,
               "total": 17.635
             },
             {
-              "fecha": "2028-12-26",
+              "fecha": "2028-12-27",
               "renta": 17.635,
               "amort": 0.0,
               "total": 17.635
             },
             {
-              "fecha": "2029-06-26",
+              "fecha": "2029-06-27",
               "renta": 17.635,
               "amort": 100.0,
               "total": 117.635
@@ -7028,35 +7028,35 @@
           "dias_vto": 1075,
           "fecha_emision": "2026-06-12",
           "fecha_vto": "2029-12-14",
-          "proximo_pago_fecha": "2027-08-04",
+          "proximo_pago_fecha": "2027-08-05",
           "proximo_pago_monto": "$ 20.04 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-04",
+              "fecha": "2027-08-05",
               "renta": 20.035,
               "amort": 0.0,
               "total": 20.035
             },
             {
-              "fecha": "2028-03-06",
+              "fecha": "2028-03-07",
               "renta": 20.035,
               "amort": 0.0,
               "total": 20.035
             },
             {
-              "fecha": "2028-10-07",
+              "fecha": "2028-10-08",
               "renta": 20.035,
               "amort": 0.0,
               "total": 20.035
             },
             {
-              "fecha": "2029-05-10",
+              "fecha": "2029-05-11",
               "renta": 20.035,
               "amort": 0.0,
               "total": 20.035
             },
             {
-              "fecha": "2029-12-11",
+              "fecha": "2029-12-12",
               "renta": 20.035,
               "amort": 100.0,
               "total": 120.035
@@ -7097,47 +7097,47 @@
           "dias_vto": 1271,
           "fecha_emision": "2026-06-12",
           "fecha_vto": "2030-06-28",
-          "proximo_pago_fecha": "2027-07-01",
+          "proximo_pago_fecha": "2027-07-02",
           "proximo_pago_monto": "$ 20.01 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-01",
+              "fecha": "2027-07-02",
               "renta": 20.01,
               "amort": 0.0,
               "total": 20.01
             },
             {
-              "fecha": "2027-12-30",
+              "fecha": "2027-12-31",
               "renta": 20.01,
               "amort": 0.0,
               "total": 20.01
             },
             {
-              "fecha": "2028-06-28",
+              "fecha": "2028-06-29",
               "renta": 20.01,
               "amort": 0.0,
               "total": 20.01
             },
             {
-              "fecha": "2028-12-27",
+              "fecha": "2028-12-28",
               "renta": 20.01,
               "amort": 0.0,
               "total": 20.01
             },
             {
-              "fecha": "2029-06-26",
+              "fecha": "2029-06-27",
               "renta": 20.01,
               "amort": 0.0,
               "total": 20.01
             },
             {
-              "fecha": "2029-12-25",
+              "fecha": "2029-12-26",
               "renta": 20.01,
               "amort": 0.0,
               "total": 20.01
             },
             {
-              "fecha": "2030-06-25",
+              "fecha": "2030-06-26",
               "renta": 20.01,
               "amort": 100.0,
               "total": 120.01
@@ -7178,11 +7178,11 @@
           "dias_vto": 86,
           "fecha_emision": "2026-05-29",
           "fecha_vto": "2027-03-31",
-          "proximo_pago_fecha": "2027-03-28",
+          "proximo_pago_fecha": "2027-03-29",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-03-28",
+              "fecha": "2027-03-29",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -7223,11 +7223,11 @@
           "dias_vto": 126,
           "fecha_emision": "2026-07-17",
           "fecha_vto": "2027-05-10",
-          "proximo_pago_fecha": "2027-05-07",
+          "proximo_pago_fecha": "2027-05-08",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-05-07",
+              "fecha": "2027-05-08",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -7268,11 +7268,11 @@
           "dias_vto": 177,
           "fecha_emision": "2026-02-27",
           "fecha_vto": "2027-06-30",
-          "proximo_pago_fecha": "2027-06-27",
+          "proximo_pago_fecha": "2027-06-28",
           "proximo_pago_monto": "$ 100.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-06-27",
+              "fecha": "2027-06-28",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -7313,23 +7313,23 @@
           "dias_vto": 543,
           "fecha_emision": "2026-02-27",
           "fecha_vto": "2028-06-30",
-          "proximo_pago_fecha": "2027-07-01",
+          "proximo_pago_fecha": "2027-07-02",
           "proximo_pago_monto": "$ 0.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-07-01",
+              "fecha": "2027-07-02",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2027-12-29",
+              "fecha": "2027-12-30",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-06-27",
+              "fecha": "2028-06-28",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -7370,23 +7370,23 @@
           "dias_vto": 711,
           "fecha_emision": "2026-06-12",
           "fecha_vto": "2028-12-15",
-          "proximo_pago_fecha": "2027-08-26",
+          "proximo_pago_fecha": "2027-08-27",
           "proximo_pago_monto": "$ 0.00 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-26",
+              "fecha": "2027-08-27",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-04-19",
+              "fecha": "2028-04-20",
               "renta": 0.0,
               "amort": 0.0,
               "total": 0.0
             },
             {
-              "fecha": "2028-12-12",
+              "fecha": "2028-12-13",
               "renta": 0.0,
               "amort": 100.0,
               "total": 100.0
@@ -7427,11 +7427,11 @@
           "dias_vto": 301,
           "fecha_emision": "2024-01-05",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-10-29",
+          "proximo_pago_fecha": "2027-10-30",
           "proximo_pago_monto": "US$ 102.50 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-29",
+              "fecha": "2027-10-30",
               "renta": 2.5,
               "amort": 100.0,
               "total": 102.5
@@ -7472,11 +7472,11 @@
           "dias_vto": 301,
           "fecha_emision": "2024-01-05",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-10-29",
+          "proximo_pago_fecha": "2027-10-30",
           "proximo_pago_monto": "US$ 102.50 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-29",
+              "fecha": "2027-10-30",
               "renta": 2.5,
               "amort": 100.0,
               "total": 102.5
@@ -7517,11 +7517,11 @@
           "dias_vto": 301,
           "fecha_emision": "2024-01-05",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-10-29",
+          "proximo_pago_fecha": "2027-10-30",
           "proximo_pago_monto": "US$ 102.50 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-29",
+              "fecha": "2027-10-30",
               "renta": 2.5,
               "amort": 100.0,
               "total": 102.5
@@ -7562,11 +7562,11 @@
           "dias_vto": 301,
           "fecha_emision": "2024-01-05",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-10-29",
+          "proximo_pago_fecha": "2027-10-30",
           "proximo_pago_monto": "US$ 102.50 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-29",
+              "fecha": "2027-10-30",
               "renta": 2.5,
               "amort": 100.0,
               "total": 102.5
@@ -7607,23 +7607,23 @@
           "dias_vto": 666,
           "fecha_emision": "2025-06-24",
           "fecha_vto": "2028-10-31",
-          "proximo_pago_fecha": "2027-08-11",
+          "proximo_pago_fecha": "2027-08-12",
           "proximo_pago_monto": "US$ 2.50 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-11",
+              "fecha": "2027-08-12",
               "renta": 2.5,
               "amort": 0.0,
               "total": 2.5
             },
             {
-              "fecha": "2028-03-20",
+              "fecha": "2028-03-21",
               "renta": 2.5,
               "amort": 0.0,
               "total": 2.5
             },
             {
-              "fecha": "2028-10-28",
+              "fecha": "2028-10-29",
               "renta": 2.5,
               "amort": 100.0,
               "total": 102.5
@@ -7664,23 +7664,23 @@
           "dias_vto": 666,
           "fecha_emision": "2025-06-24",
           "fecha_vto": "2028-10-31",
-          "proximo_pago_fecha": "2027-08-11",
+          "proximo_pago_fecha": "2027-08-12",
           "proximo_pago_monto": "US$ 2.50 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-11",
+              "fecha": "2027-08-12",
               "renta": 2.5,
               "amort": 0.0,
               "total": 2.5
             },
             {
-              "fecha": "2028-03-20",
+              "fecha": "2028-03-21",
               "renta": 2.5,
               "amort": 0.0,
               "total": 2.5
             },
             {
-              "fecha": "2028-10-28",
+              "fecha": "2028-10-29",
               "renta": 2.5,
               "amort": 100.0,
               "total": 102.5
@@ -7721,11 +7721,11 @@
           "dias_vto": 301,
           "fecha_emision": "2024-01-05",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-10-29",
+          "proximo_pago_fecha": "2027-10-30",
           "proximo_pago_monto": "$ 102.50 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-29",
+              "fecha": "2027-10-30",
               "renta": 2.5,
               "amort": 100.0,
               "total": 102.5
@@ -7766,11 +7766,11 @@
           "dias_vto": 301,
           "fecha_emision": "2024-01-05",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-10-29",
+          "proximo_pago_fecha": "2027-10-30",
           "proximo_pago_monto": "$ 102.50 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-29",
+              "fecha": "2027-10-30",
               "renta": 2.5,
               "amort": 100.0,
               "total": 102.5
@@ -7811,11 +7811,11 @@
           "dias_vto": 301,
           "fecha_emision": "2024-01-05",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-10-29",
+          "proximo_pago_fecha": "2027-10-30",
           "proximo_pago_monto": "$ 102.50 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-29",
+              "fecha": "2027-10-30",
               "renta": 2.5,
               "amort": 100.0,
               "total": 102.5
@@ -7856,11 +7856,11 @@
           "dias_vto": 301,
           "fecha_emision": "2024-01-05",
           "fecha_vto": "2027-10-31",
-          "proximo_pago_fecha": "2027-10-29",
+          "proximo_pago_fecha": "2027-10-30",
           "proximo_pago_monto": "$ 102.50 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-10-29",
+              "fecha": "2027-10-30",
               "renta": 2.5,
               "amort": 100.0,
               "total": 102.5
@@ -7901,23 +7901,23 @@
           "dias_vto": 666,
           "fecha_emision": "2025-06-24",
           "fecha_vto": "2028-10-31",
-          "proximo_pago_fecha": "2027-08-11",
+          "proximo_pago_fecha": "2027-08-12",
           "proximo_pago_monto": "$ 2.50 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-11",
+              "fecha": "2027-08-12",
               "renta": 2.5,
               "amort": 0.0,
               "total": 2.5
             },
             {
-              "fecha": "2028-03-20",
+              "fecha": "2028-03-21",
               "renta": 2.5,
               "amort": 0.0,
               "total": 2.5
             },
             {
-              "fecha": "2028-10-28",
+              "fecha": "2028-10-29",
               "renta": 2.5,
               "amort": 100.0,
               "total": 102.5
@@ -7958,23 +7958,23 @@
           "dias_vto": 666,
           "fecha_emision": "2025-06-24",
           "fecha_vto": "2028-10-31",
-          "proximo_pago_fecha": "2027-08-11",
+          "proximo_pago_fecha": "2027-08-12",
           "proximo_pago_monto": "$ 2.50 por 100 VN",
           "cashflow": [
             {
-              "fecha": "2027-08-11",
+              "fecha": "2027-08-12",
               "renta": 2.5,
               "amort": 0.0,
               "total": 2.5
             },
             {
-              "fecha": "2028-03-20",
+              "fecha": "2028-03-21",
               "renta": 2.5,
               "amort": 0.0,
               "total": 2.5
             },
             {
-              "fecha": "2028-10-28",
+              "fecha": "2028-10-29",
               "renta": 2.5,
               "amort": 100.0,
               "total": 102.5
@@ -13017,25 +13017,6 @@
           "var_ytd": 0.0
         },
         {
-          "id": "EQ_AGLT",
-          "symbol": "AGLT",
-          "nombre": "Agility Robotics, Inc.",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 13.97,
-          "var_1d": 5.04,
-          "var_1m": 59.29,
-          "var_12m": 36.16,
-          "volumen": 6142900.0,
-          "cap_bursatil": 3381995776,
-          "tags": [
-            "day_gainers"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": 0.0
-        },
-        {
           "id": "EQ_JSM",
           "symbol": "JSM",
           "nombre": "Navient Corporation SR NT 6% 121543",
@@ -13048,6 +13029,25 @@
           "var_12m": -33.6,
           "volumen": 100100.0,
           "cap_bursatil": null,
+          "tags": [
+            "day_gainers"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": 0.0
+        },
+        {
+          "id": "EQ_AGLT",
+          "symbol": "AGLT",
+          "nombre": "Agility Robotics, Inc.",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 13.97,
+          "var_1d": 5.04,
+          "var_1m": 59.29,
+          "var_12m": 36.16,
+          "volumen": 6142900.0,
+          "cap_bursatil": 3381995776,
           "tags": [
             "day_gainers"
           ],
@@ -13093,25 +13093,6 @@
           "var_ytd": 0.0
         },
         {
-          "id": "EQ_GCT",
-          "symbol": "GCT",
-          "nombre": "GigaCloud Technology Inc.",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 64.68,
-          "var_1d": 4.64,
-          "var_1m": -7.0,
-          "var_12m": 63.66,
-          "volumen": 400000.0,
-          "cap_bursatil": 2304161792,
-          "tags": [
-            "day_gainers"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": 0.0
-        },
-        {
           "id": "EQ_SCCO",
           "symbol": "SCCO",
           "nombre": "Southern Copper Corporation",
@@ -13124,6 +13105,25 @@
           "var_12m": 6.01,
           "volumen": 2475600.0,
           "cap_bursatil": 124512559104,
+          "tags": [
+            "day_gainers"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": 0.0
+        },
+        {
+          "id": "EQ_GCT",
+          "symbol": "GCT",
+          "nombre": "GigaCloud Technology Inc.",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 64.68,
+          "var_1d": 4.64,
+          "var_1m": -7.0,
+          "var_12m": 63.66,
+          "volumen": 400000.0,
+          "cap_bursatil": 2304161792,
           "tags": [
             "day_gainers"
           ],
@@ -13170,25 +13170,6 @@
           "var_ytd": 0.0
         },
         {
-          "id": "EQ_ALK",
-          "symbol": "ALK",
-          "nombre": "Alaska Air Group, Inc.",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 34.25,
-          "var_1d": -6.65,
-          "var_1m": -9.99,
-          "var_12m": -31.68,
-          "volumen": 5465300.0,
-          "cap_bursatil": 3862591744,
-          "tags": [
-            "day_losers"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": 0.0
-        },
-        {
           "id": "EQ_FTAI",
           "symbol": "FTAI",
           "nombre": "FTAI Aviation Ltd.",
@@ -13201,6 +13182,25 @@
           "var_12m": -7.52,
           "volumen": 1420100.0,
           "cap_bursatil": 18544115712,
+          "tags": [
+            "day_losers"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": 0.0
+        },
+        {
+          "id": "EQ_ALK",
+          "symbol": "ALK",
+          "nombre": "Alaska Air Group, Inc.",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 34.25,
+          "var_1d": -6.65,
+          "var_1m": -9.99,
+          "var_12m": -31.68,
+          "volumen": 5465300.0,
+          "cap_bursatil": 3862591744,
           "tags": [
             "day_losers"
           ],
@@ -13241,26 +13241,6 @@
           "cap_bursatil": 8317760512,
           "tags": [
             "day_losers"
-          ],
-          "tipo": "market_asset",
-          "var_ytd": 0.0
-        },
-        {
-          "id": "EQ_RGC",
-          "symbol": "RGC",
-          "nombre": "Regencell Bioscience Holdings Limited",
-          "categoria": "Acciones Mundiales",
-          "subtitulo": "Acción Global",
-          "moneda": "USD",
-          "precio": 5.09,
-          "var_1d": -4.68,
-          "var_1m": -3.78,
-          "var_12m": -77.77,
-          "volumen": 91400.0,
-          "cap_bursatil": 2524051712,
-          "tags": [
-            "day_losers",
-            "losers_52w"
           ],
           "tipo": "market_asset",
           "var_ytd": 0.0
@@ -13316,6 +13296,25 @@
           "var_12m": 97.48,
           "volumen": 6704300.0,
           "cap_bursatil": 5338289152,
+          "tags": [
+            "day_losers"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": 0.0
+        },
+        {
+          "id": "EQ_AXTI",
+          "symbol": "AXTI",
+          "nombre": "AXT, Inc.",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 30.65,
+          "var_1d": -5.14,
+          "var_1m": -23.43,
+          "var_12m": 93.99,
+          "volumen": 6838800.0,
+          "cap_bursatil": 2014390016,
           "tags": [
             "day_losers"
           ],
@@ -13544,6 +13543,25 @@
           "var_12m": -73.14,
           "volumen": 7546900.0,
           "cap_bursatil": 3757371904,
+          "tags": [
+            "losers_52w"
+          ],
+          "tipo": "market_asset",
+          "var_ytd": 0.0
+        },
+        {
+          "id": "EQ_RGC",
+          "symbol": "RGC",
+          "nombre": "Regencell Bioscience Holdings Limited",
+          "categoria": "Acciones Mundiales",
+          "subtitulo": "Acción Global",
+          "moneda": "USD",
+          "precio": 5.09,
+          "var_1d": -4.68,
+          "var_1m": -3.78,
+          "var_12m": -77.77,
+          "volumen": 91400.0,
+          "cap_bursatil": 2524051712,
           "tags": [
             "losers_52w"
           ],
@@ -14767,7 +14785,7 @@
           "high": 1269.0,
           "low": 1222.0,
           "moneda": "ARS",
-          "cap_bursatil": 1083218984960,
+          "cap_bursatil": null,
           "ma50": 1254.26,
           "ma200": 1762.43,
           "var_1d": -1.2,
@@ -14852,19 +14870,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 47205.55,
+          "precio": 47222.5,
           "open": 47337.4414,
           "high": 47337.4414,
           "low": 46574.4062,
           "moneda": "USD",
-          "cap_bursatil": 949711667200,
-          "ma50": 53038.02,
-          "ma200": 67922.32,
-          "var_1d": -4.18,
-          "var_1m": 0.59,
-          "var_12m": -39.05,
+          "cap_bursatil": 951015571456,
+          "ma50": 53038.36,
+          "ma200": 67922.4,
+          "var_1d": -3.93,
+          "var_1m": 0.62,
+          "var_12m": -39.03,
           "subtitulo": "Criptomoneda Líder / Reserva Digital",
-          "var_ytd": -4.29
+          "var_ytd": -4.26
         },
         {
           "id": "CRYPTO_ETH",
@@ -14873,19 +14891,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 1546.8,
+          "precio": 1543.33,
           "open": 1548.7233,
           "high": 1550.0525,
           "low": 1528.4559,
           "moneda": "USD",
-          "cap_bursatil": 189195239424,
-          "ma50": 1585.85,
-          "ma200": 2031.28,
-          "var_1d": -2.91,
-          "var_1m": 6.78,
-          "var_12m": -33.2,
+          "cap_bursatil": 188912533504,
+          "ma50": 1585.78,
+          "ma200": 2031.26,
+          "var_1d": -2.99,
+          "var_1m": 6.54,
+          "var_12m": -33.35,
           "subtitulo": "Contratos Inteligentes / Web3",
-          "var_ytd": -3.18
+          "var_ytd": -3.4
         },
         {
           "id": "CRYPTO_SOL",
@@ -14894,19 +14912,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 58.07,
+          "precio": 57.85,
           "open": 58.5698,
           "high": 58.5698,
           "low": 57.3605,
           "moneda": "USD",
-          "cap_bursatil": 34684289024,
+          "cap_bursatil": 34551320576,
           "ma50": 64.12,
           "ma200": 84.67,
-          "var_1d": -3.35,
-          "var_1m": 1.39,
-          "var_12m": -32.66,
+          "var_1d": -3.49,
+          "var_1m": 1.01,
+          "var_12m": -32.91,
           "subtitulo": "Blockchain de Alta Velocidad",
-          "var_ytd": -2.83
+          "var_ytd": -3.2
         },
         {
           "id": "CRYPTO_BNB",
@@ -14915,19 +14933,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 448.65,
+          "precio": 448.39,
           "open": 449.4389,
           "high": 449.4389,
           "low": 442.7376,
           "moneda": "USD",
-          "cap_bursatil": 58999173120,
-          "ma50": 498.18,
+          "cap_bursatil": 58979377152,
+          "ma50": 498.17,
           "ma200": 623.52,
-          "var_1d": -3.4,
-          "var_1m": 0.72,
-          "var_12m": -29.5,
+          "var_1d": -3.54,
+          "var_1m": 0.67,
+          "var_12m": -29.54,
           "subtitulo": "Ecosistema BNB Chain",
-          "var_ytd": -3.1
+          "var_ytd": -3.16
         },
         {
           "id": "CRYPTO_XRP",
@@ -14936,19 +14954,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.7227,
+          "precio": 0.7211,
           "open": 0.7294,
           "high": 0.7294,
           "low": 0.7178,
           "moneda": "USD",
-          "cap_bursatil": 46075760640,
+          "cap_bursatil": 46003879936,
           "ma50": 0.84,
           "ma200": 1.14,
-          "var_1d": -2.47,
-          "var_1m": -6.71,
-          "var_12m": -49.59,
+          "var_1d": -2.57,
+          "var_1m": -6.92,
+          "var_12m": -49.7,
           "subtitulo": "Pagos y Liquidaciones",
-          "var_ytd": -2.22
+          "var_ytd": -2.44
         },
         {
           "id": "CRYPTO_ADA",
@@ -14957,19 +14975,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.1211,
+          "precio": 0.121,
           "open": 0.1225,
           "high": 0.1225,
           "low": 0.1202,
           "moneda": "USD",
-          "cap_bursatil": 4468953088,
+          "cap_bursatil": 4459860480,
           "ma50": 0.14,
           "ma200": 0.18,
-          "var_1d": -2.57,
-          "var_1m": -3.27,
-          "var_12m": -51.64,
+          "var_1d": -2.25,
+          "var_1m": -3.35,
+          "var_12m": -51.68,
           "subtitulo": "Blockchain Proof of Stake",
-          "var_ytd": -2.89
+          "var_ytd": -2.97
         },
         {
           "id": "CRYPTO_DOGE",
@@ -14978,19 +14996,19 @@
           "categoria": "Criptomonedas",
           "subtipo": "",
           "tipo": "market_asset",
-          "precio": 0.0439,
+          "precio": 0.0438,
           "open": 0.0439,
-          "high": 0.0439,
+          "high": 0.044,
           "low": 0.0434,
           "moneda": "USD",
-          "cap_bursatil": 6909848064,
+          "cap_bursatil": 6900727808,
           "ma50": 0.05,
           "ma200": 0.07,
-          "var_1d": -5.06,
-          "var_1m": -7.19,
-          "var_12m": -55.43,
+          "var_1d": -4.91,
+          "var_1m": -7.4,
+          "var_12m": -55.53,
           "subtitulo": "Moneda Digital Memética",
-          "var_ytd": -4.77
+          "var_ytd": -4.99
         },
         {
           "id": "CRYPTO_USDT",
@@ -15004,7 +15022,7 @@
           "high": 0.9993,
           "low": 0.9986,
           "moneda": "USD",
-          "cap_bursatil": 169026568192,
+          "cap_bursatil": 169026469888,
           "ma50": 1.0,
           "ma200": 1.0,
           "var_1d": -0.0,
@@ -15517,7 +15535,7 @@
           "ccl_implicito": null,
           "var_1d": -1.74,
           "var_1m": -2.22,
-          "var_12m": -7.24,
+          "var_12m": -7.25,
           "expense_ratio_pct": 0.15,
           "dividend_yield_pct": null,
           "patrimonio_formateado": null,
